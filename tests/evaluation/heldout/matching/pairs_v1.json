@@ -1,0 +1,2353 @@
+[
+ {
+  "id": "p001",
+  "a": {
+   "name": "Vantholt Baustoffe GmbH",
+   "country": "DE",
+   "domain": "vantholt.de"
+  },
+  "b": {
+   "name": "Vantholt Baustoffe GmbH, Niederlassung Erfurt",
+   "country": "DE",
+   "domain": "vantholt.de",
+   "role": "branch"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p002",
+  "a": {
+   "name": "Ville de Rochebrune-sur-Arvière",
+   "country": "FR"
+  },
+  "b": {
+   "name": "CCAS de Rochebrune sur Arvière",
+   "country": "FR"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p003",
+  "a": {
+   "name": "Kellenried Optik AG",
+   "country": "CH",
+   "registry_id": "CHE-114.720.584",
+   "domain": "kellenried-optik.ch"
+  },
+  "b": {
+   "name": "Kellenried Optik Winterthur",
+   "country": "CH",
+   "registry_id": "CHE-266.983.140",
+   "domain": "kellenried-optik.ch",
+   "role": "branch"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p004",
+  "a": {
+   "name": "Keller Holzbau GmbH",
+   "country": "CH"
+  },
+  "b": {
+   "name": "Keller Holzbau AG",
+   "country": "CH"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p005",
+  "a": {
+   "name": "Société d'Exploitation de Menuiserie du Bocage",
+   "country": "FR",
+   "registry_id": "447 195 363"
+  },
+  "b": {
+   "name": "SEMB",
+   "country": "FR"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p006",
+  "a": {
+   "name": "Çelikdağ Dış Ticaret A.Ş.",
+   "country": "TR",
+   "domain": "celikdag.com.tr"
+  },
+  "b": {
+   "name": "CELIKDAG DIS TICARET ANONIM SIRKETI",
+   "country": "TR"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p007",
+  "a": {
+   "name": "Bellocanto Retail Srl",
+   "country": "IT",
+   "registry_id": "04508177328",
+   "domain": "bellocanto.it"
+  },
+  "b": {
+   "name": "Sartoria Bellocanto Srl",
+   "country": "IT",
+   "registry_id": "03129805648",
+   "domain": "bellocanto.it"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p008",
+  "a": {
+   "name": "Garage du Centre",
+   "country": "FR"
+  },
+  "b": {
+   "name": "GARAGE DU CENTRE SARL",
+   "country": "FR"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p009",
+  "a": {
+   "name": "Mavideniz Su Ürünleri Ltd. Şti.",
+   "country": "TR"
+  },
+  "b": {
+   "name": "Mavi Deniz Turizm",
+   "country": "TR"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p010",
+  "a": {
+   "name": "Optique 2400 SARL",
+   "country": "FR",
+   "registry_id": "451 029 839"
+  },
+  "b": {
+   "name": "Optique 2040 SARL",
+   "country": "FR",
+   "registry_id": "506 382 175"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p011",
+  "a": {
+   "name": "Steinmarder Schädlingsbekämpfung GmbH",
+   "country": "AT"
+  },
+  "b": {
+   "name": "Steinadler Security GmbH",
+   "country": "AT"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p012",
+  "a": {
+   "name": "Alpenblick Hotel GmbH",
+   "country": "AT",
+   "registry_id": "FN 155302k",
+   "domain": "hotel-alpenblick-tirol.at"
+  },
+  "b": {
+   "name": "Pension Alpenblick KG",
+   "country": "AT",
+   "registry_id": "FN 260481k",
+   "domain": "alpenblick-pension.at"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p013",
+  "a": {
+   "name": "GOKCEIRMAK TEKSTIL SAN.TIC.A.S.",
+   "country": "TR",
+   "domain": "gokceirmak.com"
+  },
+  "b": {
+   "name": "Gökçeırmak Tekstil",
+   "country": "TR",
+   "domain": "gokceirmak.com"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p014",
+  "a": {
+   "name": "Kordula Personal AG, Zweigniederlassung Luzern",
+   "country": "CH",
+   "registry_id": "CHE-291.048.355",
+   "role": "branch"
+  },
+  "b": {
+   "name": "Kordula Personal Luzern",
+   "country": "CH",
+   "registry_id": "CHE 291 048 355",
+   "domain": "kordula.ch",
+   "role": "branch"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p015",
+  "a": {
+   "name": "Aumüller Bauträger GmbH",
+   "country": "DE",
+   "registry_id": "HRB 15306"
+  },
+  "b": {
+   "name": "Aumüller Immobilien GmbH",
+   "country": "DE"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p016",
+  "a": {
+   "name": "Özcan Otomotiv Ltd. Şti.",
+   "country": "TR",
+   "registry_id": "6497208134"
+  },
+  "b": {
+   "name": "Özkan Otomotiv Ltd. Şti.",
+   "country": "TR",
+   "registry_id": "6530819272"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p017",
+  "a": {
+   "name": "Müller Treuhand AG",
+   "country": "CH",
+   "registry_id": "CHE-103.518.274",
+   "domain": "mueller-treuhand.ch"
+  },
+  "b": {
+   "name": "Müller Treuhand GmbH",
+   "country": "CH",
+   "registry_id": "CHE-327.609.419",
+   "domain": "treuhandmueller.ch"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p018",
+  "a": {
+   "name": "Cantine Montefosco S.p.A.",
+   "country": "IT"
+  },
+  "b": {
+   "name": "Cantine Montefosco S.p.A. - Filiale di Verona",
+   "country": "IT",
+   "role": "branch"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p019",
+  "a": {
+   "name": "Istituto Comprensivo Via Verdi",
+   "country": "IT",
+   "domain": "icviaverdi.edu.it"
+  },
+  "b": {
+   "name": "I.C. Via Verga",
+   "country": "IT",
+   "domain": "icviaverga.edu.it"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p020",
+  "a": {
+   "name": "Fluhmatt Immobilien AG",
+   "country": "CH",
+   "registry_id": "CHE-225.719.031",
+   "domain": "fluhmatt.ch"
+  },
+  "b": {
+   "name": "Fluhmatt Holding AG",
+   "country": "CH",
+   "registry_id": "CHE-102.864.199",
+   "domain": "fluhmatt.ch"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p021",
+  "a": {
+   "name": "Rossi Impianti Srl",
+   "country": "IT",
+   "registry_id": "01379502642",
+   "domain": "rossi-impianti.it"
+  },
+  "b": {
+   "name": "ROSSI IMPIANTI S.R.L.",
+   "country": "IT",
+   "registry_id": "03862140799",
+   "domain": "impiantirossi.eu"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p022",
+  "a": {
+   "name": "Comune di Castelvarano sul Lirone",
+   "country": "IT",
+   "domain": "comune.castelvarano.it"
+  },
+  "b": {
+   "name": "Comune di Castelvarano s/L - Ufficio Tecnico",
+   "country": "IT",
+   "domain": "comune.castelvarano.it"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p023",
+  "a": {
+   "name": "Wohnungsbaugenossenschaft Einigkeit eG",
+   "country": "DE",
+   "registry_id": "GnR 211",
+   "domain": "wbg-einigkeit.de"
+  },
+  "b": {
+   "name": "Wohnungsgenossenschaft Einheit eG",
+   "country": "DE",
+   "registry_id": "GnR 388",
+   "domain": "wg-einheit.de"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p024",
+  "a": {
+   "name": "Akpınarlı Mobilya San. Tic. Ltd. Şti.",
+   "country": "TR",
+   "registry_id": "0248619376"
+  },
+  "b": {
+   "name": "AKPINARLI MOBİLYA ANKARA ŞUBESİ",
+   "country": "TR",
+   "role": "branch"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p025",
+  "a": {
+   "name": "Enervia Gebäudetechnik GmbH (vormals Lohrbach Elektrotechnik GmbH)",
+   "country": "DE",
+   "registry_id": "HRB 17734"
+  },
+  "b": {
+   "name": "Lohrbach Elektrotechnik GmbH",
+   "country": "DE",
+   "registry_id": "Amtsgericht Kassel HRB 17734"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p026",
+  "a": {
+   "name": "Transporte Huber Ges.m.b.H.",
+   "country": "AT",
+   "registry_id": "FN 176540v"
+  },
+  "b": {
+   "name": "Huber Transporte GmbH",
+   "country": "AT",
+   "domain": "huber-transporte.at"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p027",
+  "a": {
+   "name": "Passerotti Costruzioni Srl",
+   "country": "IT",
+   "registry_id": "01954308274"
+  },
+  "b": {
+   "name": "Immobiliare Passerotti Srl",
+   "country": "IT",
+   "registry_id": "02630719488"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p028",
+  "a": {
+   "name": "SMB Fassaden AG",
+   "country": "CH"
+  },
+  "b": {
+   "name": "Stampfling Metallbau AG",
+   "country": "CH",
+   "domain": "stampfling.ch"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p029",
+  "a": {
+   "name": "Karesioba Belediyesi",
+   "country": "TR",
+   "domain": "karesioba.bel.tr"
+  },
+  "b": {
+   "name": "KARBEL Karesioba Belediyesi İmar İnşaat Tic. A.Ş.",
+   "country": "TR"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p030",
+  "a": {
+   "name": "Vollmarsch Kältetechnik GmbH",
+   "country": "DE",
+   "registry_id": "HRB 214873",
+   "domain": "vollmarsch-kaelte.de"
+  },
+  "b": {
+   "name": "VOLLMARSCH KAELTETECHNIK GMBH",
+   "country": "DE",
+   "domain": "vollmarsch-kaelte.de"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p031",
+  "a": {
+   "name": "Einwohnergemeinde Rohrmoosbach",
+   "country": "CH"
+  },
+  "b": {
+   "name": "Bürgergemeinde Rohrmoosbach",
+   "country": "CH"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p032",
+  "a": {
+   "name": "Chesalva SA",
+   "country": "CH",
+   "registry_id": "CHE-306.192.477"
+  },
+  "b": {
+   "name": "Chesalva Services SA",
+   "country": "CH",
+   "registry_id": "CHE-388.045.167 TVA"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p033",
+  "a": {
+   "name": "Garage Bachmatt GmbH",
+   "country": "CH",
+   "registry_id": "CHE-364.019.883"
+  },
+  "b": {
+   "name": "Garage Bachmatt",
+   "country": "CH"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p034",
+  "a": {
+   "name": "Gemeinde Altenrode an der Saale",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Gemeinde Altenrode (Harz)",
+   "country": "DE"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p035",
+  "a": {
+   "name": "Pflegezentrum Haus Birkenlohe gemeinnützige GmbH",
+   "country": "DE",
+   "domain": "haus-birkenlohe.de"
+  },
+  "b": {
+   "name": "Haus Birkenlohe",
+   "country": "DE",
+   "domain": "haus-birkenlohe.de"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p036",
+  "a": {
+   "name": "S.S. 114 Sayılı Zeytinpınar Tarım Kredi Kooperatifi",
+   "country": "TR"
+  },
+  "b": {
+   "name": "S.S. 141 Sayılı Çamlıbelen Tarım Kredi Kooperatifi",
+   "country": "TR"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p037",
+  "a": {
+   "name": "Commune de Villeneuve-la-Brosse",
+   "country": "FR"
+  },
+  "b": {
+   "name": "Commune de Villeneuve-la-Brède",
+   "country": "FR"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p038",
+  "a": {
+   "name": "BOULANGERIE MARTIN",
+   "country": "FR",
+   "registry_id": "813604279"
+  },
+  "b": {
+   "name": "Boulangerie Martin SARL",
+   "country": "FR",
+   "registry_id": "428 150 932"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p039",
+  "a": {
+   "name": "Alvetra Courtiers en assurances SA",
+   "country": "CH",
+   "domain": "alvetra.ch"
+  },
+  "b": {
+   "name": "Alvetra Versicherungsbroker AG",
+   "country": "CH",
+   "domain": "alvetra.ch"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p040",
+  "a": {
+   "name": "Officine Meccaniche Brandolesi S.r.l.",
+   "country": "IT",
+   "registry_id": "02187340910"
+  },
+  "b": {
+   "name": "OFF. MECC. BRANDOLESI SRL",
+   "country": "IT",
+   "registry_id": "IT02187340910"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p041",
+  "a": {
+   "name": "Autohaus Sonnemann KG",
+   "country": "DE",
+   "domain": "autohaus-sonnemann.de"
+  },
+  "b": {
+   "name": "Autohaus Sommermann KG",
+   "country": "DE",
+   "domain": "sommermann-automobile.de"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p042",
+  "a": {
+   "name": "Charpentes Loubressac SARL",
+   "country": "FR"
+  },
+  "b": {
+   "name": "SARL CHARPENTES LOUBRESSAC",
+   "country": "FR",
+   "registry_id": "509173423"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p043",
+  "a": {
+   "name": "Stangassner Transport GmbH",
+   "country": "AT",
+   "registry_id": "FN 419805k"
+  },
+  "b": {
+   "name": "Alois Stangassner KG",
+   "country": "AT"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p044",
+  "a": {
+   "name": "Tischlerei Franz Ederer",
+   "country": "AT",
+   "domain": "ederer-holz.at"
+  },
+  "b": {
+   "name": "Tischlerei Franz Eder",
+   "country": "AT",
+   "domain": "tischlerei-eder.at"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p045",
+  "a": {
+   "name": "Commune de Saint-Aubrey-les-Vignes",
+   "country": "FR"
+  },
+  "b": {
+   "name": "MAIRIE DE ST AUBREY LES VIGNES",
+   "country": "FR"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p046",
+  "a": {
+   "name": "Gamskogel Gastronomie GmbH",
+   "country": "AT",
+   "registry_id": "FN 341076h",
+   "domain": "gamskogel.at"
+  },
+  "b": {
+   "name": "Gamskogel Bergbahnen AG",
+   "country": "AT",
+   "registry_id": "FN 58213h",
+   "domain": "gamskogel.at"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p047",
+  "a": {
+   "name": "Sekundarschulgemeinde Lindacker",
+   "country": "CH"
+  },
+  "b": {
+   "name": "Primarschulgemeinde Lindacker",
+   "country": "CH"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p048",
+  "a": {
+   "name": "Hagenstetder Orthopädie-Technik GmbH",
+   "country": "DE",
+   "domain": "hagenstedter.de"
+  },
+  "b": {
+   "name": "Hagenstedter Orthopädietechnik GmbH",
+   "country": "DE",
+   "domain": "hagenstedter.de"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p049",
+  "a": {
+   "name": "Gruber Installationen GmbH",
+   "country": "AT",
+   "registry_id": "FN 203918f",
+   "domain": "gruber-installationen.at"
+  },
+  "b": {
+   "name": "Gruber Installationen GmbH",
+   "country": "AT",
+   "registry_id": "FN 387264g",
+   "domain": "installateur-gruber.at"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p050",
+  "a": {
+   "name": "Trennfurth Präzisionsdrehteile Gesellschaft mit beschränkter Haftung",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Trennfurth Präzisionsdrehteile GmbH",
+   "country": "DE"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p051",
+  "a": {
+   "name": "Edilizia Moderna Srl",
+   "country": "IT"
+  },
+  "b": {
+   "name": "EDILIZIA MODERNA S.R.L. UNIPERSONALE",
+   "country": "IT",
+   "registry_id": "04091288615"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p052",
+  "a": {
+   "name": "BISCUITERIE KERMADOC",
+   "country": "FR",
+   "registry_id": "38846120400017"
+  },
+  "b": {
+   "name": "Biscuiterie Kermadoc SAS",
+   "country": "FR",
+   "registry_id": "388 461 204",
+   "domain": "kermadoc.fr"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p053",
+  "a": {
+   "name": "CAFFE' TORREMONDA SPA",
+   "country": "IT"
+  },
+  "b": {
+   "name": "Caffè Torremonda Società per Azioni",
+   "country": "IT",
+   "domain": "caffetorremonda.it"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p054",
+  "a": {
+   "name": "Gemeinde Hinterwilen",
+   "country": "CH"
+  },
+  "b": {
+   "name": "Gemeinde Vorderwilen",
+   "country": "CH"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p055",
+  "a": {
+   "name": "Wagner IT GmbH",
+   "country": "AT"
+  },
+  "b": {
+   "name": "Wagner IT GmbH",
+   "country": "DE"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p056",
+  "a": {
+   "name": "Pervaneli Bilişim Hizmetleri Ltd. Şti.",
+   "country": "TR",
+   "domain": "pervaneli.com.tr"
+  },
+  "b": {
+   "name": "Nartek Yazılım A.Ş.",
+   "country": "TR",
+   "registry_id": "6319052849"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p057",
+  "a": {
+   "name": "Arredamenti Bianco Srl",
+   "country": "IT",
+   "registry_id": "02784096154"
+  },
+  "b": {
+   "name": "Bianchi Arredamenti SpA",
+   "country": "IT",
+   "registry_id": "00541783262"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p058",
+  "a": {
+   "name": "Raumklang Akustik GmbH",
+   "country": "DE",
+   "domain": "stellenboerse-heidekreis.example"
+  },
+  "b": {
+   "name": "Feldmoor Agrar eG",
+   "country": "DE",
+   "domain": "stellenboerse-heidekreis.example"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p059",
+  "a": {
+   "name": "Rüttimatt Gerüstbau AG",
+   "country": "CH",
+   "registry_id": "CHE-104.588.231"
+  },
+  "b": {
+   "name": "RUETTIMATT GERUESTBAU AG",
+   "country": "CH",
+   "registry_id": "CHE104588231"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p060",
+  "a": {
+   "name": "Tessitura Gavardelli S.p.A.",
+   "country": "IT",
+   "registry_id": "00763415122"
+  },
+  "b": {
+   "name": "Gavardelli Textiles S.r.l.",
+   "country": "IT",
+   "registry_id": "IT00763415122",
+   "domain": "gavardelli.com"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p061",
+  "a": {
+   "name": "Ristorante da Pino",
+   "country": "IT"
+  },
+  "b": {
+   "name": "Ristorante Da Pino di Giuseppe Scarmoncin",
+   "country": "IT",
+   "registry_id": "02916504737"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p062",
+  "a": {
+   "name": "Novaplis Textil AG in Liquidation",
+   "country": "CH",
+   "registry_id": "CHE-112.904.676"
+  },
+  "b": {
+   "name": "Novaplis Textil AG",
+   "country": "CH"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p063",
+  "a": {
+   "name": "Rheinquell Apparatebau AG",
+   "country": "CH",
+   "registry_id": "CHE-106.177.347",
+   "domain": "rheinquell.com"
+  },
+  "b": {
+   "name": "Rheinquell Apparatebau GmbH",
+   "country": "DE",
+   "registry_id": "HRB 703318",
+   "domain": "rheinquell.com"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p064",
+  "a": {
+   "name": "Gemeinde Oberwinzlikon",
+   "country": "CH",
+   "domain": "oberwinzlikon.ch"
+  },
+  "b": {
+   "name": "Einwohnergemeinde Oberwinzlikon, Abteilung Tiefbau",
+   "country": "CH",
+   "domain": "oberwinzlikon.ch"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p065",
+  "a": {
+   "name": "Yılmaz İnşaat Ltd. Şti.",
+   "country": "TR",
+   "registry_id": "9472063183"
+  },
+  "b": {
+   "name": "YILMAZ İNŞAAT A.Ş.",
+   "country": "TR",
+   "registry_id": "9603184521"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p066",
+  "a": {
+   "name": "QBT Anlagenbau GmbH",
+   "country": "DE",
+   "registry_id": "HRB 24017",
+   "domain": "qbt-anlagen.de"
+  },
+  "b": {
+   "name": "QBD Anlagenbau GmbH",
+   "country": "DE",
+   "domain": "qbd-anlagenbau.de"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p067",
+  "a": {
+   "name": "Lycée professionnel Marie Sauvignac",
+   "country": "FR"
+  },
+  "b": {
+   "name": "Collège Jean Vaugirac",
+   "country": "FR"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p068",
+  "a": {
+   "name": "Fonderie de la Venoge Sàrl",
+   "country": "CH",
+   "registry_id": "CHE-217.633.404 TVA"
+  },
+  "b": {
+   "name": "Giesserei Venoge GmbH",
+   "country": "CH",
+   "registry_id": "CHE-217.633.404"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p069",
+  "a": {
+   "name": "Güneş Tekstil A.Ş.",
+   "country": "TR"
+  },
+  "b": {
+   "name": "Güneş Enerji A.Ş.",
+   "country": "TR"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p070",
+  "a": {
+   "name": "Autotrasporti Ferrarin Snc",
+   "country": "IT"
+  },
+  "b": {
+   "name": "Autotrasporti Ferraris Snc",
+   "country": "IT"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p071",
+  "a": {
+   "name": "Taborex Dichtungen GmbH",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Fennrich Automotive SE",
+   "country": "DE",
+   "domain": "fennrich.com"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p072",
+  "a": {
+   "name": "CH VALBRENNE",
+   "country": "FR",
+   "domain": "ch-valbrenne.fr"
+  },
+  "b": {
+   "name": "Centre hospitalier de Valbrenne",
+   "country": "FR",
+   "domain": "ch-valbrenne.fr"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p073",
+  "a": {
+   "name": "Communauté de communes du Haut Vernay",
+   "country": "FR"
+  },
+  "b": {
+   "name": "CC du Bas-Vernay",
+   "country": "FR"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p074",
+  "a": {
+   "name": "Stiftung Wohnheim Sonnhalde-Rueegg",
+   "country": "CH",
+   "registry_id": "CHE-109.434.166"
+  },
+  "b": {
+   "name": "Stiftung Wohnheim Sonnhalde-Rüegg",
+   "country": "CH",
+   "registry_id": "CHE-109.443.166"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p075",
+  "a": {
+   "name": "Marktgemeinde Kirchschlagen",
+   "country": "AT"
+  },
+  "b": {
+   "name": "Stadtgemeinde Kirchschlagen an der Au",
+   "country": "AT"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p076",
+  "a": {
+   "name": "Brüder Pötzlgruber OG",
+   "country": "AT"
+  },
+  "b": {
+   "name": "Br. Poetzlgruber OG",
+   "country": "AT",
+   "registry_id": "FN 402917a"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p077",
+  "a": {
+   "name": "Bosfora Textil GmbH",
+   "country": "DE",
+   "registry_id": "HRB 60925"
+  },
+  "b": {
+   "name": "Bosfora Tekstil San. ve Tic. A.Ş.",
+   "country": "TR"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p078",
+  "a": {
+   "name": "Dornkamp Logistik AG",
+   "country": "DE",
+   "registry_id": "HRB 88210"
+  },
+  "b": {
+   "name": "Dornkamp Logistik SE",
+   "country": "DE",
+   "registry_id": "HRB 91467"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p079",
+  "a": {
+   "name": "Tobelwerk Systems AG",
+   "country": "CH"
+  },
+  "b": {
+   "name": "Tobelwerk Systems GmbH",
+   "country": "DE"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p080",
+  "a": {
+   "name": "Praxis Dr. Schmidt",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Zahnarztpraxis Dr. Schmidt",
+   "country": "DE"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p081",
+  "a": {
+   "name": "Lumetra Systems GmbH",
+   "country": "AT",
+   "registry_id": "FN 355918i",
+   "domain": "lumetra.at"
+  },
+  "b": {
+   "name": "Ikarion Software GmbH",
+   "country": "AT",
+   "registry_id": "FN 355918i"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p082",
+  "a": {
+   "name": "Kornblum Software GmbH",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Kornblum Catering GmbH",
+   "country": "DE"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p083",
+  "a": {
+   "name": "Pharmacoop Ouest SAS",
+   "country": "FR",
+   "registry_id": "40375218100012"
+  },
+  "b": {
+   "name": "PHARMACOOP OUEST - AGENCE DE VANNES",
+   "country": "FR",
+   "registry_id": "40375218100038",
+   "role": "branch"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p084",
+  "a": {
+   "name": "Financière Orlhac SAS",
+   "country": "FR"
+  },
+  "b": {
+   "name": "ETS ORLHAC SARL",
+   "country": "FR",
+   "registry_id": "317549806"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p085",
+  "a": {
+   "name": "SWO Spezialwerkzeuge Oberlausitz GmbH",
+   "country": "DE",
+   "domain": "swo-tools.de"
+  },
+  "b": {
+   "name": "SWO GmbH",
+   "country": "DE",
+   "domain": "www.swo-tools.de"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p086",
+  "a": {
+   "name": "Landkreis Oberfeldingen",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Landkreis Unterfeldingen",
+   "country": "DE"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p087",
+  "a": {
+   "name": "Medivio Personalservice GmbH NL Rostock",
+   "country": "DE",
+   "domain": "medivio-personal.de",
+   "role": "branch"
+  },
+  "b": {
+   "name": "Medivio Personalservice GmbH, Standort Cottbus",
+   "country": "DE",
+   "domain": "medivio-personal.de",
+   "role": "branch"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p088",
+  "a": {
+   "name": "Swiss Precision Tools AG",
+   "country": "CH",
+   "registry_id": "CHE-390.415.629",
+   "domain": "spt-tools.ch"
+  },
+  "b": {
+   "name": "Swiss Precision Parts AG",
+   "country": "CH",
+   "registry_id": "CHE-239.170.849",
+   "domain": "swissprecisionparts.ch"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p089",
+  "a": {
+   "name": "Bremtal Maschinenbau GmbH",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Bremthal Maschinenhandel GmbH",
+   "country": "DE"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p090",
+  "a": {
+   "name": "Seegüetli Kältebau AG",
+   "country": "CH",
+   "registry_id": "CHE-405.729.168",
+   "domain": "seegueetli.ch"
+  },
+  "b": {
+   "name": "Seegüetli Kältebau AG",
+   "country": "CH",
+   "registry_id": "CHE-405.279.168",
+   "domain": "seegueetli.ch"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p091",
+  "a": {
+   "name": "Demirkaya Petrol Ltd. Şti.",
+   "country": "TR",
+   "registry_id": "2850371644"
+  },
+  "b": {
+   "name": "Demirkaya Lojistik A.Ş.",
+   "country": "TR"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p092",
+  "a": {
+   "name": "Quarzwerk Libellensee GmbH",
+   "country": "DE",
+   "registry_id": "AG Magdeburg, HRB 28817",
+   "domain": "libellensee.de"
+  },
+  "b": {
+   "name": "Quarzwerk Libellensee GmbH",
+   "country": "DE",
+   "registry_id": "HRB 3391 (Amtsgericht Stendal)",
+   "domain": "libellensee.de"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p093",
+  "a": {
+   "name": "Sahinbeyli Un Mamülleri Anonim Şirketi",
+   "country": "TR",
+   "registry_id": "0794310528400015"
+  },
+  "b": {
+   "name": "Şahinbeyli Un Mamulleri A.Ş.",
+   "country": "TR",
+   "registry_id": "7943105284"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p094",
+  "a": {
+   "name": "Restaurant Krone",
+   "country": "CH"
+  },
+  "b": {
+   "name": "Rest. Krone",
+   "country": "CH"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p095",
+  "a": {
+   "name": "Solarpark 71 GmbH",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Solarpark 17 GmbH",
+   "country": "DE"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p096",
+  "a": {
+   "name": "Comune di Montalbo Superiore",
+   "country": "IT"
+  },
+  "b": {
+   "name": "Comune di Montalbo Inferiore",
+   "country": "IT"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p097",
+  "a": {
+   "name": "Grundschule am Park",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Grundschule am Stadtpark",
+   "country": "DE"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p098",
+  "a": {
+   "name": "YILDIZHAN MAKİNA SAN. VE TİC. LTD. ŞTİ.",
+   "country": "TR"
+  },
+  "b": {
+   "name": "Yıldızhan Makina Sanayi ve Ticaret Limited Şirketi",
+   "country": "TR",
+   "registry_id": "9810423768"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p099",
+  "a": {
+   "name": "Kaya Mermer San. Tic. A.Ş.",
+   "country": "TR",
+   "registry_id": "5309147264",
+   "domain": "kayamermer.com.tr"
+  },
+  "b": {
+   "name": "Karya Mermer San. Tic. A.Ş.",
+   "country": "TR",
+   "registry_id": "5276039143",
+   "domain": "karyamermer.com"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p100",
+  "a": {
+   "name": "TAUERNQUELL GETRÄNKE GES.M.B.H.",
+   "country": "AT",
+   "registry_id": "301122 b"
+  },
+  "b": {
+   "name": "Tauernquell Getränke GmbH",
+   "country": "AT",
+   "registry_id": "FN 301122b"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p101",
+  "a": {
+   "name": "Carpenteria Valmorina SA",
+   "country": "CH"
+  },
+  "b": {
+   "name": "CARPENTERIA VALMORINA S.A. - 6710 BIASCA",
+   "country": "CH",
+   "registry_id": "CHE-158.477.207"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p102",
+  "a": {
+   "name": "Transports Rapides du Nord SAS",
+   "country": "FR"
+  },
+  "b": {
+   "name": "Transports Rapides du Midi SAS",
+   "country": "FR"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p103",
+  "a": {
+   "name": "Tessandier Paysage SAS",
+   "country": "FR",
+   "registry_id": "512 088 360",
+   "domain": "tessandier.fr"
+  },
+  "b": {
+   "name": "Groupe Tessandier SA",
+   "country": "FR",
+   "domain": "tessandier.fr"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p104",
+  "a": {
+   "name": "Banque Privée Montessuy SA",
+   "country": "CH",
+   "registry_id": "CHE-108.902.651"
+  },
+  "b": {
+   "name": "Banque Privée Montessuy SA, succursale di Lugano",
+   "country": "CH",
+   "registry_id": "CHE-352.409.711",
+   "role": "branch"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p105",
+  "a": {
+   "name": "Il Girasole Blu Soc. Coop. Soc.",
+   "country": "IT",
+   "registry_id": "03309150278"
+  },
+  "b": {
+   "name": "Cooperativa Sociale Il Girasole Blu Onlus",
+   "country": "IT",
+   "registry_id": "03309150278"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p106",
+  "a": {
+   "name": "Delmont-Pérussel Distribution SAS",
+   "country": "FR",
+   "registry_id": "533 619 284"
+  },
+  "b": {
+   "name": "Frigolane",
+   "country": "FR",
+   "registry_id": "533619284",
+   "domain": "frigolane.fr"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p107",
+  "a": {
+   "name": "Kesselring & Thoma Werbeagentur GmbH",
+   "country": "DE",
+   "domain": "kesselring-thoma.de"
+  },
+  "b": {
+   "name": "KT Kreativ GmbH",
+   "country": "DE",
+   "domain": "kt-kreativ.de"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p108",
+  "a": {
+   "name": "Pichlwanger Landtechnik GmbH",
+   "country": "AT",
+   "registry_id": "FN 94327t"
+  },
+  "b": {
+   "name": "Pichlwanger Beteiligungs GmbH",
+   "country": "AT",
+   "registry_id": "FN 288451v"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p109",
+  "a": {
+   "name": "Weber Elektro-Service GmbH",
+   "country": "DE",
+   "registry_id": "HRB 77120, Amtsgericht München",
+   "domain": "elektro-weber.bayern"
+  },
+  "b": {
+   "name": "Weber Elektro GmbH",
+   "country": "DE",
+   "registry_id": "HRB 40211, Amtsgericht München",
+   "domain": "weber-elektro-dachau.de"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p110",
+  "a": {
+   "name": "Calvia Medtech AG",
+   "country": "CH",
+   "registry_id": "CHE-345.682.176",
+   "domain": "calvia-med.ch"
+  },
+  "b": {
+   "name": "Calvis Medtech AG",
+   "country": "CH",
+   "registry_id": "CHE-345.082.160",
+   "domain": "calvis.ch"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p111",
+  "a": {
+   "name": "Cabinet Lefèvre Avocats",
+   "country": "FR"
+  },
+  "b": {
+   "name": "Cabinet Lefebvre Architectes",
+   "country": "FR"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p112",
+  "a": {
+   "name": "Studio Legale Avv. Conti",
+   "country": "IT"
+  },
+  "b": {
+   "name": "Studio Tecnico Geom. Conti",
+   "country": "IT"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p113",
+  "a": {
+   "name": "Landratsamt Ehrenau",
+   "country": "DE",
+   "domain": "landkreis-ehrenau.de"
+  },
+  "b": {
+   "name": "Landkreis Ehrenau - Zentrale Vergabestelle",
+   "country": "DE",
+   "domain": "landkreis-ehrenau.de"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p114",
+  "a": {
+   "name": "Nordwind Solar GmbH",
+   "country": "DE",
+   "domain": "nordwind-solar.de"
+  },
+  "b": {
+   "name": "Südwind Solar GmbH",
+   "country": "DE",
+   "domain": "suedwind-solar.de"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p115",
+  "a": {
+   "name": "Universitätsklinikum Traunsbeck AöR",
+   "country": "DE",
+   "domain": "klinikum.uni-traunsbeck.de"
+  },
+  "b": {
+   "name": "Universität Traunsbeck",
+   "country": "DE",
+   "domain": "uni-traunsbeck.de"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p116",
+  "a": {
+   "name": "SCI Les Jardins de Malvoisine",
+   "country": "FR",
+   "registry_id": "449 301 720"
+  },
+  "b": {
+   "name": "Malvoisine Hôtellerie SARL",
+   "country": "FR",
+   "registry_id": "804 166 239"
+  },
+  "label": "related",
+  "decidable": false
+ },
+ {
+  "id": "p117",
+  "a": {
+   "name": "Siebeneicher Druckguss GmbH & Co. KG",
+   "country": "DE",
+   "registry_id": "HRA 4410"
+  },
+  "b": {
+   "name": "Siebeneicher Druckguss Verwaltungs-GmbH",
+   "country": "DE",
+   "registry_id": "HRB 12077"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p118",
+  "a": {
+   "name": "Anadolu Yapı İnşaat Taahhüt San. Tic. Ltd. Şti.",
+   "country": "TR",
+   "registry_id": "0682174037"
+  },
+  "b": {
+   "name": "Anadolu Yapı Ltd. Şti.",
+   "country": "TR"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p119",
+  "a": {
+   "name": "Veltrano S.p.A.",
+   "country": "IT",
+   "registry_id": "00852193465",
+   "domain": "veltrano.com"
+  },
+  "b": {
+   "name": "Veltrano France SAS",
+   "country": "FR",
+   "registry_id": "491 270 633",
+   "domain": "veltrano.com"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p120",
+  "a": {
+   "name": "Hotel Edelhof Betriebs GmbH",
+   "country": "AT",
+   "registry_id": "FN 267803d"
+  },
+  "b": {
+   "name": "Hotel Edelhof",
+   "country": "AT"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p121",
+  "a": {
+   "name": "Société Nouvelle des Établissements Courtavel",
+   "country": "FR",
+   "registry_id": "412 883 076"
+  },
+  "b": {
+   "name": "SN ETS COURTAVEL",
+   "country": "FR",
+   "registry_id": "412883076"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p122",
+  "a": {
+   "name": "Hollerbrunn Fensterbau GmbH",
+   "country": "AT"
+  },
+  "b": {
+   "name": "Hollerbrunn Fensterbau Gesellschaft m.b.H.",
+   "country": "AT",
+   "registry_id": "FN 218734v"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p123",
+  "a": {
+   "name": "Karaçınar Belediyesi",
+   "country": "TR",
+   "domain": "karacinar.bel.tr"
+  },
+  "b": {
+   "name": "Karaçınar Belediye Başkanlığı Fen İşleri Müdürlüğü",
+   "country": "TR"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p124",
+  "a": {
+   "name": "KSW",
+   "country": "CH",
+   "domain": "ksweissenberg.ch"
+  },
+  "b": {
+   "name": "Kantonsspital Weissenberg AG",
+   "country": "CH",
+   "registry_id": "CHE-277.651.096",
+   "domain": "ksweissenberg.ch"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p125",
+  "a": {
+   "name": "Nordhessische Metallverarbeitung GmbH",
+   "country": "DE",
+   "registry_id": "HRB 6618"
+  },
+  "b": {
+   "name": "NMV GmbH",
+   "country": "DE"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p126",
+  "a": {
+   "name": "Krummhorn Holding AG",
+   "country": "DE",
+   "registry_id": "HRB 7210",
+   "domain": "krummhorn.com"
+  },
+  "b": {
+   "name": "Krummhorn Pumpen GmbH",
+   "country": "DE",
+   "registry_id": "HRB 7344",
+   "domain": "krummhorn.com"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p127",
+  "a": {
+   "name": "Gebrüder Ostheimer Stahlbau GmbH & Co. KG",
+   "country": "DE",
+   "registry_id": "HRA 10482"
+  },
+  "b": {
+   "name": "Gebr. Ostheimer Stahlbau GmbH & Co KG",
+   "country": "DE"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p128",
+  "a": {
+   "name": "Comune di Roccaspinosa",
+   "country": "IT"
+  },
+  "b": {
+   "name": "Roccaspinosa Servizi S.r.l. - società in house del Comune di Roccaspinosa",
+   "country": "IT"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p129",
+  "a": {
+   "name": "Dr. Lienhart Ebensperger Rechtsanwalts GmbH",
+   "country": "AT",
+   "domain": "ebensperger.at"
+  },
+  "b": {
+   "name": "Rechtsanwälte Ebensperger",
+   "country": "AT",
+   "domain": "ebensperger.at"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p130",
+  "a": {
+   "name": "MG St. Wendelin a. Forst",
+   "country": "AT"
+  },
+  "b": {
+   "name": "Marktgemeinde Sankt Wendelin am Forst",
+   "country": "AT"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p131",
+  "a": {
+   "name": "SARL Dupont Plomberie",
+   "country": "FR",
+   "registry_id": "392 761 045",
+   "domain": "dupont-plomberie-lille.fr"
+  },
+  "b": {
+   "name": "Dupond Plomberie SARL",
+   "country": "FR",
+   "registry_id": "538 406 174",
+   "domain": "dupond-sanitaire.fr"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p132",
+  "a": {
+   "name": "Alpha Consulting SA",
+   "country": "CH",
+   "registry_id": "CHE-205.937.180 TVA",
+   "domain": "alpha-conseil.ch"
+  },
+  "b": {
+   "name": "Alpha Consulting GmbH",
+   "country": "CH",
+   "registry_id": "CHE-284.160.946",
+   "domain": "alphaconsulting-zug.ch"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p133",
+  "a": {
+   "name": "Wetterstadl Deutschland GmbH",
+   "country": "DE",
+   "domain": "wetterstadl.com"
+  },
+  "b": {
+   "name": "Wetterstadl Handels GmbH",
+   "country": "AT",
+   "domain": "wetterstadl.com"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p134",
+  "a": {
+   "name": "Immobilien Siegelmann GmbH",
+   "country": "DE",
+   "domain": "siegelmann.de"
+  },
+  "b": {
+   "name": "Siedelmann Immobilien GmbH",
+   "country": "DE",
+   "domain": "siedelmann-immo.de"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p135",
+  "a": {
+   "name": "Nordlicht Reinigung AG, Zweigniederlassung Bern",
+   "country": "CH",
+   "registry_id": "CHE-419.273.602",
+   "role": "branch"
+  },
+  "b": {
+   "name": "Nordlicht Reinigung AG",
+   "country": "CH",
+   "registry_id": "CHE-180.367.525"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p136",
+  "a": {
+   "name": "Pixelkranich GmbH",
+   "country": "DE",
+   "registry_id": "HRB 51902"
+  },
+  "b": {
+   "name": "Pixelkranich UG (haftungsbeschränkt)",
+   "country": "DE",
+   "registry_id": "HRB 51902"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p137",
+  "a": {
+   "name": "Holzwurf Baustoffhandel AG",
+   "country": "CH"
+  },
+  "b": {
+   "name": "Holzwurf Matériaux SA",
+   "country": "CH",
+   "registry_id": "CHE-331.902.762"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p138",
+  "a": {
+   "name": "FF Obermoosdorf",
+   "country": "AT"
+  },
+  "b": {
+   "name": "Freiwillige Feuerwehr Untermoosdorf",
+   "country": "AT"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p139",
+  "a": {
+   "name": "Hansen Sanitär GmbH",
+   "country": "DE",
+   "registry_id": "HRB 5538 (Amtsgericht Flensburg)"
+  },
+  "b": {
+   "name": "Hansen Sanitär GmbH",
+   "country": "DE",
+   "registry_id": "HRB 1201 (Amtsgericht Kiel)",
+   "domain": "hansen-sanitaer-kiel.de"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p140",
+  "a": {
+   "name": "Müller Bau GmbH",
+   "country": "DE",
+   "registry_id": "HRB 9043"
+  },
+  "b": {
+   "name": "Mueller Bau GmbH",
+   "country": "DE"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p141",
+  "a": {
+   "name": "Fratelli Zamparutti & C. S.n.c.",
+   "country": "IT"
+  },
+  "b": {
+   "name": "F.lli Zamparutti e C. snc",
+   "country": "IT",
+   "registry_id": "01476203854"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p142",
+  "a": {
+   "name": "Garage Moser AG",
+   "country": "CH"
+  },
+  "b": {
+   "name": "Garage Moser & Söhne AG",
+   "country": "CH",
+   "registry_id": "CHE-107.294.607"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p143",
+  "a": {
+   "name": "Azienda Sanitaria Locale Valdorsa",
+   "country": "IT"
+  },
+  "b": {
+   "name": "ASL Valdorsa",
+   "country": "IT",
+   "domain": "aslvaldorsa.it"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p144",
+  "a": {
+   "name": "Meyerhans Treuhand AG",
+   "country": "CH",
+   "registry_id": "CHE-107.335.821"
+  },
+  "b": {
+   "name": "Fiduvanta AG",
+   "country": "CH",
+   "registry_id": "CHE-107.335.821 MWST",
+   "domain": "fiduvanta.ch"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p145",
+  "a": {
+   "name": "Joern Wieckhorst Malerbetrieb e. Kfm.",
+   "country": "DE",
+   "registry_id": "HRA5521"
+  },
+  "b": {
+   "name": "Malerbetrieb Jörn Wieckhorst e.K.",
+   "country": "DE",
+   "registry_id": "HRA 5521"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p146",
+  "a": {
+   "name": "WV Mittl. Schwemmbachtal",
+   "country": "AT"
+  },
+  "b": {
+   "name": "Wasserverband Mittleres Schwemmbachtal",
+   "country": "AT"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p147",
+  "a": {
+   "name": "Toroslu Enerji Üretim A.Ş.",
+   "country": "TR",
+   "domain": "enerji.torosluholding.com.tr"
+  },
+  "b": {
+   "name": "Toroslu Holding A.Ş.",
+   "country": "TR",
+   "domain": "torosluholding.com.tr"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p148",
+  "a": {
+   "name": "HDR Invest SAS",
+   "country": "FR",
+   "registry_id": "790 246 151"
+  },
+  "b": {
+   "name": "Boulangerie Au Blé Tendre",
+   "country": "FR"
+  },
+  "label": "same",
+  "decidable": false
+ },
+ {
+  "id": "p149",
+  "a": {
+   "name": "Soleil Énergie SAS",
+   "country": "FR",
+   "registry_id": "754 102 689",
+   "domain": "soleil-energie.fr"
+  },
+  "b": {
+   "name": "Soleil Energies SARL",
+   "country": "FR",
+   "registry_id": "880219431",
+   "domain": "soleil-energies-83.fr"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p150",
+  "a": {
+   "name": "Edil Nuova 2000 Srl",
+   "country": "IT",
+   "registry_id": "01635294083"
+  },
+  "b": {
+   "name": "Nuova Edil Srl",
+   "country": "IT",
+   "registry_id": "02406371837"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p151",
+  "a": {
+   "name": "Transports Escarguel SARL",
+   "country": "FR",
+   "registry_id": "325 708 147"
+  },
+  "b": {
+   "name": "TRANSPORTS ESCARGUEL SAS",
+   "country": "FR",
+   "registry_id": "325708147"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p152",
+  "a": {
+   "name": "Stadt Brachenfeld, Der Magistrat, Hochbauamt",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Stadt Brachenfeld",
+   "country": "DE",
+   "domain": "brachenfeld.de"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p153",
+  "a": {
+   "name": "Yukarıkavak Belediyesi",
+   "country": "TR"
+  },
+  "b": {
+   "name": "Aşağıkavak Belediyesi",
+   "country": "TR"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p154",
+  "a": {
+   "name": "Evangelische Kirchengemeinde Talheide",
+   "country": "DE"
+  },
+  "b": {
+   "name": "Katholische Kirchengemeinde St. Marien Talheide",
+   "country": "DE"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p155",
+  "a": {
+   "name": "Farmacia San Marco",
+   "country": "IT"
+  },
+  "b": {
+   "name": "Farmacia San Marco S.n.c.",
+   "country": "IT"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p156",
+  "a": {
+   "name": "Donautal Bad GmbH",
+   "country": "AT"
+  },
+  "b": {
+   "name": "Donautal Dach GmbH",
+   "country": "AT"
+  },
+  "label": "different",
+  "decidable": false
+ },
+ {
+  "id": "p157",
+  "a": {
+   "name": "Pro Cura Spitex GmbH",
+   "country": "CH",
+   "registry_id": "CHE-178.204.635"
+  },
+  "b": {
+   "name": "Procura Immobilien AG",
+   "country": "CH",
+   "registry_id": "CHE-104.653.986"
+  },
+  "label": "different",
+  "decidable": true
+ },
+ {
+  "id": "p158",
+  "a": {
+   "name": "Stadt Grünwörth",
+   "country": "DE",
+   "domain": "gruenwoerth.de"
+  },
+  "b": {
+   "name": "Stadtwerke Grünwörth GmbH",
+   "country": "DE",
+   "domain": "stadtwerke-gruenwoerth.de"
+  },
+  "label": "related",
+  "decidable": true
+ },
+ {
+  "id": "p159",
+  "a": {
+   "name": "Atelier Cedre Bleu SASU",
+   "country": "FR",
+   "registry_id": "821304573",
+   "domain": "www.cedre-bleu.fr"
+  },
+  "b": {
+   "name": "L'Atelier du Cèdre Bleu",
+   "country": "FR",
+   "domain": "cedre-bleu.fr"
+  },
+  "label": "same",
+  "decidable": true
+ },
+ {
+  "id": "p160",
+  "a": {
+   "name": "Bäckerei Quendel GmbH",
+   "country": "DE"
+  },
+  "b": {
+   "name": "BÄCKEREI QUENDEL Filiale Südring",
+   "country": "DE",
+   "role": "branch"
+  },
+  "label": "related",
+  "decidable": true
+ }
+]

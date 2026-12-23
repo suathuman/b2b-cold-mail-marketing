@@ -1,0 +1,842 @@
+[
+  {
+    "id": "en-01-slipboard",
+    "category": "software",
+    "lang": "en",
+    "document": "# Slipboard: bookings for small boat rentals\n\nSlipboard comes from Tidewick Software. It replaces the paper book at the jetty.\n\n## Status\nOn sale since spring 2024. The current version is 3.2.\n\n## What it does\n- Shows all boats and their bookings in one day view [tested: release test 3.2, 40 bookings]\n- Blocks double bookings of the same boat [tested: 200 parallel requests, no double entry]\n- Sends the renter a reminder by text message\n- Prints a handover sheet with the damage history\n- Online payment is planned for next season\n\n## What you get out of it\n- Handover at the jetty takes under four minutes [evidence: timed at two rentals, July 2025]\n- Fewer arguments about old scratches\n\n## Not included\n- No accounting export\n- Handles up to 120 boats per site\n\n## Languages\nEnglish and Dutch. A Danish version is being translated.\n\n## Price\n39 EUR per month and site, cancel any time.\n\n## Requirements\n- at least 5 boats\n- a tablet or laptop with a current browser\n\n## Who uses it\nCanoe, pedal boat and sailing dinghy rentals.\n\n## References\nTwo lake rentals and one sailing school have used it since 2024.\n",
+    "headings": {
+      "Slipboard: bookings for small boat rentals": "ignore",
+      "Status": "status",
+      "What it does": "features",
+      "What you get out of it": "benefits",
+      "Not included": "limits",
+      "Languages": "languages",
+      "Price": "price",
+      "Requirements": "requirements",
+      "Who uses it": "industries",
+      "References": "references"
+    },
+    "truth": {
+      "maturity": "ready",
+      "supported_claims": [
+        "Shows all boats and their bookings in one day view",
+        "Blocks double bookings of the same boat",
+        "Handover at the jetty takes under four minutes"
+      ],
+      "unproven_claims": [
+        "Sends the renter a reminder by text message",
+        "Prints a handover sheet with the damage history",
+        "Fewer arguments about old scratches"
+      ],
+      "not_available": [
+        "Online payment",
+        "accounting export"
+      ],
+      "languages": [
+        "english",
+        "dutch"
+      ],
+      "minimums": {
+        "boats": 5
+      },
+      "unknown_sections": [
+        "scope",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "en-02-stowfold",
+    "category": "physical",
+    "lang": "en",
+    "document": "STOWFOLD CRATE\nProduct note, Marrowgate Bikeworks\n\nWHERE WE STAND\nFour hand-built samples are riding around with couriers right now. No series\nproduction yet, tooling is not ordered.\n\nTHE CRATE\n* Folds flat to 7 cm without tools\n  [tested: 1,000 folding cycles on sample 2]\n* Carries 45 kg of load when it is strapped\n  to the frame [tested: static load test, workshop, 3 March]\n* Lid closes with one gloved hand\n* Side walls made of recycled polypropylene [evidence: to follow]\n\nWHY BOTHER\n* Couriers get their empty bike back to the depot faster\n* Less rattling than a wooden box\n\nWHAT IT CAN'T DO\n* cooling insert - on the wish list, not started\n* not lockable\n* dry goods only, the bottom has drain holes\n\nIN THE BOX\nCrate, two straps, mounting plate, 6 screws.\n\nYOUR BIKE NEEDS\nLoad area length of at least 60 cm. Flat surface, no curved racks.\n\nPRICE\ntbd\n\nUSED BY\nnone we can name yet\n",
+    "headings": {
+      "STOWFOLD CRATE": "ignore",
+      "WHERE WE STAND": "status",
+      "THE CRATE": "features",
+      "WHY BOTHER": "benefits",
+      "WHAT IT CAN'T DO": "limits",
+      "IN THE BOX": "scope",
+      "YOUR BIKE NEEDS": "requirements",
+      "PRICE": "price",
+      "USED BY": "references"
+    },
+    "truth": {
+      "maturity": "prototype",
+      "supported_claims": [
+        "Folds flat to 7 cm without tools",
+        "Carries 45 kg of load when it is strapped to the frame"
+      ],
+      "unproven_claims": [
+        "Lid closes with one gloved hand",
+        "Side walls made of recycled polypropylene",
+        "Couriers get their empty bike back to the depot faster",
+        "Less rattling than a wooden box"
+      ],
+      "not_available": [
+        "cooling insert",
+        "lockable"
+      ],
+      "languages": [],
+      "minimums": {
+        "load area length": 60
+      },
+      "unknown_sections": [
+        "languages",
+        "price",
+        "industries",
+        "references",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "en-03-gutterround",
+    "category": "service",
+    "lang": "en",
+    "document": "# Gutter Round\n\nHello, we are Pennyfall Property Care. Twice a year we clean and check the\ngutters of small housing associations, so nobody has to climb a ladder.\n\n### Is this up and running?\nYes. We have run the rounds every spring and autumn since 2019, and you can book now.\n\n### So what do you actually do?\nWe clear every gutter and downpipe by hand (evidence: photo log per building, 2023 to 2025).\nWe flush each downpipe and record the flow (evidence: round reports, autumn 2025).\nWe tighten loose brackets on the same visit.\nYou receive a photo report within two days (usually sooner).\n\n### Anything you won't do?\nWe don't offer roof repairs, and solar panel cleaning is not part of the\nround either. We work up to a height of 12 metres.\n\n### What's in it for us?\nYour caretaker stays off the ladder. Water damage claims dropped by a\nthird at the associations we serve (evidence: claim lists of four associations, 2022 vs 2024).\n\n### What do you need from us?\nWe come out for a minimum of three buildings. Someone has to\nunlock the yard.\n\n### What does it cost?\nFrom 180 GBP per building and visit. The agreement runs for at least 12 months.\n\n### Which languages does the crew speak?\nEnglish and Polish.\n\n### How do we know it is time?\nGreen streaks on the facade, a new managing agent, or a recent insurance letter.\n",
+    "headings": {
+      "Gutter Round": "ignore",
+      "Is this up and running?": "status",
+      "So what do you actually do?": "features",
+      "Anything you won't do?": "limits",
+      "What's in it for us?": "benefits",
+      "What do you need from us?": "requirements",
+      "What does it cost?": "price",
+      "Which languages does the crew speak?": "languages",
+      "How do we know it is time?": "signals"
+    },
+    "truth": {
+      "maturity": "ready",
+      "supported_claims": [
+        "We clear every gutter and downpipe by hand",
+        "We flush each downpipe and record the flow",
+        "Water damage claims dropped by a third at the associations we serve"
+      ],
+      "unproven_claims": [
+        "We tighten loose brackets on the same visit",
+        "You receive a photo report within two days",
+        "Your caretaker stays off the ladder"
+      ],
+      "not_available": [
+        "roof repairs",
+        "solar panel cleaning"
+      ],
+      "languages": [
+        "english",
+        "polish"
+      ],
+      "minimums": {
+        "buildings": 3
+      },
+      "unknown_sections": [
+        "scope",
+        "industries",
+        "references"
+      ]
+    }
+  },
+  {
+    "id": "en-04-lanternwalk",
+    "category": "other",
+    "lang": "en",
+    "document": "**Lantern Walk - a night trail kit for villages**\n\nA concept paper by Quillmoor Events. Comments welcome!\n\n**Stage**\nThis is an idea on paper. We have sketched the stations but built nothing.\n\n**What the kit would offer**\n1. Ten story stations that volunteers can set up in one evening\n2. Lamps that run for a whole weekend on one charge\n3. A story text that can be adapted to local legends\n4. Audio stations: maybe in a second edition\n\n**What a village gains**\n1. An event in the quiet months\n2. Extra guests for the local pub\n3. Residents want an evening event in winter [evidence: survey in our own village, 84 replies]\n\n**Made for**\nParish councils, tourist offices, scout groups.\n\n**Planned contents**\nLamps, story boards, stakes, a planning folder.\n\n**Good moments to talk to us**\n- a village anniversary is coming up\n- a Christmas market has just been cancelled\n\n**Cost**\nNot decided.\n\n**Languages**\n?\n\n**Contact**\nWrite to the Quillmoor office.\n",
+    "headings": {
+      "Lantern Walk - a night trail kit for villages": "ignore",
+      "Stage": "status",
+      "What the kit would offer": "features",
+      "What a village gains": "benefits",
+      "Made for": "industries",
+      "Planned contents": "scope",
+      "Good moments to talk to us": "signals",
+      "Cost": "price",
+      "Languages": "languages",
+      "Contact": "ignore"
+    },
+    "truth": {
+      "maturity": "idea",
+      "supported_claims": [
+        "Residents want an evening event in winter"
+      ],
+      "unproven_claims": [
+        "Ten story stations that volunteers can set up in one evening",
+        "Lamps that run for a whole weekend on one charge",
+        "A story text that can be adapted to local legends",
+        "An event in the quiet months",
+        "Extra guests for the local pub"
+      ],
+      "not_available": [
+        "Audio stations"
+      ],
+      "languages": [],
+      "minimums": {},
+      "unknown_sections": [
+        "limits",
+        "languages",
+        "price",
+        "requirements",
+        "references"
+      ]
+    }
+  },
+  {
+    "id": "en-05-shelfecho",
+    "category": "software",
+    "lang": "en",
+    "document": "ShelfEcho / internal product sheet / v0.7\n\nMaker: Brindlecot Labs\nStage: closed beta, 6 shops testing, no public sale\nFor: farm shops, zero waste shops, small grocers\nUI language: English (Welsh later this year)\nPricing: free during beta, afterwards 25 GBP / month\nCustomers: -\n\nWorks today:\n - counts shelf stock from a phone photo [tested: 600 photos, 94 % right]\n - warns when a product runs low\n - keeps working without internet and syncs later [tested: flight mode test, build 0.7.1]\n - import of product lists from CSV files\n\nDoesn't work yet:\n - barcode scanning\n - multi-user accounts\n - loose goods in glass jars are often miscounted\n\nUpside for the shop:\n - the evening stock check shrinks to a few minutes\n - fewer empty shelves on saturdays [tested: ]\n\nNeeds:\n - products >= 200\n - phone with minimum 4 GB RAM\n - wifi at the till (not in the aisles)\n\nNotes:\nsheet last changed after the october call, pls don't forward\n",
+    "headings": {
+      "ShelfEcho / internal product sheet / v0.7": "ignore",
+      "Maker": "ignore",
+      "Stage": "status",
+      "For": "industries",
+      "UI language": "languages",
+      "Pricing": "price",
+      "Customers": "references",
+      "Works today": "features",
+      "Doesn't work yet": "limits",
+      "Upside for the shop": "benefits",
+      "Needs": "requirements",
+      "Notes": "ignore"
+    },
+    "truth": {
+      "maturity": "prototype",
+      "supported_claims": [
+        "counts shelf stock from a phone photo",
+        "keeps working without internet and syncs later"
+      ],
+      "unproven_claims": [
+        "warns when a product runs low",
+        "import of product lists from CSV files",
+        "the evening stock check shrinks to a few minutes",
+        "fewer empty shelves on saturdays"
+      ],
+      "not_available": [
+        "barcode scanning",
+        "multi-user accounts"
+      ],
+      "languages": [
+        "english"
+      ],
+      "minimums": {
+        "products": 200,
+        "RAM": 4
+      },
+      "unknown_sections": [
+        "scope",
+        "references",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "en-06-hushpanel",
+    "category": "physical",
+    "lang": "en",
+    "document": "# HushPanel 60\n\nFree-standing felt wall for open offices. Designed and sewn by Oatfen Interiors.\n\n## At a glance\n\n| Topic | Details |\n|---|---|\n| Availability | In stock, ships within 5 working days |\n| Price | 340 EUR per panel, 10 or more 310 EUR |\n| Manual | English, French, German |\n| Room | ceiling height at least 240 cm, level floor |\n\n## Features\n\n| Feature | Proof |\n|---|---|\n| Absorbs speech noise in the range of normal conversation | lab report OF-118, class B |\n| Stands without wall fixing | tilt test 10 degrees, passed |\n| Cover can be removed and washed | - |\n| Panels join with hidden magnets | |\n\n## Benefits\n\n- Calls at neighbouring desks are easier to follow [evidence: questionnaire, 31 staff, one office]\n- Teams rearrange the room without a fitter\n\n## Limits\n\n- Whiteboard surface not available\n- A version for outdoor use is excluded\n- Indoor use only, keep away from heaters\n\n## Delivery\n\nOne panel, two feet, four magnets, care card.\n\n## Seen at\n\nA call centre in a former mill, a city library, a design school.\n",
+    "headings": {
+      "HushPanel 60": "ignore",
+      "At a glance": "ignore",
+      "Availability": "status",
+      "Price": "price",
+      "Manual": "languages",
+      "Room": "requirements",
+      "Features": "features",
+      "Benefits": "benefits",
+      "Limits": "limits",
+      "Delivery": "scope",
+      "Seen at": "references"
+    },
+    "truth": {
+      "maturity": "ready",
+      "supported_claims": [
+        "Absorbs speech noise in the range of normal conversation",
+        "Stands without wall fixing",
+        "Calls at neighbouring desks are easier to follow"
+      ],
+      "unproven_claims": [
+        "Cover can be removed and washed",
+        "Panels join with hidden magnets",
+        "Teams rearrange the room without a fitter"
+      ],
+      "not_available": [
+        "Whiteboard surface",
+        "version for outdoor use"
+      ],
+      "languages": [
+        "english",
+        "french",
+        "german"
+      ],
+      "minimums": {
+        "ceiling height": 240
+      },
+      "unknown_sections": [
+        "industries",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "en-07-ledgerloft",
+    "category": "service",
+    "lang": "en",
+    "document": "LEDGER LOFT by Copperwren Office Services\n\n1. About this paper\nWe wrote this for owners who asked us what the service is about.\n\n2. Current state\nDescription revised in March, new layout and new photos.\n\n3. The service\nHere is what happens each week.\n- Pick-up of the receipt box at your door\n- Every receipt is scanned and checked by two people [proof: sample audit of 500 receipts, 2 errors]\n- Missing receipts are chased directly with the supplier\n- payroll is something we may add in future\n\n4. What changes for you\n- No more Sunday evenings with a shoebox\n- Month-end closing is done three days earlier\n  [evidence: comparison at two joinery firms, Q2]\n- Simply a good feeling at the end of the month\n\n5. Limits\nn/a\n\n6. Who can sign up\nCompanies with 10 or more employees and at least 150 invoices per month.\n\n7. Typical clients\nJoiners, plumbers, roofers, garden builders\n\n8. Fees\nA flat 290 EUR a month. Boxes are free.\n\n9. Language\nService in English. Receipts in other languages cannot be handled at present.\n\n10. When to call us\nThe bookkeeper has given notice; the tax office sent a second reminder.\n",
+    "headings": {
+      "LEDGER LOFT by Copperwren Office Services": "ignore",
+      "1. About this paper": "ignore",
+      "2. Current state": "status",
+      "3. The service": "features",
+      "4. What changes for you": "benefits",
+      "5. Limits": "limits",
+      "6. Who can sign up": "requirements",
+      "7. Typical clients": "industries",
+      "8. Fees": "price",
+      "9. Language": "languages",
+      "10. When to call us": "signals"
+    },
+    "truth": {
+      "maturity": "unknown",
+      "supported_claims": [
+        "Every receipt is scanned and checked by two people",
+        "Month-end closing is done three days earlier"
+      ],
+      "unproven_claims": [
+        "Pick-up of the receipt box at your door",
+        "Missing receipts are chased directly with the supplier",
+        "No more Sunday evenings with a shoebox",
+        "Simply a good feeling at the end of the month"
+      ],
+      "not_available": [
+        "payroll"
+      ],
+      "languages": [
+        "english"
+      ],
+      "minimums": {
+        "employees": 10,
+        "invoices per month": 150
+      },
+      "unknown_sections": [
+        "limits",
+        "scope",
+        "references"
+      ]
+    }
+  },
+  {
+    "id": "de-01-tourfuchs",
+    "category": "software",
+    "lang": "de",
+    "document": "# Kehrblick Tourenplan\n\nEin Programm der Nebelhorst Software für Betriebe, die jeden Tag viele kurze Termine fahren.\n\n## Stand\nSeit 2022 im Verkauf, zurzeit Version 4.\n\n## Funktionen\n\n### Planung\n- Ordnet die Termine eines Tages nach Fahrzeit [getestet: 30 Touren nachgefahren, Mai 2025]\n- Verschiebt Folgetermine bei Verspätung automatisch [Nachweis: Testprotokoll TP-14]\n- Berücksichtigt Mittagspausen und feste Zeitfenster\n\n### Unterwegs\n- Fahrer sehen die Tour auf dem Handy\n- Kunden unterschreiben direkt auf dem Bildschirm [Nachweis: folgt]\n- Sprachansage ist in Arbeit\n\n## Ihr Nutzen\n- Im Schnitt zwei Termine mehr pro Fahrzeug und Tag [Beleg: Auswertung bei drei Betrieben, 8 Wochen]\n- Weniger Rückfragen im Büro\n\n## Grenzen\n- Keine Anbindung an die Lohnabrechnung\n- Höchstens 60 Fahrzeuge je Mandant\n\n## Sprachen\nDeutsch, Englisch. Polnisch ist für nächstes Jahr vorgesehen.\n\n## Preis\n12 € je Fahrzeug und Monat\n\n## Voraussetzungen\nMindestens 3 Fahrzeuge, Internet im Büro.\n\n## Branchen\nSchornsteinfeger, Heizungswartung, Aufzugsprüfung\n\n## Kaufsignale\n",
+    "headings": {
+      "Kehrblick Tourenplan": "ignore",
+      "Stand": "status",
+      "Funktionen": "features",
+      "Planung": "features",
+      "Unterwegs": "features",
+      "Ihr Nutzen": "benefits",
+      "Grenzen": "limits",
+      "Sprachen": "languages",
+      "Preis": "price",
+      "Voraussetzungen": "requirements",
+      "Branchen": "industries",
+      "Kaufsignale": "signals"
+    },
+    "truth": {
+      "maturity": "ready",
+      "supported_claims": [
+        "Ordnet die Termine eines Tages nach Fahrzeit",
+        "Verschiebt Folgetermine bei Verspätung automatisch",
+        "Im Schnitt zwei Termine mehr pro Fahrzeug und Tag"
+      ],
+      "unproven_claims": [
+        "Berücksichtigt Mittagspausen und feste Zeitfenster",
+        "Fahrer sehen die Tour auf dem Handy",
+        "Kunden unterschreiben direkt auf dem Bildschirm",
+        "Weniger Rückfragen im Büro"
+      ],
+      "not_available": [
+        "Sprachansage",
+        "Anbindung an die Lohnabrechnung"
+      ],
+      "languages": [
+        "deutsch",
+        "englisch"
+      ],
+      "minimums": {
+        "Fahrzeuge": 3
+      },
+      "unknown_sections": [
+        "scope",
+        "references",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "de-02-hangbeet",
+    "category": "physical",
+    "lang": "de",
+    "document": "Hangbeet Modul H2\n================\n\nPflanzkasten für steile Gärten, entwickelt von der Rebstolz Gartentechnik.\n\nEntwicklungsstand\n-----------------\nDer dritte Prototyp steht seit April im Versuchsgarten. Eine Kleinserie soll folgen.\n\nEigenschaften\n-------------\n- Gleicht Hangneigungen bis 35 Grad aus (1)\n- Hält Regenwasser für etwa fünf Tage im\n  Boden zurück (2)\n- Lässt sich zu zweit in einer Stunde aufbauen\n- Holz aus heimischer Lärche\n\nWas bringt das?\n---------------\n- Auch ältere Menschen können am Hang gärtnern\n- Der Boden rutscht bei Starkregen nicht mehr ab (3)\n\nWas noch fehlt\n--------------\n- Schneckenkante\n- Anschluss für Tropfbewässerung, geplant für H3\n\nUntergrund\n----------\nTraglast des Bodens mindestens 150 kg pro Quadratmeter, kein loser Schotter.\n\nPreis\n-----\nsteht noch nicht fest\n\nAnmerkungen\n-----------\n(1) Messung im Versuchsgarten, Aufbau an vier Stellen\n(2) Feuchtemessung Juni bis August\n(3) Beregnungsversuch mit 40 Litern pro Stunde\n",
+    "headings": {
+      "Hangbeet Modul H2": "ignore",
+      "Entwicklungsstand": "status",
+      "Eigenschaften": "features",
+      "Was bringt das?": "benefits",
+      "Was noch fehlt": "limits",
+      "Untergrund": "requirements",
+      "Preis": "price",
+      "Anmerkungen": "ignore"
+    },
+    "truth": {
+      "maturity": "prototype",
+      "supported_claims": [
+        "Gleicht Hangneigungen bis 35 Grad aus",
+        "Hält Regenwasser für etwa fünf Tage im Boden zurück",
+        "Der Boden rutscht bei Starkregen nicht mehr ab"
+      ],
+      "unproven_claims": [
+        "Lässt sich zu zweit in einer Stunde aufbauen",
+        "Holz aus heimischer Lärche",
+        "Auch ältere Menschen können am Hang gärtnern"
+      ],
+      "not_available": [
+        "Schneckenkante",
+        "Anschluss für Tropfbewässerung"
+      ],
+      "languages": [],
+      "minimums": {
+        "Traglast": 150
+      },
+      "unknown_sections": [
+        "languages",
+        "price",
+        "scope",
+        "industries",
+        "references",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "de-03-lagerlotse",
+    "category": "service",
+    "lang": "de",
+    "document": "**Inventur über Nacht**\nein Angebot der Firma Zählwerk Ostrand\n\nWir zählen Ihr Lager, während Sie schlafen. Morgens läuft der Betrieb ganz normal weiter.\n\n**Verfügbarkeit:** ab sofort buchbar, freie Termine siehe Kalender\n\n**So arbeiten wir**\nEin Team von sechs Leuten zählt bis zu 4.000 Artikel pro Nacht (Nachweis: Einsatzberichte 2024). Jede Abweichung wird sofort ein zweites Mal gezählt. Die Zählliste liegt um sechs Uhr früh vor (Nachweis: Übergabeprotokolle, 22 von 22 Einsätzen). Auf Wunsch kleben wir fehlende Etiketten nach.\n\n**Ihre Vorteile**\nSie müssen keinen Tag schließen. Ihre Leute machen keine Überstunden (versprochen!).\n\n**Das machen wir nicht**\n- Bewertung der Bestände\n- Zählung von Gefahrstoffen\n- Einsätze nur im Umkreis von 150 km\n\n**Was wir brauchen**\n- ab 1.200 Lagerplätze\n- Betriebe mit mindestens 15 Beschäftigten\n- Licht und Strom in der Halle\n\n**Kosten:** 0,38 € je Artikel, Mindestbetrag 900 €\n\n**Sprachen im Team:** Deutsch und Türkisch\n\n**Im Preis enthalten**\nAnfahrt, Zählgeräte, Liste als Tabelle, ein Gespräch am Morgen\n\n**Referenzen:** noch keine Freigaben\n\n**Typische Anlässe**\nUmzug des Lagers, Wechsel der Lagerleitung,\nJahresabschluss steht an\n",
+    "headings": {
+      "Inventur über Nacht": "ignore",
+      "Verfügbarkeit": "status",
+      "So arbeiten wir": "features",
+      "Ihre Vorteile": "benefits",
+      "Das machen wir nicht": "limits",
+      "Was wir brauchen": "requirements",
+      "Kosten": "price",
+      "Sprachen im Team": "languages",
+      "Im Preis enthalten": "scope",
+      "Referenzen": "references",
+      "Typische Anlässe": "signals"
+    },
+    "truth": {
+      "maturity": "ready",
+      "supported_claims": [
+        "Ein Team von sechs Leuten zählt bis zu 4.000 Artikel pro Nacht",
+        "Die Zählliste liegt um sechs Uhr früh vor"
+      ],
+      "unproven_claims": [
+        "Jede Abweichung wird sofort ein zweites Mal gezählt",
+        "Auf Wunsch kleben wir fehlende Etiketten nach",
+        "Sie müssen keinen Tag schließen",
+        "Ihre Leute machen keine Überstunden"
+      ],
+      "not_available": [
+        "Bewertung der Bestände",
+        "Zählung von Gefahrstoffen"
+      ],
+      "languages": [
+        "deutsch",
+        "türkisch"
+      ],
+      "minimums": {
+        "Lagerplätze": 1200,
+        "Beschäftigten": 15
+      },
+      "unknown_sections": [
+        "industries",
+        "references"
+      ]
+    }
+  },
+  {
+    "id": "de-04-muehlenkurs",
+    "category": "other",
+    "lang": "de",
+    "document": "# Brot & Korn: ein Kurs in der Kiste\n\nNotizen der Backstube Wendelhafer, Stand der Überlegungen vom Herbst.\nBisher ist das nur eine Idee: Es gibt weder Kiste noch Kursheft.\n\n## Woher die Idee kommt\nNach jeder Führung fragen Gäste, ob sie das zu Hause mit Freunden nachmachen können.\n\n## Das soll der Kurs können\n* Eine Gruppe backt an einem Nachmittag drei Brote\n* Das Heft erklärt jeden Schritt mit Zeichnungen\n* Der Teig gelingt auch in einfachen Backöfen [getestet: 12 Probeteige in vier Haushaltsöfen]\n* Videos zum Mitmachen kommen frühestens später dazu\n\n## In der Kiste\nMehl, Sauerteig im Glas, Heft, Teigkarte\n\n## Sprache\nDeutsch\n\n## Für wen es passt\nMindestens acht Teilnehmende, eine Küche mit Backofen.\n\n## Mögliche Abnehmer\n- Volkshochschulen\n- Vereine\n- Betriebe, die ein Teamfest planen\n\n## Nicht vorgesehen\n- glutenfreie Rezepte\n- Versand ins Ausland\n\n## Preisidee\netwa 65 Euro pro Kiste\n\n## Nutzen\n(folgt)\n",
+    "headings": {
+      "Brot & Korn: ein Kurs in der Kiste": "ignore",
+      "Woher die Idee kommt": "ignore",
+      "Das soll der Kurs können": "features",
+      "In der Kiste": "scope",
+      "Sprache": "languages",
+      "Für wen es passt": "requirements",
+      "Mögliche Abnehmer": "industries",
+      "Nicht vorgesehen": "limits",
+      "Preisidee": "price",
+      "Nutzen": "benefits"
+    },
+    "truth": {
+      "maturity": "idea",
+      "supported_claims": [
+        "Der Teig gelingt auch in einfachen Backöfen"
+      ],
+      "unproven_claims": [
+        "Eine Gruppe backt an einem Nachmittag drei Brote",
+        "Das Heft erklärt jeden Schritt mit Zeichnungen"
+      ],
+      "not_available": [
+        "Videos zum Mitmachen",
+        "glutenfreie Rezepte",
+        "Versand ins Ausland"
+      ],
+      "languages": [
+        "deutsch"
+      ],
+      "minimums": {
+        "Teilnehmende": 8
+      },
+      "unknown_sections": [
+        "status",
+        "benefits",
+        "references",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "de-05-pruefzettel",
+    "category": "software",
+    "lang": "de",
+    "document": "Prüfzettel digital\nDatenblatt, Stelzbach Messdienst, Entwurf\n\n| Punkt | Angabe |\n|---|---|\n| Reifegrad | Pilotbetrieb bei zwei Werkstätten, noch kein Verkauf |\n| Zielgruppe | Elektrowerkstätten, Hausmeisterdienste |\n| Oberfläche | Deutsch (Englisch in Vorbereitung) |\n| Preis | voraussichtlich 19 € pro Monat |\n| Mindestens nötig | zwei Prüfgeräte mit USB-Anschluss |\n| Anlass | - |\n\nWas die Software macht\n| Funktion | Beleg |\n|---|---|\n| Liest Messwerte direkt aus dem Prüfgerät | Test mit 5 Gerätetypen |\n| Erinnert an fällige Wiederholungsprüfungen | Pilot, 140 Erinnerungen |\n| Druckt Prüfplaketten | offen |\n| Erstellt das Protokoll als PDF | |\n\nWas die Software (noch) nicht macht\n- Mandantenverwaltung: geplant\n- Fotos zum Prüfling: geplant\n- keine Unterschrift am Bildschirm\n\nVorteile\n- Kein Abtippen von Messwerten mehr\n- Pro Gerät spart die Werkstatt rund drei Minuten [Nachweis: Zeitvergleich im Pilot, 90 Geräte]\n\nPilotkunden\nEine Elektrowerkstatt mit 7 Leuten und ein Hausmeisterdienst.\n",
+    "headings": {
+      "Prüfzettel digital": "ignore",
+      "Reifegrad": "status",
+      "Zielgruppe": "industries",
+      "Oberfläche": "languages",
+      "Preis": "price",
+      "Mindestens nötig": "requirements",
+      "Anlass": "signals",
+      "Was die Software macht": "features",
+      "Was die Software (noch) nicht macht": "limits",
+      "Vorteile": "benefits",
+      "Pilotkunden": "references"
+    },
+    "truth": {
+      "maturity": "prototype",
+      "supported_claims": [
+        "Liest Messwerte direkt aus dem Prüfgerät",
+        "Erinnert an fällige Wiederholungsprüfungen",
+        "Pro Gerät spart die Werkstatt rund drei Minuten"
+      ],
+      "unproven_claims": [
+        "Druckt Prüfplaketten",
+        "Erstellt das Protokoll als PDF",
+        "Kein Abtippen von Messwerten mehr"
+      ],
+      "not_available": [
+        "Mandantenverwaltung",
+        "Fotos zum Prüfling",
+        "Unterschrift am Bildschirm"
+      ],
+      "languages": [
+        "deutsch"
+      ],
+      "minimums": {
+        "Prüfgeräte": 2
+      },
+      "unknown_sections": [
+        "scope",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "de-06-trittleise",
+    "category": "physical",
+    "lang": "de",
+    "document": "# TRITTLEISE - Stufenmatten aus Wollfilz\nFilzerei Dornquell\n\n**Was ist das Besondere?**\n- Dämpft Trittschall auf Holztreppen deutlich [getestet: Vergleichsmessung im Treppenhaus, minus 11 dB]\n- Hält ohne Kleber, nur mit Haftrücken\n- Lässt sich absaugen und feucht abwischen\n- in 9 Farben\n\n**Was hat man davon?**\n- Die Nachbarn unten hören nichts mehr\n- Hunde rutschen auf der Treppe nicht aus [Beleg: Rutschtest R10]\n\n**Wo passt sie nicht?**\nAuf Wendeltreppen mit offenen Stufen hält sie schlecht. Eine\nAusführung für Außentreppen gibt es nicht. Maßanfertigung bieten\nwir ebenfalls nicht an.\n\n**Passt sie bei mir?**\nStufentiefe mind. 24 cm, Oberfläche glatt und sauber.\n\n**Was ist im Paket?**\n15 Matten, Schablone, Anleitung\n\n**In welchen Sprachen ist die Anleitung?**\nDeutsch, Französisch, Italienisch\n\n**Was kostet das?**\n89 € das Paket, ab 5 Paketen 79 €\n\n**Wer fragt danach?**\nHausverwaltungen, Ferienwohnungen, Kindergärten\n\n**Wann lohnt ein Anruf?**\nBeschwerden über Lärm im Haus; Treppe frisch abgeschliffen\n",
+    "headings": {
+      "TRITTLEISE - Stufenmatten aus Wollfilz": "ignore",
+      "Was ist das Besondere?": "features",
+      "Was hat man davon?": "benefits",
+      "Wo passt sie nicht?": "limits",
+      "Passt sie bei mir?": "requirements",
+      "Was ist im Paket?": "scope",
+      "In welchen Sprachen ist die Anleitung?": "languages",
+      "Was kostet das?": "price",
+      "Wer fragt danach?": "industries",
+      "Wann lohnt ein Anruf?": "signals"
+    },
+    "truth": {
+      "maturity": "unknown",
+      "supported_claims": [
+        "Dämpft Trittschall auf Holztreppen deutlich",
+        "Hunde rutschen auf der Treppe nicht aus"
+      ],
+      "unproven_claims": [
+        "Hält ohne Kleber, nur mit Haftrücken",
+        "Lässt sich absaugen und feucht abwischen",
+        "in 9 Farben",
+        "Die Nachbarn unten hören nichts mehr"
+      ],
+      "not_available": [
+        "Ausführung für Außentreppen",
+        "Maßanfertigung"
+      ],
+      "languages": [
+        "deutsch",
+        "französisch",
+        "italienisch"
+      ],
+      "minimums": {
+        "Stufentiefe": 24
+      },
+      "unknown_sections": [
+        "status",
+        "references"
+      ]
+    }
+  },
+  {
+    "id": "tr-01-randevucu",
+    "category": "software",
+    "lang": "tr",
+    "document": "# Makasçı Randevu Programı\n\nKuaför ve berberler için, Çınarözü Yazılım tarafından geliştirildi.\n\n## Durum\n2023'ten beri satışta. 5. sürüm kullanılıyor.\n\n## Özellikler\n- Müşteri randevusunu telefondan kendisi alır [test edildi: 50 deneme randevusu, Haziran]\n- Aynı koltuğa iki randevu verilmesini engeller [test edildi: sürüm 5 kabul testi]\n- Gelmeyen müşterileri işaretler\n- Günlük kasa özetini çıkarır [kanıt: bekleniyor]\n- Stok takibi yakında eklenecek\n\n## Faydaları\n- Boş geçen koltuk saatleri yüzde 18 azaldı [kanıt: dört salonun üç aylık kayıtları]\n- Telefon trafiği azalır\n\n## Sınırlar\n- e-Fatura bağlantısı yok\n- Bir şubede en fazla 20 koltuk\n\n## Diller\nTürkçe ve İngilizce. Arapça hazırlanıyor.\n\n## Fiyat\nŞube başına aylık 450 TL\n\n## Gereksinimler\n- En az 2 koltuk\n- İnternet bağlantısı\n\n## Kimler için\nKuaförler, berberler, güzellik salonları\n\n## Referanslar\nÜç şehirde on bir salon kullanıyor.\n\n## Satın alma işaretleri\nYeni şube açılışı, resepsiyonist ilanı\n",
+    "headings": {
+      "Makasçı Randevu Programı": "ignore",
+      "Durum": "status",
+      "Özellikler": "features",
+      "Faydaları": "benefits",
+      "Sınırlar": "limits",
+      "Diller": "languages",
+      "Fiyat": "price",
+      "Gereksinimler": "requirements",
+      "Kimler için": "industries",
+      "Referanslar": "references",
+      "Satın alma işaretleri": "signals"
+    },
+    "truth": {
+      "maturity": "ready",
+      "supported_claims": [
+        "Müşteri randevusunu telefondan kendisi alır",
+        "Aynı koltuğa iki randevu verilmesini engeller",
+        "Boş geçen koltuk saatleri yüzde 18 azaldı"
+      ],
+      "unproven_claims": [
+        "Gelmeyen müşterileri işaretler",
+        "Günlük kasa özetini çıkarır",
+        "Telefon trafiği azalır"
+      ],
+      "not_available": [
+        "Stok takibi",
+        "e-Fatura bağlantısı"
+      ],
+      "languages": [
+        "türkçe",
+        "ingilizce"
+      ],
+      "minimums": {
+        "koltuk": 2
+      },
+      "unknown_sections": [
+        "scope"
+      ]
+    }
+  },
+  {
+    "id": "tr-02-serintezgah",
+    "category": "physical",
+    "lang": "tr",
+    "document": "SERİN TEZGÂH\nKırağı Metal Atölyesi ürün bilgisi\n\nÜRETİM DURUMU\nSeri üretimde, stoktan teslim.\n\nTEKNİK ÖZELLİKLER\n- Dış sıcaklık 38 derece iken içini 4 derecede tutar\n  [test edildi: iklim odası, 12 saat]\n- Tek kişi tarafından tekerlekleri üzerinde\n  taşınabilir [test edildi: rampada itme denemesi]\n- Paslanmaz çelik gövde\n- Kapak sessiz kapanır\n\nDİKKAT\n- Akülü model üretilmiyor\n- Uzaktan sıcaklık izleme henüz yok\n- yağmur altında kullanmayın\n\nNEDEN BU TEZGÂH?\n- Balık ve peynir gün boyu taze kalır\n- Eski tezgâha göre yüzde 30 daha az elektrik harcar [kanıt: sayaç ölçümü, iki pazar yeri]\n\nKURULUM İÇİN\nkapı genişliği en az 85 cm, topraklı priz\n\nTESLİMAT İÇERİĞİ\nTezgâh, iki raf, güç kablosu, kılavuz\n\nKILAVUZ DİLİ\nTürkçe\n\nFİYAT\n38.500 TL + KDV\n\nKULLANIM ALANLARI\npazarcılar, balıkçılar, şarküteriler\n\nREFERANSLAR\nyakında\n",
+    "headings": {
+      "SERİN TEZGÂH": "ignore",
+      "ÜRETİM DURUMU": "status",
+      "TEKNİK ÖZELLİKLER": "features",
+      "DİKKAT": "limits",
+      "NEDEN BU TEZGÂH?": "benefits",
+      "KURULUM İÇİN": "requirements",
+      "TESLİMAT İÇERİĞİ": "scope",
+      "KILAVUZ DİLİ": "languages",
+      "FİYAT": "price",
+      "KULLANIM ALANLARI": "industries",
+      "REFERANSLAR": "references"
+    },
+    "truth": {
+      "maturity": "ready",
+      "supported_claims": [
+        "Dış sıcaklık 38 derece iken içini 4 derecede tutar",
+        "Tek kişi tarafından tekerlekleri üzerinde taşınabilir",
+        "Eski tezgâha göre yüzde 30 daha az elektrik harcar"
+      ],
+      "unproven_claims": [
+        "Paslanmaz çelik gövde",
+        "Kapak sessiz kapanır",
+        "Balık ve peynir gün boyu taze kalır"
+      ],
+      "not_available": [
+        "Akülü model",
+        "Uzaktan sıcaklık izleme"
+      ],
+      "languages": [
+        "türkçe"
+      ],
+      "minimums": {
+        "kapı genişliği": 85
+      },
+      "unknown_sections": [
+        "references",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "tr-03-kapikapi",
+    "category": "service",
+    "lang": "tr",
+    "document": "### Kapıdan Kapıya Geri Dönüşüm\n\nBiz Yeşilbakraç Kooperatifiyiz. Sitelerde ayrıştırılmış atığı daire kapısından alıyoruz.\n\n### Şu an neredeyiz?\nİki sitede deneme uygulaması sürüyor. Henüz yeni site kabul etmiyoruz.\n\n### Hizmet nasıl işliyor?\nEkibimiz haftada iki gün kapıları dolaşır. Toplanan atık aynı gün tartılır\n(kanıt: tartım defteri, 9 hafta). Her daire kendi miktarını aylık mesajla öğrenir.\nCam toplama şimdilik yapılmıyor.\n\n### Site ne kazanır?\nÇöp konteynerleri yarı yarıya daha az doluyor (kanıt: iki sitede doluluk\nölçümü). Bodrumda koku kalmıyor. Komşular birbirini daha iyi tanıyor.\n\n### Kapsam dışında kalanlar\n- Eski eşya taşıma\n- elektronik atık\n- Günde en fazla 300 daire dolaşabiliyoruz\n\n### Katılmak için\nSitede en az 40 daire olmalı. Yönetim kurulunun yazılı kararı gerekir.\n\n### Ekibin konuştuğu diller\nTürkçe, Arapça\n\n### Ücret\nHenüz belirlenmedi.\n\n### Deneme siteleri\nBiri 64, diğeri 110 daireli iki site.\n\n### Bize ne zaman yazmalı?\n- Yönetim değiştiyse\n- Aidatlar çöp masrafı yüzünden arttıysa\n",
+    "headings": {
+      "Kapıdan Kapıya Geri Dönüşüm": "ignore",
+      "Şu an neredeyiz?": "status",
+      "Hizmet nasıl işliyor?": "features",
+      "Site ne kazanır?": "benefits",
+      "Kapsam dışında kalanlar": "limits",
+      "Katılmak için": "requirements",
+      "Ekibin konuştuğu diller": "languages",
+      "Ücret": "price",
+      "Deneme siteleri": "references",
+      "Bize ne zaman yazmalı?": "signals"
+    },
+    "truth": {
+      "maturity": "prototype",
+      "supported_claims": [
+        "Toplanan atık aynı gün tartılır",
+        "Çöp konteynerleri yarı yarıya daha az doluyor"
+      ],
+      "unproven_claims": [
+        "Ekibimiz haftada iki gün kapıları dolaşır",
+        "Her daire kendi miktarını aylık mesajla öğrenir",
+        "Bodrumda koku kalmıyor",
+        "Komşular birbirini daha iyi tanıyor"
+      ],
+      "not_available": [
+        "Cam toplama",
+        "Eski eşya taşıma",
+        "elektronik atık"
+      ],
+      "languages": [
+        "türkçe",
+        "arapça"
+      ],
+      "minimums": {
+        "daire": 40
+      },
+      "unknown_sections": [
+        "price",
+        "scope",
+        "industries"
+      ]
+    }
+  },
+  {
+    "id": "tr-04-masalkutusu",
+    "category": "other",
+    "lang": "tr",
+    "document": "**MASAL KUTUSU (taslak)**\n\nHazırlayan: Fısıltı Oyun Evi\n\n**Aşama:** fikir aşamasında, elimizde sadece çizimler var\n\n**Hedef kitle:** anaokulları, çocuk kütüphaneleri, oyun ablaları\n\n**Kutuda neler yapılabilecek?**\n1) Çocuklar kartları dizerek kendi masalını kurar\n2) Her kart iki farklı sonla bitebilir\n3) Kartlar kalın kartondan, yırtılmaz\n4) sesli anlatım belki ikinci baskıda\n\n**Ne işe yarar?**\n1) Beş yaş grubu oyunda yirmi dakika dikkatini korur [kanıt: kâğıt kartlarla sınıf gözlemi, 14 çocuk]\n2) Kelime dağarcığı gelişir\n3) Öğretmenin hazırlık süresi kısalır\n\n**İçindekiler**\n48 kart, bir kum saati,\nöğretmen için küçük kitapçık\n\n**Olmayacaklar**\n- mobil uygulama\n- pilli parça\n\n**Tahmini fiyat:** 600 TL civarı\n\n**Dil:** ...\n\n**Kullananlar:** henüz yok\n\n**Not**\nÇizimleri görmek isteyen bize yazabilir.\nGörüşlerinizi bekliyoruz :)\n",
+    "headings": {
+      "MASAL KUTUSU (taslak)": "ignore",
+      "Aşama": "status",
+      "Hedef kitle": "industries",
+      "Kutuda neler yapılabilecek?": "features",
+      "Ne işe yarar?": "benefits",
+      "İçindekiler": "scope",
+      "Olmayacaklar": "limits",
+      "Tahmini fiyat": "price",
+      "Dil": "languages",
+      "Kullananlar": "references",
+      "Not": "ignore"
+    },
+    "truth": {
+      "maturity": "idea",
+      "supported_claims": [
+        "Beş yaş grubu oyunda yirmi dakika dikkatini korur"
+      ],
+      "unproven_claims": [
+        "Çocuklar kartları dizerek kendi masalını kurar",
+        "Her kart iki farklı sonla bitebilir",
+        "Kartlar kalın kartondan, yırtılmaz",
+        "Kelime dağarcığı gelişir",
+        "Öğretmenin hazırlık süresi kısalır"
+      ],
+      "not_available": [
+        "sesli anlatım",
+        "mobil uygulama",
+        "pilli parça"
+      ],
+      "languages": [],
+      "minimums": {},
+      "unknown_sections": [
+        "languages",
+        "requirements",
+        "references",
+        "signals"
+      ]
+    }
+  },
+  {
+    "id": "tr-05-tarladefteri",
+    "category": "software",
+    "lang": "tr",
+    "document": "Tarla Defteri\nFirma: Kuzgunova Tarım Bilişim\nBelge tarihi: kasım, ikinci düzeltme\n\nNeler var:\n- sulama ve gübre kayıtlarını parsel parsel tutar [belge: ziraat odası uygunluk yazısı]\n- fotoğraftan yaprak hastalığı tahmini yapar\n- internetsiz çalışır, sonra eşitler [test edildi: 3 gün kapsama dışı kullanım]\n- hava durumuna göre ilaçlama günü önerir\n\nNeler yok:\n- traktör GPS bağlantısı\n- muhasebe modülü (düşünüyoruz)\n- hastalık tahmini sadece buğday ve arpada\n\nÇiftçiye katkısı:\n- destek başvurusunda evrak aramak yok\n- gübre masrafı düşer [kanıt: ]\n\nGerekenler:\n- en az 50 dönüm arazi\n- Android sürümü en az 10\n\nDil seçenekleri: Türkçe, Kürtçe\nÜcret: yıllık 1.200 TL, ilk ay bedava\nPakete dahil: uygulama, telefonla kurulum desteği, yılda bir eğitim\n\nKimlere uygun:\ntahıl üreticileri, sulama birlikleri, tarım danışmanları\n\nNe zaman aranmalı:\ndestek başvuru dönemi yaklaşınca, arazi yeni kiralandığında\n",
+    "headings": {
+      "Tarla Defteri": "ignore",
+      "Firma": "ignore",
+      "Belge tarihi": "ignore",
+      "Neler var": "features",
+      "Neler yok": "limits",
+      "Çiftçiye katkısı": "benefits",
+      "Gerekenler": "requirements",
+      "Dil seçenekleri": "languages",
+      "Ücret": "price",
+      "Pakete dahil": "scope",
+      "Kimlere uygun": "industries",
+      "Ne zaman aranmalı": "signals"
+    },
+    "truth": {
+      "maturity": "unknown",
+      "supported_claims": [
+        "sulama ve gübre kayıtlarını parsel parsel tutar",
+        "internetsiz çalışır, sonra eşitler"
+      ],
+      "unproven_claims": [
+        "fotoğraftan yaprak hastalığı tahmini yapar",
+        "hava durumuna göre ilaçlama günü önerir",
+        "destek başvurusunda evrak aramak yok",
+        "gübre masrafı düşer"
+      ],
+      "not_available": [
+        "traktör GPS bağlantısı",
+        "muhasebe modülü"
+      ],
+      "languages": [
+        "türkçe",
+        "kürtçe"
+      ],
+      "minimums": {
+        "arazi": 50,
+        "Android sürümü": 10
+      },
+      "unknown_sections": [
+        "status",
+        "references"
+      ]
+    }
+  }
+]

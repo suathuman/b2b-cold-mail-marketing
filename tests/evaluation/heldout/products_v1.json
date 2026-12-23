@@ -1,0 +1,415 @@
+[
+ {
+  "id": "sw-en-rotaledger",
+  "category": "software",
+  "lang": "en",
+  "document": "# RotaLedger\n\nShift planning for care homes that still run on a whiteboard and a WhatsApp group.\n\n## Status\nLive since May 2025, 31 homes pay for it every month.\n\n## Features\n- Drag-and-drop rota for up to 12 weeks ahead [tested: 31 live homes, Nov 2026]\n- Rule checks\n  - warns when rest time between two shifts drops\n    below 11 hours [tested: unit suite + 4 homes, Sept 2026]\n  - flags missing night-qualified staff\n- Payroll export as CSV [evidence: export accepted by two payroll bureaus]\n- Planned: native iPhone app\n- SMS alerts for open shifts [tested: not yet]\n\n## Benefits\n- Managers get back about five hours a week\n- No installation needed, runs in the browser [evidence: used on home-owned tablets since launch]\n\n## Limits\n- Does not support split payroll across two legal entities\n- One time zone per account\n## Languages\n- English\n- Welsh\n- Polish (planned for summer)\n## Price\n- 89 GBP per home per month, no setup fee\n## Industries\n- Care homes\n- Supported living\n## Requirements\n- employees >= 25\n- monthly_shifts >= 1,200\n## Team\n- Two founders, one of them a former night nurse\n## References\n- Three homes in Swansea are happy to take a call\n",
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Drag-and-drop rota for up to 12 weeks ahead",
+    "warns when rest time between two shifts drops below 11 hours",
+    "Payroll export as CSV",
+    "No installation needed, runs in the browser"
+   ],
+   "unproven_claims": [
+    "flags missing night-qualified staff",
+    "SMS alerts for open shifts",
+    "Managers get back about five hours a week"
+   ],
+   "not_available": [
+    "native iPhone app",
+    "split payroll across two legal entities"
+   ],
+   "languages": [
+    "english",
+    "welsh"
+   ],
+   "minimums": {
+    "employees": 25,
+    "monthly_shifts": 1200
+   },
+   "unknown_sections": [
+    "scope",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "sw-de-belegfuchs",
+  "category": "software",
+  "lang": "de",
+  "document": "# Belegfuchs\n\nWir lesen Lieferscheine aus, damit im Büro niemand mehr abtippt.\n\n## Status\nGeschlossene Beta mit sechs Betrieben, die Beta endet im März. Danach erst Verkauf.\n\n## Funktionen\n- Liest gedruckte Lieferscheine per Handyfoto aus [tested: 840 Scheine aus der Beta, Trefferquote 96 %]\n- Erkennt handschriftliche Mengenkorrekturen\n- Übergabe an die Warenwirtschaft\n  - als CSV-Datei [tested: Import bei 3 Betrieben]\n  - per REST-Schnittstelle\n- geplant: automatischer Abgleich mit der Bestellung\n- Rechnungen werden noch nicht unterstützt\n\n## Nutzen\n- Weniger Rückfragen beim Fahrer, weil das Foto\n  direkt am Vorgang hängt\n- Kein Scanner nötig [evidence: alle sechs Beta-Betriebe arbeiten nur mit Handys]\n\n## Grenzen\n- maximal 300 Scheine pro Tag\n- funktioniert nicht ohne Internetverbindung\n\n## Sprachen\n- Deutsch\n\n## Voraussetzungen\n- lieferscheine_pro_monat >= 1.500\n- mitarbeiter >= 10\n\n## Branchen\n- Baustoffhandel\n- Getränkegroßhandel\n\n## Woran man passende Kunden erkennt\n- Stellenanzeige für Datenerfassung\n## Datenschutz\n- Server stehen in Nürnberg\n",
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Liest gedruckte Lieferscheine per Handyfoto aus",
+    "als CSV-Datei",
+    "Kein Scanner nötig"
+   ],
+   "unproven_claims": [
+    "Erkennt handschriftliche Mengenkorrekturen",
+    "per REST-Schnittstelle",
+    "Weniger Rückfragen beim Fahrer, weil das Foto direkt am Vorgang hängt"
+   ],
+   "not_available": [
+    "automatischer Abgleich mit der Bestellung",
+    "Rechnungen"
+   ],
+   "languages": [
+    "deutsch"
+   ],
+   "minimums": {
+    "lieferscheine_pro_monat": 1500,
+    "mitarbeiter": 10
+   },
+   "unknown_sections": [
+    "price",
+    "scope",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "sw-tr-tarlapusula",
+  "category": "software",
+  "lang": "tr",
+  "document": "# TarlaPusula\n\nKüçük çiftçiler için sulama takvimi. Ziraat mühendisi bir arkadaşımla düşündük.\n\n## Durum\nŞu an sadece fikir aşamasındayız, henüz yazılmış kod yok.\n\n## Özellikler\n- Parsel bazında haftalık sulama önerisi\n- Hava durumuna göre takvimi kendiliğinden kaydırma\n- İleride: toprak nem sensörü bağlantısı\n- Gübre hesabı yapmaz\n\n## Faydalar\n- Su faturasında düşüş bekliyoruz, oranı\n  henüz bilmiyoruz\n- Çiftçi hangi gün sulayacağını sabah telefonunda görür\n\n## Diller\n- Türkçe\n- Kürtçe\n\n## Fiyat\nHenüz belirlenmedi.\n\n## Sektörler\n- Tarım\n- Sulama birlikleri\n\n## Gereksinimler\n- dekar >= 50\n\n## Neden biz?\n- Ailemiz üç kuşaktır pamuk ekiyor\n- Konya'da 14 çiftçiyle konuştuk\n",
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "Parsel bazında haftalık sulama önerisi",
+    "Hava durumuna göre takvimi kendiliğinden kaydırma",
+    "Su faturasında düşüş bekliyoruz, oranı henüz bilmiyoruz",
+    "Çiftçi hangi gün sulayacağını sabah telefonunda görür"
+   ],
+   "not_available": [
+    "toprak nem sensörü bağlantısı",
+    "Gübre hesabı"
+   ],
+   "languages": [
+    "türkçe",
+    "kürtçe"
+   ],
+   "minimums": {
+    "dekar": 50
+   },
+   "unknown_sections": [
+    "limits",
+    "price",
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "ph-en-dockwarden",
+  "category": "physical",
+  "lang": "en",
+  "document": "# DockWarden – a bumper that tells you it was hit\n\n## Where we are\nNot yet available to buy. Eight hand-built units are bolted to two warehouses\nin Rotterdam and we are fixing what breaks.\n\n## Features\n\n| Feature | Proof |\n|---|---|\n| Measures impact force on the dock edge | [tested: drop rig, 200 impacts] |\n| Red light for the driver above 40 kN | [tested: both pilot sites] |\n| Battery lasts three years | calculated, not measured |\n| Forklift identification | planned for version 2 |\n\n## Benefits\nMaintenance finds a bent leveller the same day instead of at the yearly check. We believe\nthis also lowers insurance claims, but nobody has shown that so far.\n\n## Limits\n- Does not work below -20 °C\n- Not certified for explosive atmospheres\n\n## Price\nTarget is 390 EUR per dock door, not final.\n\n## Industries\n- Warehousing\n- Food distribution\n\n## Requirements\n- dock_doors >= 6\n- outside_temperature <= 45\n\n## Things people ask us\n- Yes, it survives a pressure washer. [evidence: washed weekly at site one since June]\n",
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Measures impact force on the dock edge",
+    "Red light for the driver above 40 kN"
+   ],
+   "unproven_claims": [
+    "Battery lasts three years",
+    "Maintenance finds a bent leveller the same day instead of at the yearly check",
+    "lowers insurance claims"
+   ],
+   "not_available": [
+    "Forklift identification",
+    "certified for explosive atmospheres"
+   ],
+   "languages": [],
+   "minimums": {
+    "dock_doors": 6
+   },
+   "unknown_sections": [
+    "languages",
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "ph-de-stapelkante",
+  "category": "physical",
+  "lang": "de",
+  "document": "# Stapelkante 40\n\nKantenschutz aus Altpapier für Paletten.\n\nStatus: lieferbar ab Lager, Serie läuft seit 2024\n\n### Eigenschaften\n* Trägt 400 kg Stapellast [tested: Prüfstand Hochschule, Bericht 11/2025]\n* Feuchtebeständig bis 85 % relative Luftfeuchte [tested: Klimakammer, 72 Stunden]\n* Zuschnitt auf Wunschlänge\n* Bedruckbar mit Logo, ein- oder\n  zweifarbig [evidence: Musterauflage für vier Kunden]\n* Lebensmittelzulassung: beantragt, liegt noch nicht vor\n\n### Vorteile\n* Kommt nach Gebrauch einfach ins Altpapier\n* Rund 30 % leichter als unser altes Kunststoffprofil [evidence: Wiegeprotokoll]\n\n### Einschränkungen\n* Nicht für Außenlagerung geeignet\n* Längen über 2.400 mm fertigen wir nicht\n\n### Preis\n* 0,38 EUR pro Stück ab 5.000 Stück\n\n### Lieferumfang\n* Profile auf Einwegpalette\n* Musterpaket mit zehn Stück\n\n### Voraussetzungen\n* paletten_pro_jahr >= 12.000\n* mindestbestellmenge >= 5.000\n\n### Referenzen\n* Eine Brauerei und zwei Fliesenhändler, Namen auf Anfrage\n\n### Lieferzeit\n* 8 Arbeitstage\n",
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Trägt 400 kg Stapellast",
+    "Feuchtebeständig bis 85 % relative Luftfeuchte",
+    "Bedruckbar mit Logo, ein- oder zweifarbig",
+    "Rund 30 % leichter als unser altes Kunststoffprofil"
+   ],
+   "unproven_claims": [
+    "Zuschnitt auf Wunschlänge",
+    "Kommt nach Gebrauch einfach ins Altpapier"
+   ],
+   "not_available": [
+    "Lebensmittelzulassung"
+   ],
+   "languages": [],
+   "minimums": {
+    "paletten_pro_jahr": 12000,
+    "mindestbestellmenge": 5000
+   },
+   "unknown_sections": [
+    "languages",
+    "industries",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "ph-tr-sessizkabin",
+  "category": "physical",
+  "lang": "tr",
+  "document": "# SessizKabin\n\nAçık ofisler için tek kişilik telefon kabini.\n\n## Özellikler\n- 32 dB ses yalıtımı [tested: bağımsız akustik laboratuvarı, Mart 2026]\n- Sessiz havalandırma\n  - dakikada iki kez hava değişimi [tested: duman testi]\n  - hareket sensörüyle çalışır\n- Tekerlekli taban, iki kişi yerini\n  değiştirebilir\n- Planlanan: kapıda doluluk ekranı\n- Tekerlekli sandalye erişimi yok\n\n## Faydalar\n- Toplantı odaları tek kişilik görüşmelerle dolmaz\n- Montaj iki saatte biter [evidence: son 9 kurulumun kayıtları]\n\n## Kapsam\n- Kabin, montaj ve ilk yıl bakım\n- Nakliye İstanbul içinde dahil\n\n## Fiyat\n- 148.000 TL + KDV\n\n## Sektörler\n- Yazılım şirketleri\n- Çağrı merkezleri\n- Ortak çalışma alanları\n\n## Gereksinimler\n- çalışan >= 40\n- ofis_m2 >= 1.000\n\n## Sinyaller\n- Şirket yeni ofise taşınıyor\n- Açık ofis gürültüsünden şikâyet eden yorumlar\n\n## Renkler\n- Antrasit, krem, zeytin yeşili\n",
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "32 dB ses yalıtımı",
+    "dakikada iki kez hava değişimi",
+    "Montaj iki saatte biter"
+   ],
+   "unproven_claims": [
+    "hareket sensörüyle çalışır",
+    "Tekerlekli taban, iki kişi yerini değiştirebilir",
+    "Toplantı odaları tek kişilik görüşmelerle dolmaz"
+   ],
+   "not_available": [
+    "kapıda doluluk ekranı",
+    "Tekerlekli sandalye erişimi"
+   ],
+   "languages": [],
+   "minimums": {
+    "çalışan": 40,
+    "ofis_m2": 1000
+   },
+   "unknown_sections": [
+    "status",
+    "limits",
+    "languages",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "sv-en-grantdesk",
+  "category": "service",
+  "lang": "en",
+  "document": "# Grantdesk\nWe write and file innovation grant applications for small manufacturers.\n\n**Status:** ready – we have been taking clients since 2023\n\n## What you get / Features\n1. Eligibility check within five working days [evidence: 44 checks, longest took four days]\n2. Full application text, written by an engineer\n3. Answers to follow-up questions from the funding body\n   until a decision is made [evidence: contract clause 6]\n4. We do not offer tax advice\n\n## Benefits\n- 27 of 41 applications approved [evidence: decision letters 2023-2026]\n- Your engineers stay on the project instead of on paperwork\n- Coming next year: a client portal to follow each application\n\n## Limits\n- We take on at most four new clients a month\n- No applications for basic research\n\n## Languages\n- English\n- Dutch\n\n## Price\n- Eligibility check 450 EUR\n- Application: 6% of the approved sum, nothing if rejected\n\n## Scope\n- Included: text, budget table, submission\n- Not included: audits after payout\n## Requirements\n- annual_revenue >= 2,500,000\n- employees >= 12\n## Signals\n- Opened a new production line\n- Job ad for an R&D engineer\n## Cancellation\n- Any time before we submit\n",
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Eligibility check within five working days",
+    "Answers to follow-up questions from the funding body until a decision is made",
+    "27 of 41 applications approved"
+   ],
+   "unproven_claims": [
+    "Full application text, written by an engineer",
+    "Your engineers stay on the project instead of on paperwork"
+   ],
+   "not_available": [
+    "tax advice",
+    "a client portal to follow each application",
+    "applications for basic research",
+    "audits after payout"
+   ],
+   "languages": [
+    "english",
+    "dutch"
+   ],
+   "minimums": {
+    "annual_revenue": 2500000,
+    "employees": 12
+   },
+   "unknown_sections": [
+    "industries",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "sv-de-kistenlotse",
+  "category": "service",
+  "lang": "de",
+  "document": "# Kistenlotse (Arbeitstitel)\n\nUmzugsdienst für Arztpraxen: Wir ziehen am Wochenende um, am Montag läuft die Praxis wieder.\n\n## Stand\nNoch nicht buchbar. Bisher gibt es ein Konzept und Gespräche mit drei Praxen,\neinen Umzug haben wir noch nicht gemacht.\n\n## Leistungen\n- Umzug von Freitagabend bis Sonntag\n- Medizingeräte werden vom Hersteller abgebaut und\n  wieder in Betrieb genommen\n- Später: Einlagerung von Patientenakten\n- Keine Entsorgung von Röntgengeräten\n\n## Nutzen\n- Kein Praxistag geht verloren\n- Ein Ansprechpartner statt fünf Firmen\n\n## Sprachen\n- Deutsch\n- Englisch\n\n## Preis\n- offen\n\n## Branchen\n- Arztpraxen\n- Zahnarztpraxen\n- Physiotherapie\n\n## Voraussetzungen\n- behandlungsräume >= 3\n\n## Referenzen\n- noch keine\n\n## Offene Fragen\n- Wer haftet für Kühlware?\n- Versicherung [evidence: Angebot vom Makler liegt vor]\n",
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "Umzug von Freitagabend bis Sonntag",
+    "Medizingeräte werden vom Hersteller abgebaut und wieder in Betrieb genommen",
+    "Kein Praxistag geht verloren",
+    "Ein Ansprechpartner statt fünf Firmen"
+   ],
+   "not_available": [
+    "Einlagerung von Patientenakten",
+    "Entsorgung von Röntgengeräten"
+   ],
+   "languages": [
+    "deutsch",
+    "englisch"
+   ],
+   "minimums": {
+    "behandlungsräume": 3
+   },
+   "unknown_sections": [
+    "limits",
+    "price",
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "sv-en-coldroute",
+  "category": "service",
+  "lang": "en",
+  "document": "# Coldroute Audit\n\nAn independent check of your refrigerated deliveries. We ride along, log temperatures and tell you\nwhere the cold chain breaks.\n\n## Features\n- Ride-along on up to five routes\n- Temperature logging every 30 seconds [tested: loggers calibrated Jan 2026]\n- Written report with photos\n  - ranked list of weak points [evidence: sample report, 18 pages]\n  - cost estimate per fix\n- Driver training is not part of the audit\n- Will be added: remote audits by video\n\n## Benefits\n- You know which door, which stop and which\n  driver habit costs you the most degrees\n- Fewer rejected pallets [evidence: one client went from 14 to 5 a month]\n\n## Scope\n- Two visits, one report, one call to discuss it\n\n## Industries\n- Dairy\n- Pharmacy wholesale\n- Meal kits\n\n## Requirements\n- refrigerated_vehicles >= 8\n- deliveries_per_year >= 10 000\n\n## References\n- Available after a first call\n\n## Our promise\n- If we find nothing you do not pay\n",
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "Temperature logging every 30 seconds",
+    "ranked list of weak points",
+    "Fewer rejected pallets"
+   ],
+   "unproven_claims": [
+    "Ride-along on up to five routes",
+    "Written report with photos",
+    "cost estimate per fix",
+    "You know which door, which stop and which driver habit costs you the most degrees"
+   ],
+   "not_available": [
+    "Driver training",
+    "remote audits by video"
+   ],
+   "languages": [],
+   "minimums": {
+    "refrigerated_vehicles": 8,
+    "deliveries_per_year": 10000
+   },
+   "unknown_sections": [
+    "status",
+    "limits",
+    "languages",
+    "price",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "ot-en-ladlelab",
+  "category": "other",
+  "lang": "en",
+  "document": "# LadleLab: allergen training for canteen crews\n\n## Status\nPilot. We ran the course twice with friendly kitchens; public dates are not open yet.\n\n## Features\nThe course is a single afternoon in your own kitchen. Every participant cooks one\nallergen-free dish under supervision [tested: both pilot runs, 23 people]. There is a\nshort written exam at the end. An online version does not exist and we do not plan one.\nA refresher module is planned for autumn.\n\n## Benefits\nCrews answer guest questions without calling the chef [evidence: mystery guest visits\nbefore and after pilot two]. Kitchens should also throw away less food.\n\n## Languages\nEnglish and Spanish. French will follow once we find a trainer.\n\n## Price\n| Group size | Price |\n|---|---|\n| up to 10 | 640 EUR |\n| 11 to 20 | 980 EUR |\n\n## Industries\n- School canteens\n- Hospitals\n- Company restaurants\n\n## Requirements\n- kitchen_staff >= 6\n- meals_per_day >= 1,000\n\n## Trainer\n- Former hospital head chef, 19 years on the job\n",
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Every participant cooks one allergen-free dish under supervision",
+    "Crews answer guest questions without calling the chef"
+   ],
+   "unproven_claims": [
+    "a single afternoon in your own kitchen",
+    "short written exam at the end",
+    "throw away less food"
+   ],
+   "not_available": [
+    "online version",
+    "refresher module"
+   ],
+   "languages": [
+    "english",
+    "spanish"
+   ],
+   "minimums": {
+    "kitchen_staff": 6,
+    "meals_per_day": 1000
+   },
+   "unknown_sections": [
+    "limits",
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "ot-de-rampendaten",
+  "category": "other",
+  "lang": "de",
+  "document": "# Rampendaten\n\nDatensatz: Höhe, Breite und Zufahrt von Laderampen in Deutschland und Österreich.\n\n## Reifegrad\nFertig und im Verkauf, aktuelle Ausgabe Oktober 2026.\n\n## Merkmale\n- 61.000 Rampen mit Koordinaten [tested: Stichprobe 500 Adressen, 97 % korrekt]\n- Durchfahrtshöhe in Zentimetern [Getestet: Nachmessung an 120 Rampen]\n- Angaben zu Wartezeiten\n- Lieferung als CSV oder GeoJSON [evidence: Beispieldatei zum Herunterladen]\n- Vierteljährliche Aktualisierung ab 2027 geplant\n- Schweizer Rampen sind nicht enthalten\n\n## Vorteile\n- Disponenten schicken keinen zu hohen Lkw mehr los\n- Spart Anrufe beim Empfänger [evidence: Befragung von 11 Disponenten]\n\n## Grenzen\n- Keine Echtzeitdaten\n- Private Rampen nur, wenn der\n  Eigentümer zugestimmt hat\n\n## Preise\n- Einmalig 2.900 EUR, Update 700 EUR\n\n## Umfang\n- Datensatz, Feldbeschreibung, eine Stunde Einführung\n\n## Anforderungen\n- fahrzeuge >= 20\n- touren_pro_jahr >= 7.500\n\n## Signale\n- Spedition sucht Disponenten\n- Neues Lager eröffnet\n\n## Quellen\n- Eigene Begehungen und offene Geodaten\n",
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "61.000 Rampen mit Koordinaten",
+    "Durchfahrtshöhe in Zentimetern",
+    "Lieferung als CSV oder GeoJSON",
+    "Spart Anrufe beim Empfänger"
+   ],
+   "unproven_claims": [
+    "Angaben zu Wartezeiten",
+    "Disponenten schicken keinen zu hohen Lkw mehr los"
+   ],
+   "not_available": [
+    "Vierteljährliche Aktualisierung",
+    "Schweizer Rampen",
+    "Echtzeitdaten"
+   ],
+   "languages": [],
+   "minimums": {
+    "fahrzeuge": 20,
+    "touren_pro_jahr": 7500
+   },
+   "unknown_sections": [
+    "languages",
+    "industries",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "ot-tr-sahnekirala",
+  "category": "other",
+  "lang": "tr",
+  "document": "# SahneKirala\n\nBelediye ve okul etkinlikleri için katlanır sahne kiralama.\n\n## Durum\nHenüz kiralamaya açık değil. İlk sahnenin prototipi hazır, iki okul\nşenliğinde denedik.\n\n## Özellikler\n- 6 x 4 metre katlanır sahne, 40 dakikada kurulur [tested: iki şenlikte süre tutuldu]\n- Metrekarede 500 kg taşıma [tested: beklemede, rapor ocakta gelecek]\n- Yağmur örtüsü\n- Ses sistemi sunmuyoruz\n- Yakında: engelli rampası\n\n## Faydalar\n- Kamyon gerekmez, tek\n  minibüsle taşınır [evidence: şenlik günü fotoğrafları]\n- Okullar sahne satın almak zorunda kalmaz\n\n## Sınırlar\n- Rüzgâr 50 km/s üstündeyse kurulmaz\n- Yalnızca Ege bölgesi\n\n## Diller\n- Türkçe\n\n## Kapsam\n- Sahne, kurulum, söküm\n- Bir teknik görevli\n\n## Gereksinimler\n- katılımcı >= 1.500\n- etkinlik_sayısı >= 2\n\n## Referanslar\n- İzmir'de iki ilkokul\n\n## Depozito\n- Kira bedelinin yüzde yirmisi\n",
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "6 x 4 metre katlanır sahne, 40 dakikada kurulur",
+    "Kamyon gerekmez, tek minibüsle taşınır"
+   ],
+   "unproven_claims": [
+    "Metrekarede 500 kg taşıma",
+    "Yağmur örtüsü",
+    "Okullar sahne satın almak zorunda kalmaz"
+   ],
+   "not_available": [
+    "Ses sistemi",
+    "engelli rampası"
+   ],
+   "languages": [
+    "türkçe"
+   ],
+   "minimums": {
+    "katılımcı": 1500,
+    "etkinlik_sayısı": 2
+   },
+   "unknown_sections": [
+    "price",
+    "industries",
+    "signals"
+   ]
+  }
+ }
+]

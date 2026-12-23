@@ -1,0 +1,15 @@
+# Rules are data. A rule that is not verified against its source can only lead to review, never to allow.
+# This is an engineering control, not legal advice.
+version: "2026-12-22.1"
+rules:
+  CH: {regime: opt_in, verified: true, existing_customer: true, required_sender: [name, email], source: "https://www.bakom.admin.ch/en/when-is-mass-sending-allowed"}
+  DE: {regime: opt_in, verified: true, existing_customer: false, required_sender: [name, email, postal_address], source: "https://www.gesetze-im-internet.de/uwg_2004/__7.html (statute read, para 2 no 2 and para 3); existing-customer exception disabled until its four conditions are modelled"}
+  US: {regime: opt_out, verified: true, existing_customer: true, required_sender: [name, email, postal_address], source: "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business"}
+  GB: {regime: by_recipient_type, verified: false, existing_customer: false, required_sender: [name, email, postal_address], source: "ICO page returned HTTP 403 on 2026-12-21"}
+  # Not verified by our own reading of the statute: such a rule can forbid (no consent) and never allow (a consent still goes to a person).
+  AT: {regime: opt_in, verified: false, existing_customer: false, required_sender: [name, email, postal_address], source: "TKG 2021 par. 174(3), from docs/research/2026-12-22-sending-rules-law-scoring.md"}
+  IT: {regime: opt_in, verified: false, existing_customer: false, required_sender: [name, email, postal_address], source: "Codice privacy art. 130, same report"}
+  ES: {regime: opt_in, verified: false, existing_customer: false, required_sender: [name, email, postal_address], source: "LSSI art. 21, same report"}
+  NL: {regime: opt_in, verified: false, existing_customer: false, required_sender: [name, email, postal_address], source: "Telecommunicatiewet art. 11.7, same report"}
+approval_required: true  # every operation needs an approval for exactly its text before dispatch
+default: {regime: unknown, verified: false, existing_customer: false, required_sender: [name, email, postal_address], source: "no rule recorded"}

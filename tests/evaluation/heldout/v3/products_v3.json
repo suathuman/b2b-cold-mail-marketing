@@ -1,0 +1,585 @@
+[
+ {
+  "id": "p01",
+  "category": "software",
+  "lang": "en",
+  "document": "# Crumbline Rota\n\nShift planning for bakeries that start work at 2 a.m.\nWritten by the two of us in the back office, last edit in October.\n\n## Where we are\nIn daily use since March 2024, 31 paying bakeries.\n\n## What it does\n- Builds a weekly rota from staff availability [tested: 31 live accounts, weekly run log]\n- Warns when a rest period is shorter than 11 hours [tested: automated test rest_11h]\n- Sends each person their shifts by text message [evidence: SMS delivery report, August]\n- Lets staff swap shifts without calling the manager\n- Exports hours to a CSV file\n  that most payroll offices can read [evidence: sample file checked by two payroll offices]\n- Face recognition at the time clock (planned for next year)\n\n## What it does not do\n- No payroll calculation\n- Holiday forecasting is missing\n- Works online only; without a connection the last rota stays visible but cannot be changed\n\n## Why bakeries buy it\n- Owners spend about two hours less per week on planning [evidence: survey of 14 customers, June]\n- Fewer arguments about weekend shifts\n\n## Languages\nEnglish, Polish. Romanian is being translated.\n\n## Price\n£39 per month per shop, no setup fee\n\n## Good fit\n- employees >= 8\n- shops >= 1\n\n## Who it is for\nCraft bakeries, pastry shops, small hotel kitchens\n\n## References\nTBD\n",
+  "headings": {
+   "Crumbline Rota": "ignore",
+   "Where we are": "status",
+   "What it does": "features",
+   "What it does not do": "limits",
+   "Why bakeries buy it": "benefits",
+   "Languages": "languages",
+   "Price": "price",
+   "Good fit": "requirements",
+   "Who it is for": "industries",
+   "References": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Builds a weekly rota from staff availability",
+    "Warns when a rest period is shorter than 11 hours",
+    "Sends each person their shifts by text message",
+    "Exports hours to a CSV file that most payroll offices can read",
+    "Owners spend about two hours less per week on planning"
+   ],
+   "unproven_claims": [
+    "Lets staff swap shifts without calling the manager",
+    "Fewer arguments about weekend shifts"
+   ],
+   "not_available": [
+    "Face recognition at the time clock",
+    "payroll calculation",
+    "Holiday forecasting"
+   ],
+   "languages": [
+    "english",
+    "polish"
+   ],
+   "minimums": {
+    "employees": 8,
+    "shops": 1
+   },
+   "unknown_sections": [
+    "references",
+    "scope",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p02",
+  "category": "software",
+  "lang": "de",
+  "document": "Fristenlotse\n============\nEin Werkzeug für kleine Hausverwaltungen, die Wartungsfristen nicht mehr in Excel führen wollen.\n\nStand der Dinge\n---------------\nPrototyp. Zwei Verwaltungen probieren ihn seit September aus, verkauft wird noch nichts.\n\nFunktionen\n----------\n| Funktion | Nachweis | Stand |\n|---|---|---|\n| Wartungsfristen je Gebäude anlegen | Testprotokoll 4 vom 12.09. | fertig |\n| Erinnerung per E-Mail 30 Tage vorher | Testprotokoll 5 | fertig |\n| Prüfberichte als PDF ablegen | – | fertig |\n| Suche über alle Gebäude | noch offen | fertig |\n| Handwerker direkt beauftragen | – | geplant |\n| App für das Smartphone | – | geplant |\n\nNutzen\n------\nDie Verwaltung sieht auf einer Seite, was in den nächsten 90 Tagen fällig wird [geprüft: Vorführung bei beiden Testkunden]. Niemand muss mehr Ordner durchsuchen.\n\nGrenzen\n-------\nEine Schnittstelle zur Buchhaltung gibt es nicht. Mehr als 400 Gebäude haben wir nie ausprobiert.\n\nSprachen: Deutsch\nPreis: steht noch nicht fest\nBranchen: Hausverwaltungen, Wohnungsgenossenschaften\n\nVoraussetzungen\n---------------\nGebäude >= 20\nNutzer >= 2\n\nWoran man Bedarf erkennt\n------------------------\n- Die Firma sucht per Anzeige eine Kraft für die Objektverwaltung\n- Neue Objekte wurden übernommen\n",
+  "headings": {
+   "Fristenlotse": "ignore",
+   "Stand der Dinge": "status",
+   "Funktionen": "features",
+   "Nutzen": "benefits",
+   "Grenzen": "limits",
+   "Sprachen": "languages",
+   "Preis": "price",
+   "Branchen": "industries",
+   "Voraussetzungen": "requirements",
+   "Woran man Bedarf erkennt": "signals"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Wartungsfristen je Gebäude anlegen",
+    "Erinnerung per E-Mail 30 Tage vorher",
+    "Die Verwaltung sieht auf einer Seite, was in den nächsten 90 Tagen fällig wird"
+   ],
+   "unproven_claims": [
+    "Prüfberichte als PDF ablegen",
+    "Suche über alle Gebäude",
+    "Niemand muss mehr Ordner durchsuchen"
+   ],
+   "not_available": [
+    "Handwerker direkt beauftragen",
+    "App für das Smartphone",
+    "Schnittstelle zur Buchhaltung"
+   ],
+   "languages": [
+    "deutsch"
+   ],
+   "minimums": {
+    "Gebäude": 20,
+    "Nutzer": 2
+   },
+   "unknown_sections": [
+    "price",
+    "references",
+    "scope"
+   ]
+  }
+ },
+ {
+  "id": "p03",
+  "category": "software",
+  "lang": "tr",
+  "document": "# Tezgâh Defteri (fikir notu)\n\nKüçük torna ve kaynak atölyeleri için iş emri defteri.\nKâğıt defterin yerini alsın istiyoruz.\n\n**Durum:** Henüz fikir aşamasında. Elimizde yalnızca çizimler var, çalışan bir program yok.\n\n### Düşündüğümüz özellikler\n- İş emrini telefondan açma\n- Parça fotoğrafı ekleme\n- Teslim tarihi yaklaşınca ustaya uyarı\n- Müşteriye tek tuşla fiyat teklifi\n\n### Beklediğimiz fayda\n- Kaybolan iş emri azalır\n- Usta gün içinde defter aramaz\n- Müşteri \"işim ne oldu\" diye daha az arar\n\n### Kapsam dışı\nStok takibi yapmayacağız. Fatura kesme de olmayacak, onun için zaten programlar var.\n\n### Diller\nHenüz belli değil\n\n**Fiyat:** Aylık 250 TL civarı düşünüyoruz.\n**Kimler için:** torna atölyeleri, kaynakçılar, kalıpçılar\n\n### Aradığımız deneme müşterisi\n- tezgâh >= 3\n- çalışan >= 4\n- haftada en az bir saat görüşmeye vakti olan\n\n### Referanslar\n\n### İşaretler\n- Atölye yeni tezgâh almış\n- İnternet yorumlarında geç teslim şikâyeti var\n",
+  "headings": {
+   "Tezgâh Defteri (fikir notu)": "ignore",
+   "Durum": "status",
+   "Düşündüğümüz özellikler": "features",
+   "Beklediğimiz fayda": "benefits",
+   "Kapsam dışı": "limits",
+   "Diller": "languages",
+   "Fiyat": "price",
+   "Kimler için": "industries",
+   "Aradığımız deneme müşterisi": "requirements",
+   "Referanslar": "references",
+   "İşaretler": "signals"
+  },
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "Kaybolan iş emri azalır",
+    "Usta gün içinde defter aramaz",
+    "Müşteri \"işim ne oldu\" diye daha az arar"
+   ],
+   "not_available": [
+    "İş emrini telefondan açma",
+    "Parça fotoğrafı ekleme",
+    "Teslim tarihi yaklaşınca ustaya uyarı",
+    "Müşteriye tek tuşla fiyat teklifi",
+    "Stok takibi",
+    "Fatura kesme"
+   ],
+   "languages": [],
+   "minimums": {
+    "tezgâh": 3,
+    "çalışan": 4
+   },
+   "unknown_sections": [
+    "languages",
+    "references",
+    "scope"
+   ]
+  }
+ },
+ {
+  "id": "p04",
+  "category": "physical",
+  "lang": "en",
+  "document": "SILLGUARD 2\nremovable flood barrier for cellar windows\n\nSTATUS\nFour hand built units exist. Two are fitted at neighbours' houses, two are on the\ntest tank. Not for sale yet.\n\nPRODUCT DETAILS\n* Aluminium plate with a rubber seal, weighs 3.1 kg [evidence: weighing sheet 2]\n* Holds back water up to 60 cm [tested: tank test 14 May, 6 hours]\n- fits windows from 50 to 110 cm wide\n-  Goes in without tools [tested: ]\n* Water sensor with alarm - not available yet\n\nBENEFITS\n1. One person can fit it in under three minutes [tested: timed with 5 volunteers]\n2. cheaper then sandbags over ten years\n3. Stores flat behind a door\n\nKnown LIMITS\nDoes not seal on rough stone. We do not offer a version for doors.\nThe seal has to be changed every 5 years,we send a new one.\n\nIN THE BOX\nPlate, two wall rails, 8 screws, printed guide. Fitting is not included.\nPRICE\ntarget 180 to 220 USD, not final\n\nTHE BUILDING NEEDS\nwindow height >= 30 cm\nwall thickness >= 12 cm\n\nSECTORS: landlords, home owners, small museums\nGUIDE LANGUAGES: English and Spanish (French later)\nREFERENCES: n/a\n",
+  "headings": {
+   "SILLGUARD 2": "ignore",
+   "STATUS": "status",
+   "PRODUCT DETAILS": "features",
+   "BENEFITS": "benefits",
+   "Known LIMITS": "limits",
+   "IN THE BOX": "scope",
+   "PRICE": "price",
+   "THE BUILDING NEEDS": "requirements",
+   "SECTORS": "industries",
+   "GUIDE LANGUAGES": "languages",
+   "REFERENCES": "references"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Aluminium plate with a rubber seal, weighs 3.1 kg",
+    "Holds back water up to 60 cm",
+    "One person can fit it in under three minutes"
+   ],
+   "unproven_claims": [
+    "fits windows from 50 to 110 cm wide",
+    "Goes in without tools",
+    "cheaper then sandbags over ten years",
+    "Stores flat behind a door"
+   ],
+   "not_available": [
+    "Water sensor with alarm",
+    "version for doors",
+    "Fitting"
+   ],
+   "languages": [
+    "english",
+    "spanish"
+   ],
+   "minimums": {
+    "window height": 30,
+    "wall thickness": 12
+   },
+   "unknown_sections": [
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p05",
+  "category": "physical",
+  "lang": "de",
+  "document": "# Klappwand KW 90 – Produktblatt\n\nMobile Schallschutzwand für Werkstatt und Montagehalle, gebaut in unserer Tischlerei.\n\n## 1. Lieferstand\nSeit 2021 in Serie, Lieferzeit etwa 3 Wochen.\n\n## 2. Eigenschaften\n- Senkt den Schallpegel am Nachbarplatz um 11 dB [Nachweis: Messbericht Akustiklabor, 2022]\n- Lässt sich auf 14 cm Tiefe zusammenklappen (geprüft: Maßkontrolle jeder Serie)\n- Rollen mit Feststellbremse\n- schwer entflammbar nach B1 [Nachweis: Prüfzeugnis liegt bei]\n- Bezug abnehmbar und waschbar [Nachweis: folgt]\n\n### 2.1 Noch nicht lieferbar\n- Ausführung mit Sichtfenster\n- Wand in 2,40 m Höhe\n\n## 3. Was es bringt\n- Gespräche am Nebenplatz sind wieder möglich\n- Aufbau in unter einer Minute durch eine Person [geprüft: Zeitmessung bei 3 Kunden]\n- Kein Bauantrag, kein Bohren\n\n## 4. Grenzen\nNur für Innenräume. Gegen tiefes Brummen (unter 125 Hz) hilft die Wand kaum.\n\n## 5. Lieferumfang\n2 Elemente, 1 Verbinder, Anleitung. Montage vor Ort bieten wir nicht an.\n\n## 6. Preis\n690 € netto pro Element, ab 6 Stück 640 €\n\n## 7. Passende Betriebe\nHallenfläche >= 1.200 m²\nArbeitsplätze ≥ 6\n\n## 8. Branchen\nMetallbau, Möbelbau, Verpackung\n\n## 9. Referenzen\nZwei Schreinereien und ein Verpacker aus dem Umland, Namen auf Anfrage\n",
+  "headings": {
+   "Klappwand KW 90 – Produktblatt": "ignore",
+   "1. Lieferstand": "status",
+   "2. Eigenschaften": "features",
+   "2.1 Noch nicht lieferbar": "limits",
+   "3. Was es bringt": "benefits",
+   "4. Grenzen": "limits",
+   "5. Lieferumfang": "scope",
+   "6. Preis": "price",
+   "7. Passende Betriebe": "requirements",
+   "8. Branchen": "industries",
+   "9. Referenzen": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Senkt den Schallpegel am Nachbarplatz um 11 dB",
+    "Lässt sich auf 14 cm Tiefe zusammenklappen",
+    "schwer entflammbar nach B1",
+    "Aufbau in unter einer Minute durch eine Person"
+   ],
+   "unproven_claims": [
+    "Rollen mit Feststellbremse",
+    "Bezug abnehmbar und waschbar",
+    "Gespräche am Nebenplatz sind wieder möglich",
+    "Kein Bauantrag, kein Bohren"
+   ],
+   "not_available": [
+    "Ausführung mit Sichtfenster",
+    "Wand in 2,40 m Höhe",
+    "Montage vor Ort"
+   ],
+   "languages": [],
+   "minimums": {
+    "Hallenfläche": 1200,
+    "Arbeitsplätze": 6
+   },
+   "unknown_sections": [
+    "languages",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p06",
+  "category": "physical",
+  "lang": "tr",
+  "document": "İMBAT KASA 30\nZeytin ve incir hasadı için istiflenebilir kasa\n\nFiyat: 95 TL + KDV (500 adet üzeri 82 TL)\nDurum: Satışta. 2022'den beri üretiyoruz, stoktan gönderiyoruz.\n\nÖzellikler:\n- 30 kg yük taşır [test edildi: 48 saat yük testi, rapor 7]\n- Boşken iç içe geçer, dolu iken üst üste durur [test edildi: 8 kat istif denemesi]\n- Yan delikler sayesinde meyve hava alır\n- Gıdaya uygun hammadde [kanıt: hammadde sertifikası]\n- Güneşte 5 yıl çatlamaz [kanıt: yok]\n- Kapak (yakında)\n\nMüşteriye faydası:\n- Kamyona yüzde 20 daha çok ürün sığar [kanıt: 3 bahçede yükleme karşılaştırması]\n* meyve daha az ezilir\n-Boş kasalar depoda az yer tutar\n\nSınırlar:\n- Eksi 10 derecenin altında kullanılmamalı\n- RFID etiketli model yok\n- Renk seçeneği sunmuyoruz, yalnızca yeşil\n\nTeslimat kapsamı:\nKasa ve taşıma paleti. Nakliye fiyata dahil değil.\n\nSektörler: zeytin üreticileri, incir kurutma tesisleri, kooperatifler\nAsgari koşullar: sipariş adedi >= 100, bahçe >= 1\n\nReferanslar:\nİki kooperatif ve bir yağhane üc sezondur kullaniyor.\n\nSatın alma işaretleri:\nHasat öncesi işçi ilanı veren üreticiler, yeni depo kuranlar\n",
+  "headings": {
+   "İMBAT KASA 30": "ignore",
+   "Fiyat": "price",
+   "Durum": "status",
+   "Özellikler": "features",
+   "Müşteriye faydası": "benefits",
+   "Sınırlar": "limits",
+   "Teslimat kapsamı": "scope",
+   "Sektörler": "industries",
+   "Asgari koşullar": "requirements",
+   "Referanslar": "references",
+   "Satın alma işaretleri": "signals"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "30 kg yük taşır",
+    "Boşken iç içe geçer, dolu iken üst üste durur",
+    "Gıdaya uygun hammadde",
+    "Kamyona yüzde 20 daha çok ürün sığar"
+   ],
+   "unproven_claims": [
+    "Yan delikler sayesinde meyve hava alır",
+    "Güneşte 5 yıl çatlamaz",
+    "meyve daha az ezilir",
+    "Boş kasalar depoda az yer tutar"
+   ],
+   "not_available": [
+    "Kapak",
+    "RFID etiketli model",
+    "Renk seçeneği"
+   ],
+   "languages": [],
+   "minimums": {
+    "sipariş adedi": 100,
+    "bahçe": 1
+   },
+   "unknown_sections": [
+    "languages"
+   ]
+  }
+ },
+ {
+  "id": "p07",
+  "category": "service",
+  "lang": "en",
+  "document": "# Second Look\n\n*Proofreading for translated machine manuals*\n\nYou had the manual translated. We read it again with the machine drawing next to us\nand mark what a mechanic would misunderstand.\n\n## How the service works\n\nWe compare every warning label with the source text [evidence: checklist WL-3, filled in for each job].\nTwo readers go through each chapter [evidence: signed reader sheet].\nPart numbers are checked against your parts list.\nYou get the file back with comments, usually within five working days.\n\nWe do not translate. Layout work is excluded too.\nA glossary service is planned, probably from spring.\n\n## What you gain\n\n- Fewer calls to your service desk\n- On average 14 errors found per manual [evidence: job log, last 20 jobs]\n- Peace of mind before the audit\n\n## What's in the package\n\nOne reading round, a comment file and a 30 minute call\nA second round costs extra\n\n## Fees\n| Length | Fee |\n|---|---|\n| up to 40 pages | 320 EUR |\n| 41 to 100 pages | 690 EUR |\n| longer | ask us |\n\n## Reading languages\n\n- English\n- Dutch\n- Danish\n- Swedish: not yet, we are looking for a reader\n\n## Typical customers\n\nMakers of packaging machines, pumps and lifting gear\n",
+  "headings": {
+   "Second Look": "ignore",
+   "How the service works": "features",
+   "What you gain": "benefits",
+   "What's in the package": "scope",
+   "Fees": "price",
+   "Reading languages": "languages",
+   "Typical customers": "industries"
+  },
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "We compare every warning label with the source text",
+    "Two readers go through each chapter",
+    "On average 14 errors found per manual"
+   ],
+   "unproven_claims": [
+    "Part numbers are checked against your parts list",
+    "You get the file back with comments, usually within five working days",
+    "Fewer calls to your service desk",
+    "Peace of mind before the audit"
+   ],
+   "not_available": [
+    "translate",
+    "Layout work",
+    "glossary service"
+   ],
+   "languages": [
+    "english",
+    "dutch",
+    "danish"
+   ],
+   "minimums": {},
+   "unknown_sections": [
+    "status",
+    "limits",
+    "requirements",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p08",
+  "category": "service",
+  "lang": "de",
+  "document": "**Brühwerk Wartungsabo**\nWir halten Büro-Kaffeemaschinen am Laufen. Punkt.\n\n**Gibt es das schon?**\nJa, seit sieben Jahren. Aktuel betreuen wir 118 Maschinen.  \n\n**Was machen wir genau?**\n+ Entkalkung und Reinigung alle 8 Wochen [Beleg: Wartungsplan und Servicezettel]\n+ Austausch von Dichtungen und Mahlscheiben [Beleg: Servicezettel]\n+ Hilfe am Telefon Werktags von 7 bis 16 Uhr\n+ Störung vor Ort behoben innerhalb von 2 Arbeitstagen [Beleg: Auswertung 2025, 94 von 97 Fällen]\n* Leihgerät bei längerer Reperatur\n+ Online-Terminbuchung – in Arbeit\n\n**Was machen wir nicht?**\n- Kaffeebohnen liefern\n- Wasserfilteranlagen einbauen\n- Einsätze am Wochenende\nAnfahrt über 60 km nur nach absprache.\n**Was haben Sie davon?**\n+ weniger Ausfälle [Beleg: Störungen je Gerät 2023 bis 2025, minus 38 %]\n+ Die Garantie bleibt erhalten\n+ Im Büro muss sich keiner mehr kümmern\n\n**Was kostet das?**\n29 € im Monat je Maschine, Ersatzteile extra\n\n**Was ist drin?**\n6 Termine im Jahr, Verschleißteile bis 40 €, Telefonhilfe\n\n**Welche Sprachen sprechen die Techniker?**\nDeutsch, Kroatisch, etwas Englisch\n\n**Für wen lohnt es sich?**\nMaschinen >= 2\nMitarbeiter >= 15\n\n**Wer sind unsere Kunden?**\nKanzleien, Arztpraxen, Autohäuser\n",
+  "headings": {
+   "Brühwerk Wartungsabo": "ignore",
+   "Gibt es das schon?": "status",
+   "Was machen wir genau?": "features",
+   "Was machen wir nicht?": "limits",
+   "Was haben Sie davon?": "benefits",
+   "Was kostet das?": "price",
+   "Was ist drin?": "scope",
+   "Welche Sprachen sprechen die Techniker?": "languages",
+   "Für wen lohnt es sich?": "requirements",
+   "Wer sind unsere Kunden?": "industries"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Entkalkung und Reinigung alle 8 Wochen",
+    "Austausch von Dichtungen und Mahlscheiben",
+    "Störung vor Ort behoben innerhalb von 2 Arbeitstagen",
+    "weniger Ausfälle"
+   ],
+   "unproven_claims": [
+    "Hilfe am Telefon Werktags von 7 bis 16 Uhr",
+    "Leihgerät bei längerer Reperatur",
+    "Die Garantie bleibt erhalten",
+    "Im Büro muss sich keiner mehr kümmern"
+   ],
+   "not_available": [
+    "Online-Terminbuchung",
+    "Kaffeebohnen liefern",
+    "Wasserfilteranlagen einbauen",
+    "Einsätze am Wochenende"
+   ],
+   "languages": [
+    "deutsch",
+    "kroatisch",
+    "englisch"
+   ],
+   "minimums": {
+    "Maschinen": 2,
+    "Mitarbeiter": 15
+   },
+   "unknown_sections": [
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p09",
+  "category": "service",
+  "lang": "tr",
+  "document": "# Gece Sayımı\n\nDepo sayımını gece yapıyoruz, sabah rapor masanızda oluyor.\n\n## Hangi aşamadayız\nPilot aşamasındayız. İki depoda deneme yapıyoruz, henüz genel satışa açmadık.\n\n## Kimlere uygun\nToptancılar, yedek parça depoları, eczane depoları\n\n## Hizmette neler var\n1. İki kişilik ekiple raf raf sayım [kanıt: pilot sayım tutanakları]\n2. Sayım farklarını Excel raporu olarak teslim [kanıt: iki pilot rapor]\n3. Barkodsuz ürünler için fotoğraflı liste\n4. Farkı yüzde 1'i geçen rafların ikinci kez sayılması [test edildi: Kasım pilotu]\n5. ERP sistemine otomatik aktarım (planlanıyor)\n\n## Ne kazandırır\nGündüz sevkiyat durmaz [kanıt: pilot depoların sevkiyat kayıtları].\nDepo ekibi fazla mesaiye kalmaz.\nYıl sonu sayımı daha kısa sürer.\n\n## Neleri yapmıyoruz\n- Soğuk hava deposu sayımı\n- Hurda ayıklama\n- Tek gecede en fazla 4.000 kalem sayabiliyoruz\n\n## Ücret\nPilot süresince ücretsiz, sonrası konuşulacak\n\n## Çalışma dili\nTürkçe, Arapça\n\n## Şartlar\n* kalem sayısı >= 800\n* raf >= 50\nDepoda gece aydınlatması olmalı.\n\n## Referans\nPilot müşteriler isim verilmesini istemiyor.\n",
+  "headings": {
+   "Gece Sayımı": "ignore",
+   "Hangi aşamadayız": "status",
+   "Kimlere uygun": "industries",
+   "Hizmette neler var": "features",
+   "Ne kazandırır": "benefits",
+   "Neleri yapmıyoruz": "limits",
+   "Ücret": "price",
+   "Çalışma dili": "languages",
+   "Şartlar": "requirements",
+   "Referans": "references"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "İki kişilik ekiple raf raf sayım",
+    "Sayım farklarını Excel raporu olarak teslim",
+    "Farkı yüzde 1'i geçen rafların ikinci kez sayılması",
+    "Gündüz sevkiyat durmaz"
+   ],
+   "unproven_claims": [
+    "Barkodsuz ürünler için fotoğraflı liste",
+    "Depo ekibi fazla mesaiye kalmaz",
+    "Yıl sonu sayımı daha kısa sürer"
+   ],
+   "not_available": [
+    "ERP sistemine otomatik aktarım",
+    "Soğuk hava deposu sayımı",
+    "Hurda ayıklama"
+   ],
+   "languages": [
+    "türkçe",
+    "arapça"
+   ],
+   "minimums": {
+    "kalem sayısı": 800,
+    "raf": 50
+   },
+   "unknown_sections": [
+    "scope",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p10",
+  "category": "other",
+  "lang": "en",
+  "document": "Slackwater Data Feed\n--------------------\nA monthly data set on how long small cargo ships wait outside 46 harbours.\n\n**Availability:** on sale since 2020, issue 71 went out last month\n\n**Contents of the data set**\n\n- Waiting time per ship and harbour\n  Evidence: method note, section 2\n- Berth changes within one visit\n  Evidence: comparison with two harbour logs\n- Weather at arrival\n- Reason for the delay, as reported by the agent\n\n**Not in the data**\n\n- Tankers\n- Live positions\n- Harbours with fewer than 10 calls a month are left out because the averages jump around\n\n**Coming up**\n\n- API access\n- Forecast for the next 14 days\n\n**What subscribers get out of it**\n\n- Better arrival planning\n- Demurrage claims are easier to argue\n  Evidence: 6 claims documented by subscribers\n\n**Subscription:** 1,450 EUR a year, single issue 160 EUR\n**You receive:** 12 CSV files, a method note, email support\n**Column names in:** English\n**Used by:** ship brokers, freight forwarders, marine insurers\n**Minimum:** shipments per year >= 24\n**Buying signs:** new route announced; job ad for a chartering clerk\n**Named customers:** none we may publish\n",
+  "headings": {
+   "Slackwater Data Feed": "ignore",
+   "Availability": "status",
+   "Contents of the data set": "features",
+   "Not in the data": "limits",
+   "Coming up": "limits",
+   "What subscribers get out of it": "benefits",
+   "Subscription": "price",
+   "You receive": "scope",
+   "Column names in": "languages",
+   "Used by": "industries",
+   "Minimum": "requirements",
+   "Buying signs": "signals",
+   "Named customers": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Waiting time per ship and harbour",
+    "Berth changes within one visit",
+    "Demurrage claims are easier to argue"
+   ],
+   "unproven_claims": [
+    "Weather at arrival",
+    "Reason for the delay, as reported by the agent",
+    "Better arrival planning"
+   ],
+   "not_available": [
+    "Tankers",
+    "Live positions",
+    "API access",
+    "Forecast for the next 14 days"
+   ],
+   "languages": [
+    "english"
+   ],
+   "minimums": {
+    "shipments per year": 24
+   },
+   "unknown_sections": []
+  }
+ },
+ {
+  "id": "p11",
+  "category": "other",
+  "lang": "en",
+  "document": "# Quarry Lane Tool Library - concept paper\n\nSmall trades firms buy expensive tools and use them twice a year. We want to open\na shared store where member firms borrow them. This is a discussion draft, please\nscribble on it.\n\n## Stage\nJust an idea so far. No room rented, no tools bought.\n\n## What members would get\n- Loan of large tools for up to 7 days\n- Online reservation calendar\n- Yearly safety check of every tool\n- A trailer for collection\n\n## Why it could pay off\nMembers tie up less money in tools. A survey of 22 local firms showed that large tools\nsit idle on 9 out of 10 days [evidence: survey sheet, April]. Newcomers can take on\nbigger jobs sooner.\n\n## Open points and limits\nThere will be no delivery to building sites. Tool repair for private people is also ruled out.\nWe can handle roughly 60 member firms in the first year.\n\n## Membership fee\nMaybe 45 a month, we have not calculated it properly\n\n## Membership includes\nto be decided\n\n## Who we have in mind\nCarpenters, roofers, tilers, garden builders\n\n## Conditions for joining\nAt least one trained person per firm.\nyears in business >= 1\n\n## Languages\nEnglish\n\n## Supporters so far\n...\n",
+  "headings": {
+   "Quarry Lane Tool Library - concept paper": "ignore",
+   "Stage": "status",
+   "What members would get": "features",
+   "Why it could pay off": "benefits",
+   "Open points and limits": "limits",
+   "Membership fee": "price",
+   "Membership includes": "scope",
+   "Who we have in mind": "industries",
+   "Conditions for joining": "requirements",
+   "Languages": "languages",
+   "Supporters so far": "references"
+  },
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [
+    "A survey of 22 local firms showed that large tools sit idle on 9 out of 10 days"
+   ],
+   "unproven_claims": [
+    "Members tie up less money in tools",
+    "Newcomers can take on bigger jobs sooner"
+   ],
+   "not_available": [
+    "Loan of large tools for up to 7 days",
+    "Online reservation calendar",
+    "Yearly safety check of every tool",
+    "A trailer for collection",
+    "delivery to building sites",
+    "Tool repair for private people"
+   ],
+   "languages": [
+    "english"
+   ],
+   "minimums": {
+    "years in business": 1
+   },
+   "unknown_sections": [
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p12",
+  "category": "other",
+  "lang": "de",
+  "document": "# Mitgliedschaft Gemeinschaftslager Süderhafen\n\nKurzinfo für Betriebe, die Lagerplatz brauchen, aber keine eigene Halle wollen.\nAnsprechpartner: Büro im Erdgeschoss\n\n## Stand\nwird noch ergänzt\n\n## Leistungen für Mitglieder\n\n### Lagern\n- Palettenplatz tageweise buchbar [Nachweis: Buchungsordnung § 3]\n- Zugang rund um die Uhr mit Chipkarte\n- Halle ist videoüberwacht [Nachweis: Vertrag mit dem Wachdienst]\n\n### Umschlag\n- Stapler mit Fahrer von 6 bis 18 Uhr [Nachweis: Dienstplan]\n- Paketannahme auch ohne Termin\n- Kühlzelle: fehlt derzeit\n\n## Vorteile\n- Kosten nur für belegte Plätze [Nachweis: Gebührenordnung]\n- keine langfristige Bindung\n- Kontakte zu anderen Betrieben im Hafen\n\n## Einschränkungen\nGefahrgut lagern wir nicht. Kommissionierung ist nicht vorgesehen.\nPaletten dürfen höchstens 900 kg wiegen.\n\n## Beitrag\n80 € im Monat plus 0,60 € je Palette und Tag\n\n## Aufnahmebedingungen\n- Paletten pro Monat >= 5\n- Mitgliedsdauer in Monaten >= 6\n- Betriebshaftpflicht vorhanden\n\n## Anzeichen für Bedarf\n- Betrieb mietet Container auf dem Hof\n- umzug oder Umbau steht an\n\n## Branchen\nGroßhandel, Messebau, Bootszubehör\n",
+  "headings": {
+   "Mitgliedschaft Gemeinschaftslager Süderhafen": "ignore",
+   "Ansprechpartner": "ignore",
+   "Stand": "status",
+   "Leistungen für Mitglieder": "features",
+   "Lagern": "features",
+   "Umschlag": "features",
+   "Vorteile": "benefits",
+   "Einschränkungen": "limits",
+   "Beitrag": "price",
+   "Aufnahmebedingungen": "requirements",
+   "Anzeichen für Bedarf": "signals",
+   "Branchen": "industries"
+  },
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "Palettenplatz tageweise buchbar",
+    "Halle ist videoüberwacht",
+    "Stapler mit Fahrer von 6 bis 18 Uhr",
+    "Kosten nur für belegte Plätze"
+   ],
+   "unproven_claims": [
+    "Zugang rund um die Uhr mit Chipkarte",
+    "Paketannahme auch ohne Termin",
+    "keine langfristige Bindung",
+    "Kontakte zu anderen Betrieben im Hafen"
+   ],
+   "not_available": [
+    "Kühlzelle",
+    "Gefahrgut lagern",
+    "Kommissionierung"
+   ],
+   "languages": [],
+   "minimums": {
+    "Paletten pro Monat": 5,
+    "Mitgliedsdauer in Monaten": 6
+   },
+   "unknown_sections": [
+    "status",
+    "languages",
+    "references",
+    "scope"
+   ]
+  }
+ }
+]

@@ -1,0 +1,583 @@
+[
+ {
+  "id": "v4-01",
+  "category": "software",
+  "lang": "en",
+  "document": "# Kilnlog\n\nFiring records for shared pottery studios.\n\n## Where we are\nKilnlog has been on sale since April 2024. 31 studios pay for it today.\n\n## What studios get out of it\n1. Fewer disputes about who pays for what [evidence: member survey in 3 studios, autumn 2025]\n2. About two hours less paperwork a week\n\n## What it does\n- Records every firing with cone, ramp and hold times [tested: 412 firings logged, May to August 2025]\n- Splits the electricity cost of a firing between the members whose pots were in it [evidence: invoice comparison, Larkfield Clay Room, 2025]\n- Sends a message when the kiln drops below 60 °C\n- Reads the temperature straight from the controller (planned for summer 2027)\n- Keeps photos of glaze tests next to the recipe [tested: 2,300 photos\n  on one account, June 2025]\n- Prints shelf labels [evidence: to follow]\n\n## What it does not do\n- No stock keeping for clay or glazes\n- It cannot start or stop a kiln.\n- Photos are limited to 5 MB each\n\n## Languages\nEnglish and Dutch. French is being translated and should follow in 2027.\n\n## Cost\n18 GBP per studio per month, no setup fee.\n\n## Before you start\n- members >= 8\n- kilns >= 1\n- a phone or tablet made after 2019\n\n## Good fit for\nCommunity studios, art schools, ceramics cooperatives\n\n## Who uses it\nLarkfield Clay Room and Potters at Number Nine\n",
+  "headings": {
+   "Kilnlog": "ignore",
+   "Where we are": "status",
+   "What studios get out of it": "benefits",
+   "What it does": "features",
+   "What it does not do": "limits",
+   "Languages": "languages",
+   "Cost": "price",
+   "Before you start": "requirements",
+   "Good fit for": "industries",
+   "Who uses it": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Records every firing with cone, ramp and hold times",
+    "Splits the electricity cost of a firing between the members whose pots were in it",
+    "Keeps photos of glaze tests next to the recipe",
+    "Fewer disputes about who pays for what"
+   ],
+   "unproven_claims": [
+    "Sends a message when the kiln drops below 60 °C",
+    "Prints shelf labels",
+    "About two hours less paperwork a week"
+   ],
+   "not_available": [
+    "Reads the temperature straight from the controller",
+    "stock keeping for clay or glazes",
+    "start or stop a kiln"
+   ],
+   "languages": [
+    "english",
+    "dutch"
+   ],
+   "minimums": {
+    "members": 8,
+    "kilns": 1
+   },
+   "unknown_sections": [
+    "scope",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v4-02",
+  "category": "software",
+  "lang": "de",
+  "document": "**Schlüsselbrett** – die Schlüsselverwaltung für Hausverwaltungen\n\n**Entwicklungsstand**\nPilotversion. Zwei Hausverwaltungen arbeiten seit Januar 2026 damit, kaufen kann man es noch nicht.\n\n**Funktionsumfang**\n\n| Funktion | Stand | Nachweis |\n|---|---|---|\n| Ausgabe und Rückgabe per QR-Code | läuft | Pilot Hausverwaltung Ostmoorling, 340 Vorgänge |\n| Erinnerung bei überfälligen Schlüsseln | läuft | – |\n| Unterschrift auf dem Tablet | in Arbeit | – |\n| Fotos vom Schlüsselbund | läuft | interner Test vom 14.11.2025 |\n| Suche nach Objekt, Tür oder Person | läuft | |\n| Anbindung an elektronische Schließanlagen | nicht vorgesehen | – |\n\n**Nutzen**\n- Verlorene Schlüssel fallen nach Tagen auf statt nach Monaten [Beleg: Auswertung Pilot Ostmoorling, Q1 2026]\n- Beim Mieterwechsel muss niemand mehr im Ordner blättern\n\n**Grenzen**\nDie Pilotversion läuft nur im Browser, eine App gibt es nicht.\nPro Mandant sind höchstens 5.000 Schlüssel möglich.\n\n**Sprachen**\nDeutsch\n\n**Preis**\nsteht noch nicht fest\n\n**Voraussetzungen**\nWohneinheiten >= 1.200\nArbeitsplätze >= 2\nInternetzugang am Empfang\n\n**Woran man merkt, dass es passt**\n- Es gibt eine Excel-Liste, die nur eine Person versteht\n- In den letzten zwölf Monaten wurde ein Zylinder wegen eines verlorenen Schlüssels getauscht\n\n**Kontakt**\nMelden Sie sich bei Interesse einfach per Telefon.\n",
+  "headings": {
+   "Schlüsselbrett – die Schlüsselverwaltung für Hausverwaltungen": "ignore",
+   "Entwicklungsstand": "status",
+   "Funktionsumfang": "features",
+   "Nutzen": "benefits",
+   "Grenzen": "limits",
+   "Sprachen": "languages",
+   "Preis": "price",
+   "Voraussetzungen": "requirements",
+   "Woran man merkt, dass es passt": "signals",
+   "Kontakt": "ignore"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Ausgabe und Rückgabe per QR-Code",
+    "Fotos vom Schlüsselbund",
+    "Verlorene Schlüssel fallen nach Tagen auf statt nach Monaten"
+   ],
+   "unproven_claims": [
+    "Erinnerung bei überfälligen Schlüsseln",
+    "Suche nach Objekt, Tür oder Person",
+    "Beim Mieterwechsel muss niemand mehr im Ordner blättern"
+   ],
+   "not_available": [
+    "Unterschrift auf dem Tablet",
+    "Anbindung an elektronische Schließanlagen",
+    "App"
+   ],
+   "languages": [
+    "deutsch"
+   ],
+   "minimums": {
+    "Wohneinheiten": 1200,
+    "Arbeitsplätze": 2
+   },
+   "unknown_sections": [
+    "price",
+    "scope",
+    "industries",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "v4-03",
+  "category": "software",
+  "lang": "tr",
+  "document": "FİDANLIK DEFTERİ\nFidan üreticileri için stok ve sipariş programı\n\nDURUM: Satışta. İlk sürüm 2022 yılında çıktı, şu an 4.1 sürümündeyiz.\n\nNELER YAPAR\n* Sera ve parsel bazında fidan sayımı tutar [test edildi: 3 fidanlıkta sayım karşılaştırması, Mart 2026]\n* Siparişi teslim tarihine göre sıralar\n* Aşılama ve şaşırtma tarihlerini hatırlatır [kanıt: Zümrevan Fidancılık kullanım kaydı, 2025]\n* Etiket yazıcısına doğrudan çıktı verir [test edildi: iki yazıcı modeliyle, Ekim 2025]\n* İnternet yokken de çalışır,\n  bağlantı gelince verileri eşitler\n* E-fatura kesme (yakında)\n\nFAYDASI\n* Sezon başında fazla satış yapılmaz [kanıt: ]\n* Sayım iki gün yerine yarım günde biter [kanıt: Zümrevan Fidancılık, Şubat 2026 sayımı]\n\nEKSİKLER\n* Muhasebe modülü yok\n* Barkod okuyucu desteği henüz bulunmuyor\n* Tek hesapta en fazla 12 sera tanımlanabilir\n\nDİL: Türkçe, İngilizce\n\nFİYAT: Yıllık 14.500 TL + KDV. Kurulum ücretsiz.\n\nFİYATA DAHİL OLANLAR\nKurulum, ilk stok listesinin aktarılması, iki saat uzaktan eğitim\n\nGEREKENLER\nfidan çeşidi >= 50\nkullanıcı >= 2\nWindows 10 veya üstü bir bilgisayar\n\nKİMLER İÇİN: Meyve fidanı üreticileri, süs bitkisi seraları, belediye fidanlıkları\n\nKULLANANLAR\nZümrevan Fidancılık, Ilgımdere Süs Bitkileri\n",
+  "headings": {
+   "FİDANLIK DEFTERİ": "ignore",
+   "DURUM": "status",
+   "NELER YAPAR": "features",
+   "FAYDASI": "benefits",
+   "EKSİKLER": "limits",
+   "DİL": "languages",
+   "FİYAT": "price",
+   "FİYATA DAHİL OLANLAR": "scope",
+   "GEREKENLER": "requirements",
+   "KİMLER İÇİN": "industries",
+   "KULLANANLAR": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Sera ve parsel bazında fidan sayımı tutar",
+    "Aşılama ve şaşırtma tarihlerini hatırlatır",
+    "Etiket yazıcısına doğrudan çıktı verir",
+    "Sayım iki gün yerine yarım günde biter"
+   ],
+   "unproven_claims": [
+    "Siparişi teslim tarihine göre sıralar",
+    "İnternet yokken de çalışır, bağlantı gelince verileri eşitler",
+    "Sezon başında fazla satış yapılmaz"
+   ],
+   "not_available": [
+    "E-fatura kesme",
+    "Muhasebe modülü",
+    "Barkod okuyucu desteği"
+   ],
+   "languages": [
+    "türkçe",
+    "ingilizce"
+   ],
+   "minimums": {
+    "fidan çeşidi": 50,
+    "kullanıcı": 2
+   },
+   "unknown_sections": [
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v4-04",
+  "category": "physical",
+  "lang": "en",
+  "document": "# The Alder Nook\n*a quiet corner you can carry up the stairs*\n\nWe started building this because our own office was too loud to phone in. The Nook is a\ntwo-seat felt and timber booth without a roof.\n\n### Construction and function\nThe panels lock together without tools. [tested: 15 assemblies by untrained people,\nSeptember 2026] The felt takes the edge off voices\nfrom the next desk. [evidence: sound measurement report, Brackquill Acoustics, 11 dB at 1 kHz]\nEvery panel can be replaced on its own. A socket with two USB ports sits under the bench.\nThe height-adjustable table is still missing.\n\n### Why people want one\nYou get a place to phone without booking a room. Moving it to another floor takes two people less\nthan an hour. [tested: trial office in Hexley, October 2026]\n\n### Please note\n- It is not soundproof\n- There is no ventilation unit, because the top is open\n- Not suitable for outdoor use\n\n### What arrives\nSix panels, one bench, one table top, a bag of connectors and a printed guide.\n\n### Price\nWe expect 2,900 to 3,400 EUR. The final figure depends on the felt supplier.\n\n### Your room\nceiling height cm >= 230\nfree floor area m2 >= 3.5\ndoor width cm >= 78\nfloor heating is fine\n\n### Stage\nFour hand-built samples exist. Two of them stand in offices on trial until March 2027.\nSeries production has not begun.\n\n### References\n...\n",
+  "headings": {
+   "The Alder Nook": "ignore",
+   "Construction and function": "features",
+   "Why people want one": "benefits",
+   "Please note": "limits",
+   "What arrives": "scope",
+   "Price": "price",
+   "Your room": "requirements",
+   "Stage": "status",
+   "References": "references"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "The panels lock together without tools",
+    "The felt takes the edge off voices from the next desk",
+    "Moving it to another floor takes two people less than an hour"
+   ],
+   "unproven_claims": [
+    "Every panel can be replaced on its own",
+    "A socket with two USB ports sits under the bench",
+    "You get a place to phone without booking a room"
+   ],
+   "not_available": [
+    "height-adjustable table",
+    "ventilation unit"
+   ],
+   "languages": [],
+   "minimums": {
+    "ceiling height cm": 230,
+    "free floor area m2": 3.5,
+    "door width cm": 78
+   },
+   "unknown_sections": [
+    "languages",
+    "industries",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v4-05",
+  "category": "physical",
+  "lang": "de",
+  "document": "Traufwächter TW-3\n=================\n\nDer Sensor meldet verstopfte Dachrinnen, bevor das Wasser an der Fassade herunterläuft.\n\nVerfügbarkeit\n-------------\nSerienprodukt, ab Lager lieferbar. Seit 2021 wurden rund 1.900 Stück verkauft.\n\nEigenschaften\n-------------\n- Misst den Wasserstand in der Rinne alle zehn Minuten\n  Nachweis: Prüfprotokoll 2021-07, eigenes Labor\n- Funkt bis zu 400 m weit zur Basisstation\n  Nachweis: Reichweitenmessung Hof Tannried, 2022\n- Batterie hält fünf Jahre\n  Nachweis: Langzeittest läuft noch\n- Gehäuse aus UV-beständigem Kunststoff\n- Hält Frost bis -25 °C aus\n  Nachweis: Klimakammer, 48 Stunden, Dezember 2023\n\nGeplant\n-------\n- Laubsensor mit Kamera\n- Solarversion\n\nVorteile\n--------\n- Reinigung nur dann, wenn sie nötig ist\n- Weniger Wasserschäden an der Fassade\n  Nachweis: Schadensstatistik Wohnbau Lindaquell eG, 2022 bis 2024\n\nEinschränkungen\n---------------\nNicht für Kupferrinnen geeignet. Eine Alarmierung per SMS bieten wir nicht an.\n\nPreise\n------\nSensor 89 €, Basisstation 149 €, jeweils zzgl. MwSt.\n\nEinbaubedingungen\n-----------------\nRinnenbreite mm ≥ 100\nSensoren je Gebäude ≥ 4\nAbstand zur Basisstation m <= 400\n",
+  "headings": {
+   "Traufwächter TW-3": "ignore",
+   "Verfügbarkeit": "status",
+   "Eigenschaften": "features",
+   "Geplant": "features",
+   "Vorteile": "benefits",
+   "Einschränkungen": "limits",
+   "Preise": "price",
+   "Einbaubedingungen": "requirements"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Misst den Wasserstand in der Rinne alle zehn Minuten",
+    "Funkt bis zu 400 m weit zur Basisstation",
+    "Hält Frost bis -25 °C aus",
+    "Weniger Wasserschäden an der Fassade"
+   ],
+   "unproven_claims": [
+    "Batterie hält fünf Jahre",
+    "Gehäuse aus UV-beständigem Kunststoff",
+    "Reinigung nur dann, wenn sie nötig ist"
+   ],
+   "not_available": [
+    "Laubsensor mit Kamera",
+    "Solarversion",
+    "Alarmierung per SMS"
+   ],
+   "languages": [],
+   "minimums": {
+    "Rinnenbreite mm": 100,
+    "Sensoren je Gebäude": 4
+   },
+   "unknown_sections": [
+    "languages",
+    "scope",
+    "industries",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v4-06",
+  "category": "physical",
+  "lang": "tr",
+  "document": "# KovanTart\n\nArı kovanının altına konan, ağırlığı telefona gönderen terazi.\n\n## 1. Ürün hangi aşamada?\nPrototip. Sekiz terazi 2026 baharından beri Muğla'da üç arıcının kovanlarında deneniyor. Seri üretim icin kalıp henuz yapılmadı.\n\n## 2. Özellikler\n• Kovan ağırlığını saatte bir ölçer [test edildi: 8 terazi, 5 ay saha denemesi]\n• 50 gram hassasiyetle tartar [kanıt: kalibrasyon belgesi, Haziran 2026]\n- Güneş paneliyle kendi kendini şarj eder\n- Kovan devrilirse uyarı gönderir [Kanıt:hazırlanıyor]\n• Planlanan: kovan içi nem ölçümü\n• Planlanan: ses analiziyle oğul tahmini\n\n## 3. Arıcıya faydası\n• Bal akımının başladığı gün uzaktan görülür [kanıt: saha günlüğü, Mayıs 2026]\n• Boşuna yola cıkılmaz\n\n## 4. Bilinen sınırlar\n• Mobil şebekenin çekmediği yerde veri göndermez\n• Hırsızlığa karşı GPS takibi yok\n• Taşıma kapasitesi 120 kg\n\n## 5. Uygulama dili\nŞimdilik yalnızca Türkçe. Almanca ve Arapça düşünülüyor.\n\n## 6. Fiyat\nBelirlenmedi.\n\n## 7. Deneme grubuna katılma şartları\n- kovan sayısı >= 10\n- arıcılık yılı >= 2\n- Arılıkta telefon çekmeli\n\n## 8. Hangi sektörler\nArıcılık, tarım kooperatifleri, ziraat fakülteleri\n",
+  "headings": {
+   "KovanTart": "ignore",
+   "1. Ürün hangi aşamada?": "status",
+   "2. Özellikler": "features",
+   "3. Arıcıya faydası": "benefits",
+   "4. Bilinen sınırlar": "limits",
+   "5. Uygulama dili": "languages",
+   "6. Fiyat": "price",
+   "7. Deneme grubuna katılma şartları": "requirements",
+   "8. Hangi sektörler": "industries"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Kovan ağırlığını saatte bir ölçer",
+    "50 gram hassasiyetle tartar",
+    "Bal akımının başladığı gün uzaktan görülür"
+   ],
+   "unproven_claims": [
+    "Güneş paneliyle kendi kendini şarj eder",
+    "Kovan devrilirse uyarı gönderir",
+    "Boşuna yola cıkılmaz"
+   ],
+   "not_available": [
+    "kovan içi nem ölçümü",
+    "ses analiziyle oğul tahmini",
+    "GPS takibi"
+   ],
+   "languages": [
+    "türkçe"
+   ],
+   "minimums": {
+    "kovan sayısı": 10,
+    "arıcılık yılı": 2
+   },
+   "unknown_sections": [
+    "price",
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v4-07",
+  "category": "service",
+  "lang": "en",
+  "document": "# Boxfold Thorrowby - paper archives, scanned and findable\n\n## Who is it for?\nLaw firms, utilities, housing associations, parish councils\n\n## Is this up and running?\nYes. We have been doing this full time since 2018, with a team of five.\n\n## So what do you actually do?\nWe collect the boxes, scan them in our own workshop and hand back searchable files.\n\n- Collection in sealed crates with a signed list [evidence: handover form, in use since 2018]\n- Scans at 300 dpi, both sides\n- Text recognition for typed pages [tested: 98.2 % of words correct on 1,000 pages, February 2026]\n- Every file is named after your own scheme [evidence: naming sheet from the Orrin Valley Water project]\n- Handwriting recognition is something we do not offer\n\n## Why bother?\n- Findng an old contract takes seconds\n- One room less to rent [evidence: Orrin Valley Water gave up 40 m2 of storage in 2024]\n\n## What's in the package\nCollection, scanning, naming, one encrypted drive, shredding certificate.\nNot in the package: indexing by keyword; long-term cloud storage.\n\n## Which languages can the text recognition read?\nEnglish, Welsh, German\n\n## What does it cost?\nFrom £0.09 per page. We quote after seeing three sample boxes.\n\n## What do we need from you?\n- boxes >= 40\n- a contact persn who may decide what gets shredded\n- parking for a van within 50 metres\n\n## When is it time to call?\nYou are moving offices. An auditor asked for a file and nobody found it.\n\n## Who can I ask?\nOrrin Valley Water; Tibbenquay Solicitors\n",
+  "headings": {
+   "Boxfold Thorrowby - paper archives, scanned and findable": "ignore",
+   "Who is it for?": "industries",
+   "Is this up and running?": "status",
+   "So what do you actually do?": "features",
+   "Why bother?": "benefits",
+   "What's in the package": "scope",
+   "Not in the package": "limits",
+   "Which languages can the text recognition read?": "languages",
+   "What does it cost?": "price",
+   "What do we need from you?": "requirements",
+   "When is it time to call?": "signals",
+   "Who can I ask?": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Collection in sealed crates with a signed list",
+    "Text recognition for typed pages",
+    "Every file is named after your own scheme",
+    "One room less to rent"
+   ],
+   "unproven_claims": [
+    "We collect the boxes, scan them in our own workshop and hand back searchable files",
+    "Scans at 300 dpi, both sides",
+    "Findng an old contract takes seconds"
+   ],
+   "not_available": [
+    "Handwriting recognition",
+    "indexing by keyword",
+    "long-term cloud storage"
+   ],
+   "languages": [
+    "english",
+    "welsh",
+    "german"
+   ],
+   "minimums": {
+    "boxes": 40
+   },
+   "unknown_sections": []
+  }
+ },
+ {
+  "id": "v4-08",
+  "category": "service",
+  "lang": "de",
+  "document": "## Leiternpruefung vor Ort - Pruefdienst Hallgrundel\n\nPreis:\n7,80 EUR je Leiter, ab 100 Stueck 6,90 EUR\n\nLeistungen:\n1. Sichtpruefung und Belastungsprobe jeder Leiter [Nachweis: Musterprotokoll 2025]\n2. Pruefplakette mit Datum der naechsten Pruefung\n3. Kleine Reparaturen gleich vor Ort, zum Beispiel Fuesse\n   und Spreizsicherungen [Nachweis: 212 Reparaturen\n   im Jahr 2025, Auftragsliste]\n4. Digitales Leiternverzeichnis als PDF und Excel [getestet: bei Kunden mit bis zu 800 Leitern]\n\nDemnaechst auch:\nPruefung von Fahrgeruesten (ab Herbst 2027)\nRegalpruefung\n\nWas Sie davon haben:\nSie sind bei einer Kontrolle auskunftsfaehig. Ihr Betrieb steht waehrend der Pruefung nicht still. [Nachweis: Kundenbefragung 2025, 41 Antworten]\n\nWas wir nicht machen:\n- Schulungen fuer Mitarbeiter\n- Reparatur von Holzleitern\n- Einsaetze am Sonntag\n\nIm Preis enthalten:\nAnfahrt bis 60 km, Plaketten, Verzeichnis\n\nBitte vorher klaeren:\nLeitern >= 25\nPruefflaeche m² >= 12\nLeitern muessen frei zugaenglich sein\n\nStand der Dinge:\nWir pruefen seit 2019 regelmaessig, im letzten Jahr 6.400 Leitern und Tritte.\n\nBranchen:\nHandwerk, Industrie, Krankenhaeuser, Schultraeger\n\nSprachen:\nProtokolle auf Deutsch und Englisch, auf Wunsch auch Polnisch\n",
+  "headings": {
+   "Leiternpruefung vor Ort - Pruefdienst Hallgrundel": "ignore",
+   "Preis": "price",
+   "Leistungen": "features",
+   "Demnaechst auch": "features",
+   "Was Sie davon haben": "benefits",
+   "Was wir nicht machen": "limits",
+   "Im Preis enthalten": "scope",
+   "Bitte vorher klaeren": "requirements",
+   "Stand der Dinge": "status",
+   "Branchen": "industries",
+   "Sprachen": "languages"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Sichtpruefung und Belastungsprobe jeder Leiter",
+    "Kleine Reparaturen gleich vor Ort, zum Beispiel Fuesse und Spreizsicherungen",
+    "Digitales Leiternverzeichnis als PDF und Excel",
+    "Ihr Betrieb steht waehrend der Pruefung nicht still"
+   ],
+   "unproven_claims": [
+    "Pruefplakette mit Datum der naechsten Pruefung",
+    "Sie sind bei einer Kontrolle auskunftsfaehig"
+   ],
+   "not_available": [
+    "Pruefung von Fahrgeruesten",
+    "Regalpruefung",
+    "Schulungen fuer Mitarbeiter",
+    "Reparatur von Holzleitern"
+   ],
+   "languages": [
+    "deutsch",
+    "englisch",
+    "polnisch"
+   ],
+   "minimums": {
+    "Leitern": 25,
+    "Pruefflaeche m²": 12
+   },
+   "unknown_sections": [
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v4-09",
+  "category": "service",
+  "lang": "en",
+  "document": "# Allergen sheets for small kitchens (working title: Platecard)\n\nNotes for the first conversation, last changed 3 Nov 2026\n\n## Status\n\nJust a concept at this point. We have talked to nine cafe owners but have not produced a sheet for anyone.\n\n## The service\n- We read your recipes and list the allergens dish by dish\n- A new sheet within two working days whenever the menu changes\n- QR code for the table that opens the current sheet\n- later: nutrition values per portion\n- later: ordering of printed cards\n\n## Benefits\n- Staff no longer have to guess\n- Owners told us they lose about an hour a week to allergen questions [evidence: interviews with nine cafe owners, October 2026]\n\n## Limits\nWe will not do lab analysis. We rely on what the supplier writes on the packet.\n\n## Languages\n\nto be decided\n\n## Price\nIdea: 35 EUR a month, not tested with anybody\n\n## Scope\nTBD\n\n## Customers need\n\n- dishes >= 15\n- recipes in writing\n\n## References\nNone yet\n\n## Signs that a kitchen needs this\n\n- The menu changes more than once a month\n- Allergens are on a handwritten note behind the counter\n",
+  "headings": {
+   "Allergen sheets for small kitchens (working title: Platecard)": "ignore",
+   "Status": "status",
+   "The service": "features",
+   "Benefits": "benefits",
+   "Limits": "limits",
+   "Languages": "languages",
+   "Price": "price",
+   "Scope": "scope",
+   "Customers need": "requirements",
+   "References": "references",
+   "Signs that a kitchen needs this": "signals"
+  },
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [
+    "Owners told us they lose about an hour a week to allergen questions"
+   ],
+   "unproven_claims": [
+    "We read your recipes and list the allergens dish by dish",
+    "A new sheet within two working days whenever the menu changes",
+    "QR code for the table that opens the current sheet",
+    "Staff no longer have to guess"
+   ],
+   "not_available": [
+    "nutrition values per portion",
+    "ordering of printed cards",
+    "lab analysis"
+   ],
+   "languages": [],
+   "minimums": {
+    "dishes": 15
+   },
+   "unknown_sections": [
+    "languages",
+    "scope",
+    "industries",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "v4-10",
+  "category": "other",
+  "lang": "en",
+  "document": "FOOTWAY SURFACE DATASET\nby Marrow & Pike Mapping\n\nProduct status: released, version 3 (October 2026), updated every six months\n\nBenefits for your team\n  - route planning for wheelchair users without own feild work [EVIDENCE: used by the Tellan city access office since 2025]\n  - one licence for the whole organisation\n  - fewer complaints about blocked routes\n\nContents and functions\n  - 48,000 km of pavement with surface type and width [evidence: coverage table in the version 3 release notes]\n  - kerb heigths at crossings [Tested : 600 crossings measured by hand, July 2026]\n  * slope for every segment\n  * delivered as GeoPackage and CSV\n  - street lighting: not included yet, expected in version 4\n  - live roadworks: out, we do not plan this\n\nKnown gaps\n  - private paths are missing\n  - widths are rounded to 10 cm\n  - no coverage of islands without a road link\n\nLicence price: 4,200 EUR per year, universities pay half\n\nWhat you need\n  disk_gb >= 12\n  gis_users >= 1\n  a GIS that opens GeoPackage\n\nAttribute names available in: English, Spanish, Portuguese (Italian dropped after version 2)\n\nSectors: city planning, navigation, insurance, accesibility consulting\n\nCustomers so far: Tellan city access office, Wayfold Navigation\n\nYou probably need this if: your planners still walk the streets with a measuring tape, or your routing treats every pavement the same\n\nImprint\nMarrow & Pike Mapping, all rights reserved. Fastest support in the business.\n",
+  "headings": {
+   "FOOTWAY SURFACE DATASET": "ignore",
+   "Product status": "status",
+   "Benefits for your team": "benefits",
+   "Contents and functions": "features",
+   "Known gaps": "limits",
+   "Licence price": "price",
+   "What you need": "requirements",
+   "Attribute names available in": "languages",
+   "Sectors": "industries",
+   "Customers so far": "references",
+   "You probably need this if": "signals",
+   "Imprint": "ignore"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "48,000 km of pavement with surface type and width",
+    "kerb heigths at crossings",
+    "route planning for wheelchair users without own feild work"
+   ],
+   "unproven_claims": [
+    "slope for every segment",
+    "delivered as GeoPackage and CSV",
+    "one licence for the whole organisation",
+    "fewer complaints about blocked routes"
+   ],
+   "not_available": [
+    "street lighting",
+    "live roadworks",
+    "private paths"
+   ],
+   "languages": [
+    "english",
+    "spanish",
+    "portuguese"
+   ],
+   "minimums": {
+    "disk_gb": 12,
+    "gis_users": 1
+   },
+   "unknown_sections": [
+    "scope"
+   ]
+  }
+ },
+ {
+  "id": "v4-11",
+  "category": "other",
+  "lang": "de",
+  "document": "# Kalkputz von Hand\n## Ein Kurs in sechs Abenden\n\nLehmgasse Werkstattschule, Kursunterlage für Betriebe\n\n## Über uns\nDie Werkstattschule gibt es seit 2009. Unsere Räume sind hell und gut beheizt.\n\n## Kursgebühr\n420 € pro Person, Betriebe ab vier Personen zahlen 380 €\n\n## Was es dem Betrieb bringt\nIhre Leute können Altbauaufträge annehmen, die Sie bisher weitergeben mussten. Reklamationen wegen Rissen gehen zurück. [Beleg: Rückmeldung von 7 Betrieben, Winter 2025]\n\n## Was man lernt\n- Untergrund prüfen und vorbereiten\n- Kalkmörtel selbst anmischen [Beleg: Rezeptheft, 3. Auflage]\n- Putz in drei Lagen aufziehen [Beleg: Übungswände von 64 Teilnehmenden, 2023–2025]\n- Schäden am Altputz erkennen und ausbessern\n- Stuckprofile ziehen ist **nicht** Teil des Kurses\n\n### Material & Unterlagen\nWerkzeug wird gestellt, Rezeptheft und Teilnahmebescheinigung sind dabei. Eine Prüfung mit Gesellenanerkennung gehört nicht dazu.\n\n## Teilnahme\n- Teilnehmende je Gruppe >= 6\n- Mindestalter >= 16\n- Arbeitskleidung bitte mitbringen, mindestens 2 Paar Handschuhe\n\n## Kurssprache\nDeutsch (Unterlagen auch auf Rumänisch)\n\n## Für welche Gewerke\nMaler, Stuckateure, Maurer, Denkmalpflege\n\n## Stimmen\n„Nach dem dritten Abend hat es klick gemacht.“ – Malerbetrieb Quastenfried\n\n## Grenzen\n",
+  "headings": {
+   "Kalkputz von Hand": "ignore",
+   "Ein Kurs in sechs Abenden": "ignore",
+   "Über uns": "ignore",
+   "Kursgebühr": "price",
+   "Was es dem Betrieb bringt": "benefits",
+   "Was man lernt": "features",
+   "Material & Unterlagen": "scope",
+   "Teilnahme": "requirements",
+   "Kurssprache": "languages",
+   "Für welche Gewerke": "industries",
+   "Stimmen": "references",
+   "Grenzen": "limits"
+  },
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "Kalkmörtel selbst anmischen",
+    "Putz in drei Lagen aufziehen",
+    "Reklamationen wegen Rissen gehen zurück"
+   ],
+   "unproven_claims": [
+    "Untergrund prüfen und vorbereiten",
+    "Schäden am Altputz erkennen und ausbessern",
+    "Ihre Leute können Altbauaufträge annehmen, die Sie bisher weitergeben mussten"
+   ],
+   "not_available": [
+    "Stuckprofile ziehen",
+    "Prüfung mit Gesellenanerkennung"
+   ],
+   "languages": [
+    "deutsch",
+    "rumänisch"
+   ],
+   "minimums": {
+    "Teilnehmende je Gruppe": 6,
+    "Mindestalter": 16
+   },
+   "unknown_sections": [
+    "status",
+    "limits",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v4-12",
+  "category": "other",
+  "lang": "tr",
+  "document": "# Tencere Ortak Mutfak Uyeligi\n\nEvde uretip satmak isteyenler icin saatlik kiralanan, ruhsatli mutfak.\n\n**Su anki durum**\nHenuz fikir asamasindayiz. Yer bakiyoruz, kira sozlesmesi imzalanmadi, mutfak kurulmadi.\n\n**Uyelikte neler olacak**\n\n| Hizmet | Aciklama | Kanit |\n|---|---|---|\n| Saatlik tezgah kiralama | 06:00-23:00 arasi, telefondan rezervasyon | yok |\n| Soguk hava deposunda kisisel raf | uye basina 1 raf | yok |\n| Ortak etiket ve ambalaj kosesi | tarti ve yazici ile | yok |\n\nSonraki asama:\n- kurye teslim noktasi\n- urun fotografi cekim alani\n\n**Uyenin kazanci**\nKendi mutfagini kurmadan yasal uretim yapabilir. Baslangic masrafi duser [kanit: 12 ev ureticisiyle yapilan maliyet hesabi, Eylul 2026].\n\n**Kapsam disi**\n- Et ve balik isleme\n- Uye adina satis yapma\n\n**Ucret**\nDusundugumuz rakam saatlik 350 TL, aylik uyelikte indirim olacak.\n\n**Uyelik kosulu**\naylik kullanim saati >= 8\nhijyen belgesi\n\n**Hizmet dilleri**\n-\n\n**Kimler gelir**\nEv yapimi recel, kurabiye ve makarna uretenler; kucuk catering firmalari\n\n**Referanslar**\nHenuz yok.\n\n**Ihtiyacin isaretleri**\nSiparisler ev mutfagina sigmiyor. Pazaryeri isletme kayit belgesi istiyor.\n",
+  "headings": {
+   "Tencere Ortak Mutfak Uyeligi": "ignore",
+   "Su anki durum": "status",
+   "Uyelikte neler olacak": "features",
+   "Sonraki asama": "features",
+   "Uyenin kazanci": "benefits",
+   "Kapsam disi": "limits",
+   "Ucret": "price",
+   "Uyelik kosulu": "requirements",
+   "Hizmet dilleri": "languages",
+   "Kimler gelir": "industries",
+   "Referanslar": "references",
+   "Ihtiyacin isaretleri": "signals"
+  },
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [
+    "Baslangic masrafi duser"
+   ],
+   "unproven_claims": [
+    "Saatlik tezgah kiralama",
+    "Soguk hava deposunda kisisel raf",
+    "Ortak etiket ve ambalaj kosesi",
+    "Kendi mutfagini kurmadan yasal uretim yapabilir"
+   ],
+   "not_available": [
+    "kurye teslim noktasi",
+    "urun fotografi cekim alani",
+    "Et ve balik isleme",
+    "Uye adina satis yapma"
+   ],
+   "languages": [],
+   "minimums": {
+    "aylik kullanim saati": 8
+   },
+   "unknown_sections": [
+    "languages",
+    "scope",
+    "references"
+   ]
+  }
+ }
+]

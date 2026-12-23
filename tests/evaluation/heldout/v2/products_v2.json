@@ -1,0 +1,423 @@
+[
+ {
+  "id": "p01",
+  "category": "software",
+  "lang": "en",
+  "document": "# Rotakeel\n\nShift planning for small care homes. Made by Fennmoor Software, a team of four.\n\n## Status\n\nOn sale since March 2025. Current release is 2.4.\n\n## Features\n\n- Drag and drop weekly rota [tested: release checklist 2.4]\n- Warns when a night shift is followed by an early shift [tested: 60 sample rotas, no miss]\n- Swap requests from the staff's own phone\n- Holiday balance per person [evidence: used daily in 11 homes]\n- Payroll export [planned: summer 2027]\n- Prints the rota on one A3 page\n\n## Benefits\n\n- Planning a month takes under two hours instead of a day [evidence: time log, 4 homes, 2025]\n- Fewer last minute calls to agency staff\n- New managers find their way without training [untested]\n\n## Limits\n\n- One site per account\n- No time clock\n- Not built for hospitals with more than 150 staff\n\n## Languages\n\nEnglish, Welsh. Polish is being translated.\n\n## Price\n\n£59 per home per month, no setup fee.\n\n## Requirements\n\n- staff >= 12\n- managers >= 1\n\n## Industries\nResidential care, supported living, hospices.\n",
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Drag and drop weekly rota",
+    "Warns when a night shift is followed by an early shift",
+    "Holiday balance per person",
+    "Planning a month takes under two hours instead of a day"
+   ],
+   "unproven_claims": [
+    "Swap requests from the staff's own phone",
+    "Prints the rota on one A3 page",
+    "Fewer last minute calls to agency staff",
+    "New managers find their way without training"
+   ],
+   "not_available": [
+    "Payroll export",
+    "time clock"
+   ],
+   "languages": [
+    "english",
+    "welsh"
+   ],
+   "minimums": {
+    "staff": 12,
+    "managers": 1
+   },
+   "unknown_sections": [
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p02",
+  "category": "physical",
+  "lang": "en",
+  "document": "The Dunnock cargo trailer\n=========================\n\nWe are two frame builders in a shed and this is our trailer for people who\ndeliver things by bike. Three hand-built trailers exist and are out with\ncouriers right now. You cannot order one yet; we hope to take\norders after the winter.\n\nWhat it does\n------------\n\nThe bed folds flat against the wall in one movement. It carries 80 kg on a\nlevel road (tested: loaded with sandbags, 200 km, axle still true). The hitch fits\nany rear axle between 9 and 12 mm (tested: 14 bikes\nfrom the local repair café). Rain runs off through four drain holes.\n\nA parking brake is planned but not on the current trailers.\n\nWhy couriers like it\n--------------------\n\nYou park it in a hallway, not in a garage. Fewer trips per day\nmeans less wear on the rider (assumption, we have not measured this).\n\nWhat it's not\n-------------\n\nIt is not a child trailer. Never put a person or an animal in it. There is no\nsuspension and there are no lights included, bring your own.\n\nMoney\n-----\n\nAround 640 euros, probably. The final figure depends on the price of tubing.\n\nIn the box\n----------\n\n* trailer with two 20 inch wheels\n* hitch\n* one spare tube\n",
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "It carries 80 kg on a level road",
+    "The hitch fits any rear axle between 9 and 12 mm"
+   ],
+   "unproven_claims": [
+    "The bed folds flat against the wall in one movement",
+    "Rain runs off through four drain holes",
+    "You park it in a hallway, not in a garage",
+    "Fewer trips per day means less wear on the rider"
+   ],
+   "not_available": [
+    "parking brake",
+    "suspension",
+    "lights"
+   ],
+   "languages": [],
+   "minimums": {},
+   "unknown_sections": [
+    "languages",
+    "industries",
+    "requirements",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p03",
+  "category": "service",
+  "lang": "en",
+  "document": "# Gutter & Roofline Check -- service sheet (internal + for customers)\nQuillbeck Property Care, last edit by the office, pls keep up to date!!\n\n**Availability:** bookable now, usually within 10 working days\n\n### What we do on site\n1. Film the full gutter run with a pole camera, no ladder needed [evidence: job sheets 2024-2026, 310 visits]\n2. Mark every blockage on a plan of the building [evidence: sample plan QB-17]\n3. clear small blockages on teh spot\n4) measure moisture behind the fascia board [to be verified]\n5. Drone survey - not offered at the moment, licence pending\n\n### What you get out of it\n- You know wich repair is urgent and which can wait\n- Average repair bill down by a fifth [evidence: comparison of 22 sites before/after]\n- one report your insurer can read\n\n### Included\nVisit, film, plan, written report within 5 days.\n\n### Not included\n- scaffolding\n-painting\n- Asbestos removal\n\n### Cost\n| Building | Price |\n|---|---|\n| up to 40 m gutter | £180 |\n| 40 to 120 m | £320 |\n| above | on request |\n\n### Who for\nschools, parish halls, letting agents, small warehouses\n\n### Signs that it's time to call\n- damp patches under the eaves\n* plants growing in the gutter\n- last inspection more than 3 years ago\n\n### Customers\nThree parish councils and a chain of nurseries; names on request.\n\n### Languages\ntbc\n",
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Film the full gutter run with a pole camera, no ladder needed",
+    "Mark every blockage on a plan of the building",
+    "Average repair bill down by a fifth"
+   ],
+   "unproven_claims": [
+    "clear small blockages on teh spot",
+    "measure moisture behind the fascia board",
+    "You know wich repair is urgent and which can wait",
+    "one report your insurer can read"
+   ],
+   "not_available": [
+    "Drone survey",
+    "scaffolding",
+    "painting",
+    "Asbestos removal"
+   ],
+   "languages": [],
+   "minimums": {},
+   "unknown_sections": [
+    "limits",
+    "languages",
+    "requirements"
+   ]
+  }
+ },
+ {
+  "id": "p04",
+  "category": "other",
+  "lang": "en",
+  "document": "# Bench to Boss\n\n*A twelve-week evening course in running a workshop, for people who are good with their hands and bad with invoices.*\n\n## Where we are\n\nHonest answer: this is a concept. There is a syllabus on paper and a list of\npeople who said they would come. No lesson has been held.\n\n## What the course should contain\n\n| Part | Content | Proof |\n|------|---------|-------|\n| 1 | Pricing a job from hours and material | draft reviewed by 3 workshop owners |\n| 2 | Writing an offer in twenty minutes | |\n| 3 | Reading a balance sheet without fear | none |\n| 4 | Role play: the customer who will not pay | trial evening with 9 people, Feb 2026 |\n\nLater, not in the first year:\n\n- online version\n- certificate from a chamber\n\n## Benefits for participants\n\n- They leave with their own price list\n- They meet eleven others with the same problems\n\n## Fee\n\nNot decided.\n\n## Who should come\n\nJoiners, upholsterers, bike mechanics, potters.\n\n## Conditions\n\n- years_in_trade >= 2\n- A laptop is useful. Two evenings of homework a month are normal.\n\n## Language\n\nThe course is planned in English.\n",
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [
+    "Pricing a job from hours and material",
+    "Role play: the customer who will not pay"
+   ],
+   "unproven_claims": [
+    "Writing an offer in twenty minutes",
+    "Reading a balance sheet without fear",
+    "They leave with their own price list",
+    "They meet eleven others with the same problems"
+   ],
+   "not_available": [
+    "online version",
+    "certificate from a chamber"
+   ],
+   "languages": [],
+   "minimums": {
+    "years_in_trade": 2
+   },
+   "unknown_sections": [
+    "limits",
+    "languages",
+    "price",
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p05",
+  "category": "software",
+  "lang": "en",
+  "document": "SPOOLWISE - PRODUCT NOTE v0.7\nMarrowgate Tools Ltd\n\nSTAGE\nClosed beta with five print shops. General release when the beta bugs are done.\n\nWHAT IS IT\nSpoolwise counts the filament left on every spool in a 3D print shop and tells\nyou before a job starts whether it will run out .\n\nFUNCTIONS\n- reads the spool weight from a USB scale every 30 seconds [tested: 3 scale models]\n- stops a job from starting when there is not enough material [tested: beta\n  shops, 412 jobs]\n* keeps a log per colour and supplier\n- guesses the moisture of the filament from print errors [assumption]\n- multi-shop view (coming later)\n- reorder button -> not there yet\n\nADVANTAGES\n- No more half finished prints in the bin on monday morning\n- about 6 percent less wasted material [estimate]\n\nWHAT IT CAN'T DO\n- resin printers are not supported\n- there is no cloud backup, data stays on the shop computer\n\nINTERFACE LANGUAGES\nEnglish / Dutch\n\nCOST\nFree during the beta. After that a yearly licence, 240 per shop.\n\nYOU NEED\nprinters >=4\nspools >= 30\nA Windows or Linux computer that is on during printing.\n\nREFERENCES\nnone yet\n\nGOOD SIGNS THAT A SHOP NEEDS THIS\nThey weigh spools by hand. They post pictures of failed overnight prints.\n",
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "reads the spool weight from a USB scale every 30 seconds",
+    "stops a job from starting when there is not enough material"
+   ],
+   "unproven_claims": [
+    "keeps a log per colour and supplier",
+    "guesses the moisture of the filament from print errors",
+    "No more half finished prints in the bin on monday morning",
+    "about 6 percent less wasted material"
+   ],
+   "not_available": [
+    "multi-shop view",
+    "reorder button",
+    "cloud backup"
+   ],
+   "languages": [
+    "english",
+    "dutch"
+   ],
+   "minimums": {
+    "printers": 4,
+    "spools": 30
+   },
+   "unknown_sections": [
+    "scope",
+    "industries",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "p06",
+  "category": "physical",
+  "lang": "de",
+  "document": "# Werkbankleuchte „Lichtkant 90“\n\nHersteller: Ostrauer Lampenbau, Kleinserie aus eigener Fertigung\n\n## Stand\nLieferbar ab Lager, seit Herbst 2024 im Verkauf.\n\n## Eigenschaften\n- Blendfreies Licht über 90 cm Arbeitsbreite [getestet: Messprotokoll LK-03]\n- Schwenkarm bleibt in jeder Stellung stehen [getestet: 10.000 Bewegungen]\n- Gehäuse aus Aluminium, spritzwassergeschützt [Nachweis: Prüfbericht IP54]\n- Dimmbar mit einem Drehknopf, auch mit Handschuhen\n- Magnethalter für Kleinwerkzeug\n- Akkubetrieb [geplant]\n\n## Nutzen\n- Feine Risse im Werkstück fallen früher auf [Nachweis: Rückmeldung aus 7 Werkstätten]\n- Weniger müde Augen am Abend\n- Eine Lampe ersetzt zwei alte Röhren\n\n## Grenzen\n- Nicht für explosionsgefährdete Räume\n- Bewegungsmelder nicht vorhanden\n\n## Lieferumfang\nLeuchte, Schwenkarm, Tischklemme, Netzteil, Anleitung\n\n## Preis\n189 € netto, ab 10 Stück 165 €\n\n## Branchen\nSchreinereien, Uhrmacher, Modellbau, Reparaturbetriebe\n\n## Voraussetzungen\n- Tischplatte mit gerader Kante, Steckdose in der Nähe\n- Mindestbestellmenge >= 2\n\n## Referenzen\nLehrwerkstatt Brannitz (24 Leuchten), Geigenbau Tollenried\n\n## Sprachen der Anleitung\nDeutsch, Tschechisch, Englisch\n",
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Blendfreies Licht über 90 cm Arbeitsbreite",
+    "Schwenkarm bleibt in jeder Stellung stehen",
+    "Gehäuse aus Aluminium, spritzwassergeschützt",
+    "Feine Risse im Werkstück fallen früher auf"
+   ],
+   "unproven_claims": [
+    "Dimmbar mit einem Drehknopf, auch mit Handschuhen",
+    "Magnethalter für Kleinwerkzeug",
+    "Weniger müde Augen am Abend",
+    "Eine Lampe ersetzt zwei alte Röhren"
+   ],
+   "not_available": [
+    "Akkubetrieb",
+    "Bewegungsmelder"
+   ],
+   "languages": [
+    "deutsch",
+    "tschechisch",
+    "englisch"
+   ],
+   "minimums": {
+    "Mindestbestellmenge": 2
+   },
+   "unknown_sections": [
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p07",
+  "category": "service",
+  "lang": "de",
+  "document": "**Lagerordnung in drei Tagen**\nEin Angebot von Pfahlbrink & Sohle, Aufräumdienst für Handwerksbetriebe\n\nWir kommen zu zweit, räumen Ihr Lager auf und gehen erst, wenn jeder im Betrieb\neine Schraube M6 findet, ohne zu fragen.\n\n**Unsere Leistungen**\n\n* Bestand zählen und Ladenhüter aussortieren (Nachweis: Zähllisten aus 18 Einsätzen)\n* Regale beschriften,mit Farben je Gewerk\n* Mindestmengen festlegen, damit nichts mehr ausgeht\n* Einweisung für alle Mitarbeiter am letzten Nachmittag (nachweis: Teilnahmelisten)\n* Verkauf der Ladenhüter - bieten wir derzeit nicht an\n\n**Was Sie davon haben**\n\n* Suchzeiten sinken von 25 auf 8 Minuten am Tag (Nachweis: Stoppuhr, 6 Betriebe)\n- Weniger Doppelkäufe\n* Die Uebergabe an den Nachfolger wird leichter (Vermutung)\n\n**Was wir nicht machen**\n\n* Gefahrstoffe entsorgen\n* Buchhaltung\n\n**Kosten:**\n\n2.400 € pauschal zuzüglich Anfahrt. Regale und Kisten nach Verbrauch.\n\n**Was Sie mitbringen müssen**\n\nLagerfläche_qm ≥ 40\nMitarbeiter ≥ 5\nAußerdem eine Person, die entscheiden darf, was wegkommt.\n\n**Woran man merkt, dass es Zeit ist**\n\n* Material wird bestellt, obwohl es da ist\n* Der Chef ist der einzige, der etwas findet\n",
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "Bestand zählen und Ladenhüter aussortieren",
+    "Einweisung für alle Mitarbeiter am letzten Nachmittag",
+    "Suchzeiten sinken von 25 auf 8 Minuten am Tag"
+   ],
+   "unproven_claims": [
+    "Regale beschriften,mit Farben je Gewerk",
+    "Mindestmengen festlegen, damit nichts mehr ausgeht",
+    "Weniger Doppelkäufe",
+    "Die Uebergabe an den Nachfolger wird leichter"
+   ],
+   "not_available": [
+    "Verkauf der Ladenhüter",
+    "Gefahrstoffe entsorgen",
+    "Buchhaltung"
+   ],
+   "languages": [],
+   "minimums": {
+    "Lagerfläche_qm": 40,
+    "Mitarbeiter": 5
+   },
+   "unknown_sections": [
+    "status",
+    "languages",
+    "scope",
+    "industries",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "p08",
+  "category": "other",
+  "lang": "de",
+  "document": "# Projektskizze: Kartenspiel \"Störfall\"\n\nStand der Dinge: reine Idee, bisher gibt es nur Notizen und eine Liste mit Ereignissen.\n\n## Worum geht es?\n\nEin Kartenspiel für Teams in der Produktion. Jede Karte ist eine kleine Panne, und die\nGruppe entscheidet unter Zeitdruck, wer was tut.\n\n## Was das Spiel können soll\n\nEine Runde dauert höchstens 20 Minuten. Die Karten lassen sich auf den eigenen\nBetrieb anpassen. Man braucht keinen Spielleiter.\n\nEine App zum Spiel ist nicht vorgesehen. Ein Erweiterungsset für Labore kommt vielleicht später.\n\n## Vorteile\n\n1. Neue Kollegen trauen sich eher, einen Fehler zu melden [Annahme]\n2. Die Schichtleitung sieht, wo Zuständigkeiten unklar sind [Annahme]\n3. Unterweisungen werden weniger langweilig\n\n## Grenzen\n\nDas Spiel ersetzt keine gesetzliche Sicherheitsunterweisung.\n\n## Preis\n\nnoch offen\n\n## Sprachen\n\nwird später ergänzt\n\n## Für wen\n\nLebensmittelbetriebe, Druckereien, Verpacker\n\n## Voraussetzungen\n\nSpieler >= 3\n\n## Referenzen\n\n-\n",
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "Eine Runde dauert höchstens 20 Minuten",
+    "Die Karten lassen sich auf den eigenen Betrieb anpassen",
+    "Man braucht keinen Spielleiter",
+    "Neue Kollegen trauen sich eher, einen Fehler zu melden",
+    "Die Schichtleitung sieht, wo Zuständigkeiten unklar sind",
+    "Unterweisungen werden weniger langweilig"
+   ],
+   "not_available": [
+    "App zum Spiel",
+    "Erweiterungsset für Labore"
+   ],
+   "languages": [],
+   "minimums": {
+    "Spieler": 3
+   },
+   "unknown_sections": [
+    "languages",
+    "price",
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p09",
+  "category": "software",
+  "lang": "de",
+  "document": "# Aufmaßheft digital (Kellwinger Software GbR)\n\n| Thema | Angabe |\n|---|---|\n| Reifegrad | fertig, im Einsatz bei 38 Malerbetrieben |\n| Preis | 29 € je Nutzer und Monat |\n| Oberfläche in | Deutsch, Türkisch |\n| Zielgruppe | Maler, Trockenbauer, Bodenleger |\n| Voraussetzung | Nutzer >= 2 |\n\n## Funktionen\n\n| Funktion | Zustand | Beleg |\n|---|---|---|\n| Räume per Laserentfernungsmesser erfassen | vorhanden | getestet mit 5 Geräten |\n| Fenster und Türen automatisch abziehen | vorhanden | getestet, 200 Räume nachgerechnet |\n| Fotos direkt am Raum ablegen | vorhanden | |\n| Arbeiten ohne Netz | vorhanden | Feldtest im Keller, 3 Wochen |\n| Schnittstelle zur Buchhaltung | in Planung | |\n| Spracheingabe | fehlt | |\n\n## Vorteile im Alltag\n\n- Das Aufmaß ist fertig, bevor man wieder im Auto sitzt\n- Weniger Streit um Quadratmeter [Beleg: Umfrage unter 19 Kunden]\n- Die Chefin sieht den Stand jeder Baustelle.\n\n## Was das Programm nicht kann\n\nDachflächen und runde Räume muss man weiterhin selbst rechnen. Für Architekten\nist es nicht gedacht.\n\n## Im Preis enthalten\n\nEinrichtung am Telefon, Updates, Hilfe werktags bis 17 Uhr\n\n## Stimmen\n\n\"Seit zwei Jahren kein Zettel mehr verloren\" - Malerbetrieb Odernheimer & Tochter\n",
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Räume per Laserentfernungsmesser erfassen",
+    "Fenster und Türen automatisch abziehen",
+    "Arbeiten ohne Netz",
+    "Weniger Streit um Quadratmeter"
+   ],
+   "unproven_claims": [
+    "Fotos direkt am Raum ablegen",
+    "Das Aufmaß ist fertig, bevor man wieder im Auto sitzt",
+    "Die Chefin sieht den Stand jeder Baustelle"
+   ],
+   "not_available": [
+    "Schnittstelle zur Buchhaltung",
+    "Spracheingabe"
+   ],
+   "languages": [
+    "deutsch",
+    "türkisch"
+   ],
+   "minimums": {
+    "Nutzer": 2
+   },
+   "unknown_sections": [
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p10",
+  "category": "physical",
+  "lang": "tr",
+  "document": "# Serinkap – elektriksiz taşıma kutusu\n\nÜretici: Yelkovan Yalıtım Atölyesi\n\n## Durum\nPrototip aşamasında. İki numune kutu bir balıkçıda ve bir çiçekçide deneniyor,\nseri üretim başlamadı.\n\n## Özellikler\n- İçindeki ürünü 9 saat 5 derecenin altında tutar [test edildi: 30 derece ortamda 6 deneme]\n- Kapak tek elle açılır\n- Köşeler darbeye dayanıklıdır [test edildi: 1,2 metreden 20 düşürme]\n- Üst üste beş kutu dizilebilir [henüz denenmedi]\n- Sıcaklık göstergesi [planlanıyor]\n- Tekerlekli alt parça [planlanıyor]\n\n## Faydalar\n- Buz masrafı yarıya iner [tahmin]\n- Ürün müşteriye ıslanmadan ulaşır\n- Küçük araçla da soğuk teslimat yapılabilir [kanıt: balıkçının 14 günlük teslimat defteri]\n\n## Sınırlar\n- Donmuş ürün için uygun değildir\n- Kilit yoktur\n- En fazla 35 kg taşır\n\n## Fiyat\nHedef fiyat 1.900 TL, kesin değil\n\n## Teslimat içeriği\nKutu, 2 soğutma plakası, taşıma kayışı\n\n## Sektörler\nBalıkçılar, çiçekçiler, peynir üreticileri\n\n## Gereksinimler\n- günlük teslimat >= 10\n- Soğutma plakaları için bir derin dondurucu\n",
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "İçindeki ürünü 9 saat 5 derecenin altında tutar",
+    "Köşeler darbeye dayanıklıdır",
+    "Küçük araçla da soğuk teslimat yapılabilir"
+   ],
+   "unproven_claims": [
+    "Kapak tek elle açılır",
+    "Üst üste beş kutu dizilebilir",
+    "Buz masrafı yarıya iner",
+    "Ürün müşteriye ıslanmadan ulaşır"
+   ],
+   "not_available": [
+    "Sıcaklık göstergesi",
+    "Tekerlekli alt parça",
+    "Kilit"
+   ],
+   "languages": [],
+   "minimums": {
+    "günlük teslimat": 10
+   },
+   "unknown_sections": [
+    "languages",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "p11",
+  "category": "service",
+  "lang": "tr",
+  "document": "MENÜ ÇEVİRİ VE DÜZENLEME HİZMETİ\nKaraçamlı Metin Bürosu\n\nLokantaların menülerini çeviriyoruz, düzeltiyoruz ve baskıya hazır veriyoruz.\nHizmetimiz 2023'ten beri satışta, her ay ortalama 15 menü teslim ediyoruz.\n\nNELER YAPIYORUZ?\n* Yemek adlarını açıklamasıyla birlikte çeviriyoruz (kanıt: 160 teslim edilmiş menü)\n* Alerjen isaretlerini ekliyoruz\n- Her metni ikinci bir çevirmen okuyor (Kanıt : kontrol formları)\n* fiyat değişince menüyü ayni gün güncelliyoruz\n\nFotoğraf çekimi yapmıyoruz. QR menü hazırlığı sürüyor, şu an sunulmuyor.\n\nSİZE NE KAZANDIRIR?\n* Garsonlar yemekleri tek tek anlatmak zorunda kalmaz\n* Yabancı misafir daha çok meze sipariş eder (kanıt: 5 lokantanın adisyon\n  karşılaştırması)\n\nHANGİ DİLLER?\nİngilizce, Almanca, Rusça. Arapça için çevirmen arıyoruz.\n\nÜCRET\nSayfa başına 450 TL, acil işlerde yüzde 30 fark.\n\nPAKETTE NELER VAR?\nÇeviri, ikinci okuma, baskıya hazır PDF, bir düzeltme turu.\n\nKİMLER İÇİN?\nLokantalar, oteller, pastaneler, plaj işletmeleri\n\nSARTLAR\nyemek sayısı >= 20\nMenünün son hali yazılı olarak gelmeli.\n\nREFERANSLAR\nMavi Kandil Lokantası, Üçpınar Butik Otel\n\nNE ZAMAN BİZE İHTİYAÇ VAR?\nMenüde makine çevirisi hataları varsa. Yorumlarda \"menüyü anlamadık\" yazıyorsa.\n",
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Yemek adlarını açıklamasıyla birlikte çeviriyoruz",
+    "Her metni ikinci bir çevirmen okuyor",
+    "Yabancı misafir daha çok meze sipariş eder"
+   ],
+   "unproven_claims": [
+    "Alerjen isaretlerini ekliyoruz",
+    "fiyat değişince menüyü ayni gün güncelliyoruz",
+    "Garsonlar yemekleri tek tek anlatmak zorunda kalmaz"
+   ],
+   "not_available": [
+    "Fotoğraf çekimi",
+    "QR menü"
+   ],
+   "languages": [
+    "ingilizce",
+    "almanca",
+    "rusça"
+   ],
+   "minimums": {
+    "yemek sayısı": 20
+   },
+   "unknown_sections": [
+    "limits"
+   ]
+  }
+ },
+ {
+  "id": "p12",
+  "category": "other",
+  "lang": "tr",
+  "document": "## Ortak Tezgah Üyeliği\n\nMahalledeki küçük üreticiler için paylaşılan mutfak ve paketleme alanı üyeliği.\nHazırlayan: Sarıköprü Üretim Topluluğu\n\n### Şu anki durum\n(doldurulacak)\n\n### Üyelikte neler var\n- [x] Haftada 12 saat mutfak kullanımı – kanıt: rezervasyon çizelgesi\n- [x] Paketleme masası ve etiket yazıcısı\n- [x] Kilitli kuru gıda dolabı – kanıt: 16 dolap, envanter listesi\n- [ ] Soğuk hava deposu (yok, bütçe bekliyor)\n- [ ] Ortak internet mağazası (ileride)\n\n### Üyeye katkısı\n- Kendi mutfağını kurmadan satışa başlayabilir\n- Etiket maliyeti düşer\n- Diğer üreticilerle birlikte malzeme alır, daha ucuza getirir\n\n### Aidat\nAylık 3.200 TL. Öğrenciye 2.000 TL.\n\n### Kimler katılabilir\nReçel, turşu, erişte ve kurabiye üretenler.\n\n### Koşullar\n| Koşul | Değer |\n|---|---|\n| üyelik süresi (ay) | >= 6 |\n| haftalık üretim (kg) | >= 15 |\n\nHijyen belgesi zorunludur.\n\n### Olmaz dediklerimiz\nEt ve balık işlenmez. Gece 23:00'ten sonra çalışılmaz.\n\n### Dil\nTürkçe, Kürtçe\n\n### Referanslar\nHenüz yok.\n",
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "Haftada 12 saat mutfak kullanımı",
+    "Kilitli kuru gıda dolabı"
+   ],
+   "unproven_claims": [
+    "Paketleme masası ve etiket yazıcısı",
+    "Kendi mutfağını kurmadan satışa başlayabilir",
+    "Etiket maliyeti düşer",
+    "Diğer üreticilerle birlikte malzeme alır, daha ucuza getirir"
+   ],
+   "not_available": [
+    "Soğuk hava deposu",
+    "Ortak internet mağazası"
+   ],
+   "languages": [
+    "türkçe",
+    "kürtçe"
+   ],
+   "minimums": {
+    "üyelik süresi (ay)": 6,
+    "haftalık üretim (kg)": 15
+   },
+   "unknown_sections": [
+    "status",
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ }
+]

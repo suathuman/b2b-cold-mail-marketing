@@ -1,0 +1,7 @@
+workflow_id: b2b.sales.sandbox.v1
+version: 1.0.0
+limits: {max_steps: 30}
+nodes:
+  - {id: draft, capability: message.draft@1}
+  - {id: qa, capability: message.review@1, depends_on: [draft]}
+  - {id: operation, capability: operation.prepare@1, depends_on: [draft, qa]}

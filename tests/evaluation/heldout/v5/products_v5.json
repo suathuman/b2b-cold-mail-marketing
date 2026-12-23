@@ -1,0 +1,700 @@
+[
+ {
+  "id": "v5-en-1",
+  "category": "hive rental for pollination",
+  "lang": "en",
+  "document": "HIVES ON HIRE\nMarlow & Tansy Beekeeping, pollination for fruit growers\n\nYour blossom is open for about ten days. We make sure the bees are there on day one.\n\nWHAT WE DO\n* We bring strong honeybee colonies to your orchard at night and set them on pallets\n* Every colony is checked by a bee inspector before the season (evidence: inspection report March 2026)\n* A beekeeper visits the hives once a week during blossom\n* We move the hives within 24 hours if you need to spray\n\nWHY GROWERS BOOK US\n* Better fruit set on apples and pears (tested: trial at Hollin Farm, 2025, 14% more fruit per tree)\n* Less to organise in the busiest month of the year\n\nIS YOUR ORCHARD SUITABLE?\nWe can come to you if you have\n* an orchard area of 5 acres or more in one block\n* a track that a van can use in wet weather\n* at least two loading spots away from public footpaths\n\nGROWERS WE WORK FOR\nApple, pear, cherry and plum orchards, and soft fruit under tunnels.\n\nWHAT IT COSTS\n£48 per hive for the whole blossom period. From 40 hives: £43 per hive.\n\nWHAT WE CANNOT DO\nWe do not supply bumblebees. We also have no hives for oilseed rape.\n\nTHIS SEASON\nWe are in our third year of hiring out hives, and bookings for spring 2027 are open.\n\nTALK TO US\nAsk for Imogen Tansy at the farm shop, Tuesday to Saturday.",
+  "headings": {
+   "HIVES ON HIRE": "ignore",
+   "WHAT WE DO": "features",
+   "WHY GROWERS BOOK US": "benefits",
+   "IS YOUR ORCHARD SUITABLE?": "requirements",
+   "GROWERS WE WORK FOR": "industries",
+   "WHAT IT COSTS": "price",
+   "WHAT WE CANNOT DO": "limits",
+   "THIS SEASON": "status",
+   "TALK TO US": "ignore"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Every colony is checked by a bee inspector before the season",
+    "Better fruit set on apples and pears"
+   ],
+   "unproven_claims": [
+    "We bring strong honeybee colonies to your orchard at night and set them on pallets",
+    "A beekeeper visits the hives once a week during blossom",
+    "We move the hives within 24 hours if you need to spray",
+    "Less to organise in the busiest month of the year"
+   ],
+   "not_available": [
+    "bumblebees",
+    "hives for oilseed rape"
+   ],
+   "languages": [],
+   "minimums": {
+    "orchard area": 5,
+    "loading spots": 2
+   },
+   "unknown_sections": [
+    "languages",
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-en-2",
+  "category": "mobile knife sharpening",
+  "lang": "en",
+  "document": "# Edgewater Mobile Sharpening: your questions answered\n\nWe get the same questions from most kitchens, so here are the answers in one place.\n\n## What exactly do you do?\nOur van parks outside and we sharpen your knives while you prep. Every blade is ground wet, so the\nsteel does not overheat. We also true up slicer blades and mincer plates. Each knife is tested on\npaper before it goes back to you.\n\n## What will my kitchen notice?\n- Prep goes faster with sharp knives\n- Fewer slips and cuts [proof: accident book of the Lantern Room, 2024 and 2025]\n- No more knives sent away for a week\n\n## Which businesses is this for?\nRestaurants, hotel kitchens, butchers and school canteens.\n\n## Do I need to prepare anything?\nPlease set aside a minimum of fifteen knives per visit, otherwise the trip does not pay for either of\nus. We need a parking space close to the kitchen door. The van runs on its own battery.\n\n## How much is it?\n£3.50 per knife, £9 per slicer blade. No call-out fee inside the ring road.\n\n## Is there anything you don't sharpen?\nWe don't do ceramic knives, and scissors are not possible either. We work within 30 miles of Edgewater.\n\n## Who uses you already?\nThe Lantern Room, Pell Street Primary School and Osgood & Daughters, butchers.\n\n## Are you up and running?\nYes, the van has been on the road since 2023 and you can book any weekday.\n\n## Who do I speak to?\nDesmond Oyelaran, who also drives the van.",
+  "headings": {
+   "Edgewater Mobile Sharpening: your questions answered": "ignore",
+   "What exactly do you do?": "features",
+   "What will my kitchen notice?": "benefits",
+   "Which businesses is this for?": "industries",
+   "Do I need to prepare anything?": "requirements",
+   "How much is it?": "price",
+   "Is there anything you don't sharpen?": "limits",
+   "Who uses you already?": "references",
+   "Are you up and running?": "status",
+   "Who do I speak to?": "ignore"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Fewer slips and cuts"
+   ],
+   "unproven_claims": [
+    "Our van parks outside and we sharpen your knives while you prep",
+    "Every blade is ground wet, so the steel does not overheat",
+    "We also true up slicer blades and mincer plates",
+    "Each knife is tested on paper before it goes back to you",
+    "Prep goes faster with sharp knives",
+    "No more knives sent away for a week"
+   ],
+   "not_available": [
+    "ceramic knives",
+    "scissors"
+   ],
+   "languages": [],
+   "minimums": {
+    "knives per visit": 15
+   },
+   "unknown_sections": [
+    "languages",
+    "scope",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-en-3",
+  "category": "acoustic wall panel",
+  "lang": "en",
+  "document": "INTERNAL MEMO\nTo: sales team\nFrom: Petra Lindqvist, product development\nSubject: Fleece Wall, where we stand\n\nPlease read this before you talk to anyone about the new acoustic panels.\n\n1. State of play\nWe have made 22 panels by hand. Six of them have been hanging in our own canteen since September and\nthe rest are with two test sites. You cannot sell them yet.\n\n2. What the panel is\n- Core of pressed sheep's wool from local farms\n- Absorbs speech noise in the middle range (tested: reverberation room, Calder Institute, report 118)\n- Hangs on two hooks, no drilling into the panel\n- Flame-retardant without added chemicals (test report to follow)\n\n3. What it gives the customer\n- Quieter meeting rooms\n- A wall that looks good on camera\n\n4. Not in the first version\nThere will be no printed fabric. Ceiling mounting is planned for 2028. Panels are at least 60 cm wide,\nso they do not fit between narrow windows.\n\n5. Test sites\nBrook Lane Dental Practice and the Tidewell town library.\n\n6. Who we think will buy\nDental practices, libraries, small call centres.\n\n7. Pricing\nNot decided.\n\n8. In the parcel\nOne panel, two hooks, a paper drilling template.\n\nPlease send questions to me and not to the workshop.",
+  "headings": {
+   "INTERNAL MEMO": "ignore",
+   "To": "ignore",
+   "From": "ignore",
+   "Subject": "ignore",
+   "1. State of play": "status",
+   "2. What the panel is": "features",
+   "3. What it gives the customer": "benefits",
+   "4. Not in the first version": "limits",
+   "5. Test sites": "references",
+   "6. Who we think will buy": "industries",
+   "7. Pricing": "price",
+   "8. In the parcel": "scope"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Absorbs speech noise in the middle range"
+   ],
+   "unproven_claims": [
+    "Core of pressed sheep's wool from local farms",
+    "Hangs on two hooks, no drilling into the panel",
+    "Flame-retardant without added chemicals",
+    "Quieter meeting rooms",
+    "A wall that looks good on camera"
+   ],
+   "not_available": [
+    "printed fabric",
+    "Ceiling mounting"
+   ],
+   "languages": [],
+   "minimums": {},
+   "unknown_sections": [
+    "languages",
+    "price",
+    "requirements",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-en-4",
+  "category": "food waste composter",
+  "lang": "en",
+  "document": "**Rotter 120 – on-site food waste composter**\nTechnical and commercial sheet, Greyfold Machinery Ltd\n\n| Item | Details |\n|---|---|\n| Availability | In series production, delivery in five weeks |\n| Built for | Hotels, hospitals, staff canteens |\n| Site conditions | Ceiling height at least 2.4 m; door width 110 cm or more; drain in the floor |\n| Kitchen size | Pays off and is supplied from 80 meals per day |\n| Supplied with | Machine, starter culture, two collection bins, half a day of training |\n| Purchase price | £14,900 plus delivery |\n| Service contract | £95 per month, minimum term 24 months |\n| Display and manual | English, Polish |\n| Capacity | Up to 120 kg of food waste per day |\n\n**Functions**\n\n| Function | Verified by |\n|---|---|\n| Turns food waste into compost in 48 hours | Lab report Fenwick Soil Testing, 2025 |\n| Weighs every load automatically | Calibration certificate no. 4471 |\n| Carbon filter keeps smells inside | - |\n| Stops at once when the lid is opened | Safety inspection, May 2025 |\n\n**Your advantage**\nFewer waste collections. Compost for your own grounds.\n\n**Not possible**\nBones thicker than a finger, liquid fats, compostable cups.\n\n**In use at**\nHarrowgate Lodge Hotel, St Winifred's Hospital\n\n**Typical moment to call**\nThe waste contract is about to run out, or a new kitchen is being planned.",
+  "headings": {
+   "Rotter 120 – on-site food waste composter": "ignore",
+   "Availability": "status",
+   "Built for": "industries",
+   "Site conditions": "requirements",
+   "Kitchen size": "requirements",
+   "Supplied with": "scope",
+   "Purchase price": "price",
+   "Service contract": "price",
+   "Display and manual": "languages",
+   "Capacity": "limits",
+   "Functions": "features",
+   "Your advantage": "benefits",
+   "Not possible": "limits",
+   "In use at": "references",
+   "Typical moment to call": "signals"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Turns food waste into compost in 48 hours",
+    "Weighs every load automatically",
+    "Stops at once when the lid is opened"
+   ],
+   "unproven_claims": [
+    "Carbon filter keeps smells inside",
+    "Fewer waste collections",
+    "Compost for your own grounds"
+   ],
+   "not_available": [
+    "liquid fats",
+    "compostable cups"
+   ],
+   "languages": [
+    "english",
+    "polish"
+   ],
+   "minimums": {
+    "Ceiling height": 2.4,
+    "door width": 110,
+    "meals per day": 80
+   },
+   "unknown_sections": []
+  }
+ },
+ {
+  "id": "v5-en-5",
+  "category": "sail repair and storage",
+  "lang": "en",
+  "document": "The Sail Loft at Penmorrow\nRepairs, washing and winter storage for sails\n\nMost sails do not die of old age. They die in a damp locker between October and April. That is why we\nstarted taking them in.\n\nHow it works\n\nYou drop the sails off at the loft or we collect them from the harbour. We wash them in fresh water\nand dry them flat. A sailmaker goes over every seam by hand and marks weak spots. Small tears are\nrepaired straight away. In spring the sails come back folded and labelled.\n\nOwners tell us they set off earlier in the season. A looked-after sail also lasts several years longer\n(evidence: loft records of 210 sails, 2015 to 2025).\n\nMoney\n\nWashing and inspection cost £4 per square metre. Storage is £60 per sail and winter, and the storage\nagreement runs for at least six months. If you bring four sails or more we take ten percent off. Repairs\nthat need longer than an hour are quoted first.\n\nWhat we leave to others\n\nWe don't make new sails. Rigging work is not something we offer, and we don't handle kites.\n\nWho comes to us\n\nPrivate yacht owners, sailing schools and small charter companies.\n\nThe loft has been open all year round since 2015. Knock loudly, the sewing machines are noisy.",
+  "headings": {
+   "The Sail Loft at Penmorrow": "ignore",
+   "How it works": "features",
+   "Money": "price",
+   "What we leave to others": "limits",
+   "Who comes to us": "industries"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "A looked-after sail also lasts several years longer"
+   ],
+   "unproven_claims": [
+    "You drop the sails off at the loft or we collect them from the harbour",
+    "We wash them in fresh water and dry them flat",
+    "A sailmaker goes over every seam by hand and marks weak spots",
+    "Small tears are repaired straight away",
+    "In spring the sails come back folded and labelled",
+    "Owners tell us they set off earlier in the season"
+   ],
+   "not_available": [
+    "new sails",
+    "Rigging work",
+    "kites"
+   ],
+   "languages": [],
+   "minimums": {},
+   "unknown_sections": [
+    "status",
+    "benefits",
+    "languages",
+    "scope",
+    "requirements",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-de-1",
+  "category": "Vakuum-Hebegerät",
+  "lang": "de",
+  "document": "Datenblatt Hebefix V2\nVakuum-Hebegerät für Glas und Fensterelemente\nHersteller: Brandlhuber Hebetechnik, Mühldorf\n\nLieferstatus: ab Lager lieferbar, Serie seit 2024\n\nTechnik\n- Vier Saugnäpfe, einzeln abschaltbar\n- Zweikreis-Vakuum mit Warnton bei Druckabfall (Nachweis: Prüfprotokoll Sachverständigenbüro Reindl)\n- Schwenkt Scheiben um 90 Grad\n- Bedienung mit einer Hand (getestet: Werkstatt Fensterbau Ostermeier, 6 Wochen)\n- Eigengewicht 38 kg\n\nTraglast: höchstens 250 kg\n\nNutzen im Betrieb\n- Eine Person setzt Scheiben, für die sonst drei nötig sind\n- Weniger Bruch beim Umlagern\n\nVor der Bestellung prüfen\n- Druckluft mindestens 6 bar\n- Hallenhöhe ≥ 3,20 m\n- Kranbahn oder Schwenkarm vorhanden\n- Tragkraft des Krans ab 500 kg\n\nEinsatzgrenzen\nNicht für den Außeneinsatz bei Regen. Akkubetrieb ist in Entwicklung. Eine Funkfernbedienung gibt es nicht.\n\nLieferumfang\nHebegerät, Transportwagen, Ersatzdichtungen, Prüfbuch\n\nAnleitung\nDeutsch, Tschechisch, Italienisch folgt\n\nPreis\n6.480 EUR netto, Miete 290 EUR pro Woche\n\nBranchen\nFensterbau, Glasereien, Metallbau",
+  "headings": {
+   "Datenblatt Hebefix V2": "ignore",
+   "Hersteller": "ignore",
+   "Lieferstatus": "status",
+   "Technik": "features",
+   "Traglast": "limits",
+   "Nutzen im Betrieb": "benefits",
+   "Vor der Bestellung prüfen": "requirements",
+   "Einsatzgrenzen": "limits",
+   "Lieferumfang": "scope",
+   "Anleitung": "languages",
+   "Preis": "price",
+   "Branchen": "industries"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Zweikreis-Vakuum mit Warnton bei Druckabfall",
+    "Bedienung mit einer Hand"
+   ],
+   "unproven_claims": [
+    "Vier Saugnäpfe, einzeln abschaltbar",
+    "Schwenkt Scheiben um 90 Grad",
+    "Eigengewicht 38 kg",
+    "Eine Person setzt Scheiben, für die sonst drei nötig sind",
+    "Weniger Bruch beim Umlagern"
+   ],
+   "not_available": [
+    "Akkubetrieb",
+    "Funkfernbedienung"
+   ],
+   "languages": [
+    "deutsch",
+    "tschechisch"
+   ],
+   "minimums": {
+    "Druckluft": 6,
+    "Hallenhöhe": 3.2,
+    "Tragkraft des Krans": 500
+   },
+   "unknown_sections": [
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-de-2",
+  "category": "Dachbegrünung",
+  "lang": "de",
+  "document": "GRÜN AUFS DACH!\nDachbegrünung aus einer Hand – Moosbach & Söhne, Gartenbau\n\nIm Sommer kühl, im Winter ruhig, und die Bienen freuen sich auch.\n\n>> Das bekommen Sie von uns\n* Prüfung des Dachs vor Ort\n* Schutzlage, Substrat und Bepflanzung\n* zwei Pflegegänge im ersten Jahr\n\n>> So ist unser Gründach gebaut\n* Pflanzmatten mit 14 heimischen Sedum- und Kräuterarten\n* Speichert bis zu 30 Liter Regenwasser pro Quadratmeter (Beleg: Messung Versuchsdach Hochschule Lindenau)\n* Kommt ohne Bewässerung aus\n* Wurzelfeste Schutzlage ✓\n\n>> Was es Ihnen bringt\n* Räume unter dem Dach bleiben im Sommer kühler (Nachweis: Temperaturmessung Kita Regenbogen, Juli 2025)\n* Die Dachabdichtung hält länger\n\n>> Passt das auf mein Dach?\nWir begrünen Flachdächer mit einer Dachfläche ab 60 m². Die Statik muss eine zusätzliche Last von\nmindestens 90 kg pro Quadratmeter erlauben. Die Neigung darf höchstens 10 Grad betragen. Ein\nWasseranschluss auf dem Dach ist nicht nötig.\n\n>> Kosten\nAb 58 EUR pro Quadratmeter, ab 500 Quadratmetern 5 % Nachlass.\n\n>> Für wen wir arbeiten\nHausverwaltungen, Gemeinden, Gewerbebetriebe\n\n>> Machen wir nicht\nDachterrassen, Photovoltaik\n\n>> Schon begrünt\nKita Regenbogen, Autohaus Stelzer, Gemeindehaus Oberau\n\nTermine für das Frühjahr vergeben wir ab sofort. Rufen Sie Frau Moosbach an.",
+  "headings": {
+   "GRÜN AUFS DACH!": "ignore",
+   "Das bekommen Sie von uns": "scope",
+   "So ist unser Gründach gebaut": "features",
+   "Was es Ihnen bringt": "benefits",
+   "Passt das auf mein Dach?": "requirements",
+   "Kosten": "price",
+   "Für wen wir arbeiten": "industries",
+   "Machen wir nicht": "limits",
+   "Schon begrünt": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Speichert bis zu 30 Liter Regenwasser pro Quadratmeter",
+    "Räume unter dem Dach bleiben im Sommer kühler"
+   ],
+   "unproven_claims": [
+    "Pflanzmatten mit 14 heimischen Sedum- und Kräuterarten",
+    "Kommt ohne Bewässerung aus",
+    "Wurzelfeste Schutzlage",
+    "Die Dachabdichtung hält länger"
+   ],
+   "not_available": [
+    "Dachterrassen",
+    "Photovoltaik"
+   ],
+   "languages": [],
+   "minimums": {
+    "Dachfläche": 60,
+    "Last": 90
+   },
+   "unknown_sections": [
+    "status",
+    "languages",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-de-3",
+  "category": "Mietwäsche für Pensionen",
+  "lang": "de",
+  "document": "# Leihwäsche für kleine Häuser – Fragen und Antworten\n\nWäscherei Tannhofer, Familienbetrieb in dritter Generation\n\n**Was macht die Wäscherei Tannhofer genau?**\nWir vermieten Bettwäsche und Handtücher und waschen sie auch. Jede Woche tauschen wir schmutzige\ngegen saubere Wäsche. Alle Teile werden bei 60 Grad desinfizierend gewaschen (Nachweis: Hygienezeugnis\nLabor Quellmann, 2026). Jedes Teil trägt einen Chip und wird gezählt.\n\n**Was habe ich davon?**\nSie brauchen keine eigene Waschküche mehr. Ihr Team gewinnt jeden Tag Zeit für die Gäste.\n\n**Ist mein Haus groß genug?**\nWir beliefern Häuser ab zwölf Betten. Außerdem brauchen Sie einen trockenen Abstellraum für den\nRollwagen.\n\n**Was kostet das?**\nPro Bett und Wechsel 4,90 EUR. Die Vertragslaufzeit beträgt mindestens zwölf Monate.\n\n**Was ist im Preis enthalten?**\nWäsche, Rollwagen, Abholung, Reparatur und Ersatz bei normalem Verschleiß.\n\n**Was geht nicht?**\nWir reinigen keine Gästekleidung. Vorhänge nehmen wir ebenfalls nicht an. Tischwäsche ist ab Herbst\n2027 geplant.\n\n**In welchen Sprachen erreiche ich euch?**\nDeutsch, Englisch und Kroatisch.\n\n**Gibt es das Angebot schon?**\nJa, wir fahren seit 2019 jede Woche aus.\n\n**Wer ist schon dabei?**\nPension Seeblick, Gasthof Zum Alten Zoll und das Gästehaus Wimmer.",
+  "headings": {
+   "Leihwäsche für kleine Häuser – Fragen und Antworten": "ignore",
+   "Was macht die Wäscherei Tannhofer genau?": "features",
+   "Was habe ich davon?": "benefits",
+   "Ist mein Haus groß genug?": "requirements",
+   "Was kostet das?": "price",
+   "Was ist im Preis enthalten?": "scope",
+   "Was geht nicht?": "limits",
+   "In welchen Sprachen erreiche ich euch?": "languages",
+   "Gibt es das Angebot schon?": "status",
+   "Wer ist schon dabei?": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Alle Teile werden bei 60 Grad desinfizierend gewaschen"
+   ],
+   "unproven_claims": [
+    "Wir vermieten Bettwäsche und Handtücher und waschen sie auch",
+    "Jede Woche tauschen wir schmutzige gegen saubere Wäsche",
+    "Jedes Teil trägt einen Chip und wird gezählt",
+    "Sie brauchen keine eigene Waschküche mehr",
+    "Ihr Team gewinnt jeden Tag Zeit für die Gäste"
+   ],
+   "not_available": [
+    "Gästekleidung",
+    "Vorhänge",
+    "Tischwäsche"
+   ],
+   "languages": [
+    "deutsch",
+    "englisch",
+    "kroatisch"
+   ],
+   "minimums": {
+    "Betten": 12
+   },
+   "unknown_sections": [
+    "industries",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-de-4",
+  "category": "Reparaturkoffer für Rollstühle",
+  "lang": "de",
+  "document": "Interne Notiz, nicht weitergeben\nThema: Reparaturkoffer für Rollstühle\nVon: Hannes Kreitmeyer\nAn: Geschäftsleitung Sanitätshaus Kreitmeyer\n\nKurz gesagt\nBisher ist das nur eine Idee auf dem Papier. Es gibt keinen Koffer und keinen Lieferanten.\n\nWorum geht es?\nIn Pflegeheimen stehen oft Rollstühle wochenlang still, weil eine Kleinigkeit fehlt. Ein Koffer mit den\nhäufigsten Ersatzteilen könnte das ändern.\n\nWas der Koffer können soll\n- Ersatzteile für die gängigen Rollstuhlmodelle in einem Koffer\n- Fächer mit Farben statt Nummern\n- Nachfüllung per Postkarte\n- Anleitung mit Bildern auf Deutsch\n\nWas das Heim gewinnt\n- Rollstühle sind am selben Tag wieder fahrbereit\n- Weniger Fahrten zum Sanitätshaus\n\nBewusst weggelassen\nElektrorollstühle sind ausgeschlossen. Ein Wartungsvertrag kommt frühestens im zweiten Schritt.\n\nMaße\nDer Koffer wird mindestens 50 cm lang, sonst passen die Bremsseile nicht hinein.\n\nZielgruppe\nPflegeheime, Tageskliniken, ambulante Dienste\n\nPreisvorstellung\nOffen, vielleicht 180 bis 220 EUR.\n\nReferenzen\nNoch keine.\n\nNächster Schritt\nGespräch mit zwei Heimleitungen im Januar.",
+  "headings": {
+   "Interne Notiz, nicht weitergeben": "ignore",
+   "Thema": "ignore",
+   "Von": "ignore",
+   "An": "ignore",
+   "Kurz gesagt": "status",
+   "Worum geht es?": "ignore",
+   "Was der Koffer können soll": "features",
+   "Was das Heim gewinnt": "benefits",
+   "Bewusst weggelassen": "limits",
+   "Maße": "features",
+   "Zielgruppe": "industries",
+   "Preisvorstellung": "price",
+   "Referenzen": "references",
+   "Nächster Schritt": "ignore"
+  },
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "Ersatzteile für die gängigen Rollstuhlmodelle in einem Koffer",
+    "Fächer mit Farben statt Nummern",
+    "Nachfüllung per Postkarte",
+    "Anleitung mit Bildern auf Deutsch",
+    "Rollstühle sind am selben Tag wieder fahrbereit",
+    "Weniger Fahrten zum Sanitätshaus",
+    "Der Koffer wird mindestens 50 cm lang, sonst passen die Bremsseile nicht hinein"
+   ],
+   "not_available": [
+    "Elektrorollstühle",
+    "Wartungsvertrag"
+   ],
+   "languages": [
+    "deutsch"
+   ],
+   "minimums": {},
+   "unknown_sections": [
+    "languages",
+    "scope",
+    "requirements",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-de-5",
+  "category": "Motorsägen-Lehrgang",
+  "lang": "de",
+  "document": "Motorsägen-Lehrgang im eigenen Betrieb\nForstschule Eibengrund – Übersicht für Betriebe\n\n| Thema | Angaben |\n|---|---|\n| Stand | Buchbar, nächste freie Woche im März |\n| Dauer | 2 Tage, 16 Unterrichtsstunden |\n| Zielbetriebe | Bauhöfe, Garten- und Landschaftsbau, Straßenmeistereien |\n| Gruppe | Mehr als fünf Teilnehmer aus einem Betrieb |\n| Gelände | Übungsfläche von wenigstens 800 m², dazu ein beheizter Raum |\n| Kursgebühr | 1.950 EUR pro Gruppe |\n| Unterrichtssprache | Deutsch, auf Wunsch später Rumänisch |\n| Enthalten | Kursbuch, Übungsholz, Prüfung, Teilnahmeausweis |\n\nInhalte des Lehrgangs\n\n| Baustein | Nachweis |\n|---|---|\n| Schnitttechnik am liegenden Holz | Lehrplan geprüft von der Unfallkasse Mittelau |\n| Fällen von Bäumen bis 20 cm Durchmesser | Lehrplan geprüft von der Unfallkasse Mittelau |\n| Pflege und Schärfen der Kette | – |\n| Übung am Spannungssimulator | folgt |\n\nVorteile für den Betrieb\n- Kein Reiseaufwand für die Mannschaft\n- Geübt wird mit den eigenen Sägen\n\nNicht enthalten\nSeilklettertechnik, Arbeiten im Hubsteiger\n\nBisherige Auftraggeber\nBauhof Niederhaslach, Gartenbau Trautwein\n\nWann es eilig wird\nNeue Mitarbeiter im Bauhof oder ein Unfall mit der Säge.",
+  "headings": {
+   "Motorsägen-Lehrgang im eigenen Betrieb": "ignore",
+   "Stand": "status",
+   "Dauer": "scope",
+   "Zielbetriebe": "industries",
+   "Gruppe": "requirements",
+   "Gelände": "requirements",
+   "Kursgebühr": "price",
+   "Unterrichtssprache": "languages",
+   "Enthalten": "scope",
+   "Inhalte des Lehrgangs": "features",
+   "Vorteile für den Betrieb": "benefits",
+   "Nicht enthalten": "limits",
+   "Bisherige Auftraggeber": "references",
+   "Wann es eilig wird": "signals"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Schnitttechnik am liegenden Holz",
+    "Fällen von Bäumen bis 20 cm Durchmesser"
+   ],
+   "unproven_claims": [
+    "Pflege und Schärfen der Kette",
+    "Übung am Spannungssimulator",
+    "Kein Reiseaufwand für die Mannschaft",
+    "Geübt wird mit den eigenen Sägen"
+   ],
+   "not_available": [
+    "Seilklettertechnik",
+    "Arbeiten im Hubsteiger"
+   ],
+   "languages": [
+    "deutsch"
+   ],
+   "minimums": {
+    "Teilnehmer": 6,
+    "Übungsfläche": 800
+   },
+   "unknown_sections": []
+  }
+ },
+ {
+  "id": "v5-tr-1",
+  "category": "zeytin silkeleme makinesi",
+  "lang": "tr",
+  "document": "SARSAK 300 ZEYTİN SİLKELEME MAKİNESİ\nÜrün bilgi föyü – Kocadere Tarım Makineleri\n\nDurum: Seri üretimde, stoktan teslim\n\nTeknik özellikler\n- Gövdeyi 360 derece kavrayan üç kollu kıskaç\n- Dakikada 1.800 titreşim (test edildi: Akçaova Zeytin Araştırma İstasyonu, Kasım 2025)\n- Kabuğu koruyan kauçuk pabuçlar\n- Kabinden tek kolla kumanda [belge: kullanım güvenliği raporu no 57]\n\nÇiftçiye faydası\n- Hasat üç hafta yerine bir haftada biter\n- Zeytin yere düşmeden toplanır\n\nBahçede ve traktörde aranan şartlar\n- Traktör gücü en az 70 HP\n- Sıra arası 5 metre ve üzeri\n- Kuyruk mili çalışır durumda olmalı\n\nUygun olmayan durumlar\nGövde çapı 40 cm'den kalın ağaçlarda kullanılmaz. Badem için kıskaç henüz yok. Uzaktan kumanda\ngeliştirme aşamasında.\n\nKutudan çıkanlar\nSilkeleme kolu, bağlantı ayağı, yedek pabuç takımı, gres pompası\n\nKullanım kılavuzu\nTürkçe, Arapça\n\nFiyat\n385.000 TL + KDV, sezon öncesi peşin alımda 360.000 TL\n\nKimler kullanıyor\nHacıbey Zeytincilik, Sarıkaya Tarım Kooperatifi\n\nKimler için\nZeytin üreticileri, hasat taşeronları, kooperatifler",
+  "headings": {
+   "SARSAK 300 ZEYTİN SİLKELEME MAKİNESİ": "ignore",
+   "Durum": "status",
+   "Teknik özellikler": "features",
+   "Çiftçiye faydası": "benefits",
+   "Bahçede ve traktörde aranan şartlar": "requirements",
+   "Uygun olmayan durumlar": "limits",
+   "Kutudan çıkanlar": "scope",
+   "Kullanım kılavuzu": "languages",
+   "Fiyat": "price",
+   "Kimler kullanıyor": "references",
+   "Kimler için": "industries"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Dakikada 1.800 titreşim",
+    "Kabinden tek kolla kumanda"
+   ],
+   "unproven_claims": [
+    "Gövdeyi 360 derece kavrayan üç kollu kıskaç",
+    "Kabuğu koruyan kauçuk pabuçlar",
+    "Hasat üç hafta yerine bir haftada biter",
+    "Zeytin yere düşmeden toplanır"
+   ],
+   "not_available": [
+    "Badem için kıskaç",
+    "Uzaktan kumanda"
+   ],
+   "languages": [
+    "türkçe",
+    "arapça"
+   ],
+   "minimums": {
+    "Traktör gücü": 70,
+    "Sıra arası": 5
+   },
+   "unknown_sections": [
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-tr-2",
+  "category": "otel halısı yıkama",
+  "lang": "tr",
+  "document": "# Otel Halısı Yıkama: Sık Sorulanlar\n\nPınarbaşı Halı Bakım olarak otellerden en çok duyduğumuz soruları topladık.\n\n## Halıları nerede yıkıyorsunuz?\nHalıları yerinden sökmeden, gece saatlerinde yıkıyoruz. Makinelerimiz suyun çoğunu geri çeker. Koridor\nsabaha kuru olur (kanıt: Otel Yakamoz nem ölçümü, Şubat 2026). Boyası akan halılarda önce küçük bir\nköşede deneme yapıyoruz.\n\n## Otelime ne kazandırır?\n- Oda satışa kapanmaz\n- Halının ömrü uzar\n- Misafir şikâyeti azalır (kanıt: Otel Yakamoz yorum dökümü 2025)\n\n## Her otele geliyor musunuz?\nEn az yirmi odası olan otellere geliyoruz. Her katta çalışan bir priz ve sıcak su gerekiyor.\n\n## Ücret nasıl hesaplanıyor?\nMetrekaresi 45 TL. 1.000 metrekareden itibaren 38 TL.\n\n## Neleri yapmıyorsunuz?\nİpek halı yıkamıyoruz. Perde yıkama da hizmetimiz dışında.\n\n## Hizmete neler dahil?\nLekeye ön işlem, yıkama, kurutma ve ertesi sabah kontrol.\n\n## Ekibiniz hangi dilleri konuşuyor?\nTürkçe ve Rusça. İngilizce bilen bir arkadaşımız yaz sezonunda katılacak.\n\n## Bizi ne zaman aramalısınız?\nSezon açılışından önce ya da otel el değiştirdiğinde.\n\n## Hemen başlayabilir misiniz?\nEvet, hizmetimiz açık, bir hafta içinde gün veriyoruz.",
+  "headings": {
+   "Otel Halısı Yıkama: Sık Sorulanlar": "ignore",
+   "Halıları nerede yıkıyorsunuz?": "features",
+   "Otelime ne kazandırır?": "benefits",
+   "Her otele geliyor musunuz?": "requirements",
+   "Ücret nasıl hesaplanıyor?": "price",
+   "Neleri yapmıyorsunuz?": "limits",
+   "Hizmete neler dahil?": "scope",
+   "Ekibiniz hangi dilleri konuşuyor?": "languages",
+   "Bizi ne zaman aramalısınız?": "signals",
+   "Hemen başlayabilir misiniz?": "status"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Koridor sabaha kuru olur",
+    "Misafir şikâyeti azalır"
+   ],
+   "unproven_claims": [
+    "Halıları yerinden sökmeden, gece saatlerinde yıkıyoruz",
+    "Makinelerimiz suyun çoğunu geri çeker",
+    "Boyası akan halılarda önce küçük bir köşede deneme yapıyoruz",
+    "Oda satışa kapanmaz",
+    "Halının ömrü uzar"
+   ],
+   "not_available": [
+    "İpek halı",
+    "Perde yıkama"
+   ],
+   "languages": [
+    "türkçe",
+    "rusça"
+   ],
+   "minimums": {
+    "odası": 20
+   },
+   "unknown_sections": [
+    "industries",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "v5-tr-3",
+  "category": "baca temizliği",
+  "lang": "tr",
+  "document": "BACANIZ TEMİZ Mİ?\nLokanta ve yemekhaneler için baca temizliği\nDemirtepe Baca Hizmetleri\n\nMutfak yangınlarının çoğu bacadaki yağdan çıkar. Biz o yağı alıyoruz.\n\nNASIL ÇALIŞIYORUZ\n• Davlumbazdan çatıya kadar bütün hattı temizliyoruz\n• İşten önce ve sonra kamerayla çekim yapıyoruz (belge: örnek çekim raporu, dosya 12)\n• Kuru buz kullanıyoruz, mutfağa su girmiyor\n• Filtreleri atölyemizde yıkıyoruz\n\nSİZE NE KALIR\n• Sigortaya gösterebileceğiniz bir temizlik raporu\n• Daha az koku, daha iyi çekiş\n\nFİYATLAR\nTek şube 4.500 TL. Yıllık anlaşma en az 12 ay sürer ve ayda 1.200 TL tutar. 10 şubeden itibaren\nyüzde 15 indirim yapıyoruz.\n\nKAPSAM DIŞI\nMotor tamiri yok. Çatı izolasyonu yapmıyoruz.\n\nHANGİ İŞLETMELER\nLokantalar, okul yemekhaneleri, pide ve kebap salonları\n\nBİZİ TERCİH EDENLER\nÇınaraltı Lokantası, Özgür Koleji yemekhanesi\n\nEKİP\nİki usta, bir çırak, bir kapalı kasa araç.\nCumartesi günleri de çalışıyoruz.\n\n2011'den beri her gün sahadayız.\nKeşif için Nurcan Demirtepe'yi sorun.",
+  "headings": {
+   "BACANIZ TEMİZ Mİ?": "ignore",
+   "NASIL ÇALIŞIYORUZ": "features",
+   "SİZE NE KALIR": "benefits",
+   "FİYATLAR": "price",
+   "KAPSAM DIŞI": "limits",
+   "HANGİ İŞLETMELER": "industries",
+   "BİZİ TERCİH EDENLER": "references",
+   "EKİP": "ignore"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "İşten önce ve sonra kamerayla çekim yapıyoruz"
+   ],
+   "unproven_claims": [
+    "Davlumbazdan çatıya kadar bütün hattı temizliyoruz",
+    "Kuru buz kullanıyoruz, mutfağa su girmiyor",
+    "Filtreleri atölyemizde yıkıyoruz",
+    "Sigortaya gösterebileceğiniz bir temizlik raporu",
+    "Daha az koku, daha iyi çekiş"
+   ],
+   "not_available": [
+    "Motor tamiri",
+    "Çatı izolasyonu"
+   ],
+   "languages": [],
+   "minimums": {},
+   "unknown_sections": [
+    "status",
+    "languages",
+    "scope",
+    "requirements",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-tr-4",
+  "category": "seramik fırını",
+  "lang": "tr",
+  "document": "İÇ YAZIŞMA\nKimden: Ferit Alkanlı, atölye\nKime: Satış ekibi\nKonu: Kor 45 masaüstü seramik fırını\n\nArkadaşlar, fuardan önce herkes aynı şeyi söylesin diye yazıyorum.\n\n1) Şu an neredeyiz\nÜç numune fırın yaptık. İkisi iki ayrı atölyede deneniyor, biri bizde. Satış henüz başlamadı.\n\n2) Fırının özellikleri\n- 1.250 dereceye kadar çıkıyor (test edildi: kendi ölçümümüz, 14 pişirim, kayıt defteri 3)\n- Kapak açılınca akım kesiliyor\n- Sekiz pişirim programı hafızada duruyor\n- Dış yüzey elle dokunulabilecek kadar serin kalıyor (ölçüm bekleniyor)\n\n3) Müşteri ne kazanıyor\n- Parçalarını başka atölyeye taşımaktan kurtuluyor\n- Küçük siparişi aynı gün pişirebiliyor\n\n4) Kime söz verebiliriz\nAtölye alanı en az 12 metrekare olan yerlere. Elektrik hattında en az 25 amperlik sigorta şart. Fırının\narkasında boş duvar da olmalı.\n\n5) Söz vermeyeceğimiz şeyler\nTelefon uygulaması yok. Gazlı model planlanıyor.\n\n6) Fiyat\nBelli değil.\n\n7) Ekran dili\nTürkçe\n\n8) Deneyen atölyeler\nToprak Eli Atölyesi, Mavi Çamur Seramik\n\nSorusu olan bana gelsin.",
+  "headings": {
+   "İÇ YAZIŞMA": "ignore",
+   "Kimden": "ignore",
+   "Kime": "ignore",
+   "Konu": "ignore",
+   "1) Şu an neredeyiz": "status",
+   "2) Fırının özellikleri": "features",
+   "3) Müşteri ne kazanıyor": "benefits",
+   "4) Kime söz verebiliriz": "requirements",
+   "5) Söz vermeyeceğimiz şeyler": "limits",
+   "6) Fiyat": "price",
+   "7) Ekran dili": "languages",
+   "8) Deneyen atölyeler": "references"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "1.250 dereceye kadar çıkıyor"
+   ],
+   "unproven_claims": [
+    "Kapak açılınca akım kesiliyor",
+    "Sekiz pişirim programı hafızada duruyor",
+    "Dış yüzey elle dokunulabilecek kadar serin kalıyor",
+    "Parçalarını başka atölyeye taşımaktan kurtuluyor",
+    "Küçük siparişi aynı gün pişirebiliyor"
+   ],
+   "not_available": [
+    "Telefon uygulaması",
+    "Gazlı model"
+   ],
+   "languages": [
+    "türkçe"
+   ],
+   "minimums": {
+    "Atölye alanı": 12,
+    "sigorta": 25
+   },
+   "unknown_sections": [
+    "price",
+    "scope",
+    "industries",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v5-tr-5",
+  "category": "iş yeri yemek servisi",
+  "lang": "tr",
+  "document": "Sofra Günlüğü\nİş yerlerine günlük sıcak yemek – Beşpınar Mutfak\n\nKüçük bir sanayi sitesinde tek tencereyle başladık. Bugün her sabah altıda ocakları yakıyor, öğlene\nkadar şehrin dört yanına yemek götürüyoruz.\n\nSunduğumuz hizmet\n\nHer gün dört çeşit yemek pişiriyoruz. Yemekler ısı ölçerli kaplarda yola çıkıyor (kanıt: araç sıcaklık\nkayıtları, 2025). Menüyü her ay bir diyetisyen hazırlıyor. Etsiz seçenek her gün var.\n\nİş yerinize katkısı\n\nÇalışanlar öğle arasında dışarı çıkmak zorunda kalmaz. Yemek gideri ay başında bellidir.\n\nÇalışma koşullarımız\n\n50'den fazla çalışanı olan iş yerleriyle anlaşıyoruz. Günlük öğün sayısı en az 40 olmalı, çünkü araç\ndaha azı için yola çıkmıyor. Yemekhanenizde bir lavabo ve servis tezgâhı bulunmalı.\n\nÜcretler\n\nKişi başı 165 TL. Sözleşme altı aylıktır.\n\nYapmadıklarımız\n\nKahvaltı vermiyoruz. Hafta sonu servisi şimdilik yok.\n\nHizmet verdiğimiz alanlar\n\nTekstil atölyeleri, matbaalar, depolar ve çağrı merkezleri.\n\nBirlikte çalıştıklarımız\n\nYıldıran Matbaa ile Ege Kutu Ambalaj.",
+  "headings": {
+   "Sofra Günlüğü": "ignore",
+   "Sunduğumuz hizmet": "features",
+   "İş yerinize katkısı": "benefits",
+   "Çalışma koşullarımız": "requirements",
+   "Ücretler": "price",
+   "Yapmadıklarımız": "limits",
+   "Hizmet verdiğimiz alanlar": "industries",
+   "Birlikte çalıştıklarımız": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Yemekler ısı ölçerli kaplarda yola çıkıyor"
+   ],
+   "unproven_claims": [
+    "Her gün dört çeşit yemek pişiriyoruz",
+    "Menüyü her ay bir diyetisyen hazırlıyor",
+    "Etsiz seçenek her gün var",
+    "Çalışanlar öğle arasında dışarı çıkmak zorunda kalmaz",
+    "Yemek gideri ay başında bellidir"
+   ],
+   "not_available": [
+    "Kahvaltı",
+    "Hafta sonu servisi"
+   ],
+   "languages": [],
+   "minimums": {
+    "çalışanı": 51,
+    "Günlük öğün sayısı": 40
+   },
+   "unknown_sections": [
+    "status",
+    "languages",
+    "scope",
+    "signals"
+   ]
+  }
+ }
+]

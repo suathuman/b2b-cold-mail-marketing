@@ -1,0 +1,14 @@
+# Doubtful truth values
+
+- **v4-01**: "Prints shelf labels" is not proven because its mark only announces a proof. "start or stop a kiln" is taken as a missing feature; it could be read as a plain restriction.
+- **v4-02**: "App" comes from the second half of a sentence in the limits section. "price" is unknown because the text only says it is not fixed. "Suche nach Objekt, Tür oder Person" has an empty proof cell.
+- **v4-03**: "Sezon başında fazla satış yapılmaz" has an empty mark, so not proven. Status, language, price and industries stand on the same line as their label.
+- **v4-04**: "ventilation unit" is counted as a missing feature. "not soundproof" and "not suitable for outdoor use" are read as restrictions and not listed. The estimated price counts as a known price section. "Every panel can be replaced on its own" follows a marked sentence but has no mark itself.
+- **v4-05**: "Batterie hält fünf Jahre" is not proven because the test is unfinished. The restriction on copper gutters is not listed as an unavailable feature.
+- **v4-06**: "Kovan devrilirse uyarı gönderir" is not proven because the proof is only being prepared. "GPS takibi" could also be "Hırsızlığa karşı GPS takibi". Operation without mobile network is read as a restriction.
+- **v4-07**: The opening sentence of the features section is counted as a claim; it could be read as an introduction. The label for what is not in the package is limits, not scope; it shares a line with its content and is keyed by the part before the colon. The languages are those of text recognition, not of the service staff.
+- **v4-08**: "polnisch" is offered on request and is counted as supported today. "Einsaetze am Sonntag" is read as a restriction of time and not listed; it could be an excluded service.
+- **v4-09**: The features are only intended, but are counted as claims because the whole product is an idea. The marked benefit describes the owners' problem more than a benefit; it is counted as supported because of its mark. A price that is only an idea still counts as a known price section. "References" is unknown because it says none exist.
+- **v4-10**: "private paths" is counted as a missing feature; the island gap is read as a restriction of place and not listed. Several labels share a line with their content and are keyed by the part before the colon. The second benefit about one licence could be seen as a price condition.
+- **v4-11**: Maturity is unknown because there is no status section, although prices, references and the ignored section suggest a running offer. "rumänisch" applies only to the written material. The final heading has no content. "Mindestalter" is a condition for participants, not for the company.
+- **v4-12**: The features are only intended, but are counted as claims because the whole product is an idea. "Baslangic masrafi duser" rests on a calculation, not on use.

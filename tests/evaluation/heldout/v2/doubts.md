@@ -1,0 +1,16 @@
+# Doubtful truth values
+
+General: "none yet" and similar remarks are labelled as an unknown section. One could also read them as an answered section.
+
+- p01: "One site per account" is treated as a restriction, not as a missing feature. "Holiday balance per person" is supported by a usage note, not by a test.
+- p02: "Why couriers like it" is read as benefits. Industries is unknown although couriers are mentioned in the introduction and in that heading. "child trailer" is treated as a suitability note and not listed under not_available. Price is present although it is only approximate.
+- p03: "Not included" is read as the exclusion side of scope, so limits is unknown; limits could also be called present. "Drone survey" is not offered now, licence pending. The status section is given by the label "Availability".
+- p04: Proof cells for a course that has never been held are weak, but a proof is given. The word "none" in a proof cell means unproven. Languages is unknown because the only language is planned; one could list english. Requirements is under "Conditions". Scope is unknown, although the content table could be read as scope.
+- p05: "resin printers" is treated as a restriction (machines it is not made for) and not listed; listing it would be defensible. Industries is unknown although print shops are mentioned throughout. References "none yet" is unknown.
+- p06: "Mindestbestellmenge" is an order condition; it is counted as a customer minimum. Languages are those of the manual. Rooms with explosion risk are a suitability note.
+- p07: "Was wir nicht machen" is read as limits, while the similar list in p03 is read as scope because of its wording. Maturity is unknown because no status is given, although past jobs are cited; ready would be defensible. "Gefahrstoffe entsorgen" is copied with its verb because it names the service. Industries is unknown although the subtitle names craft firms.
+- p08: Sentences under the intended features are labelled as unproven claims although nothing exists. All of them could be seen as planned. "Erweiterungsset für Labore" is only a maybe. "App zum Spiel" could be shortened to "App". The status stands in a line without a heading.
+- p09: "Dachflächen und runde Räume" are treated as a restriction, not as a missing feature; listing them would be defensible. References are present through one quotation. Status, price, languages, industries and requirements stand only in the first table.
+- p10: "Kilit" is a missing part named under limits. The price is a target and counts as present. The weight limit is a technical value.
+- p11: Limits is unknown because the two missing services stand inside the features part without their own heading; present would be defensible. The status stands in the introduction without a heading and counts as present, because the sentence is devoted to it. "QR menü" could also be copied with "hazırlığı".
+- p12: Maturity is unknown because the status is a placeholder, although prices and equipment lists suggest that it runs. Scope is unknown because the list of what the membership contains is labelled as features; it could be read as scope. The meat and fish rule is a restriction and is not listed. The minimum names include the unit in parentheses.

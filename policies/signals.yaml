@@ -1,0 +1,6 @@
+# How much a kind of signal says about demand, and how fast that fades. Own start values, nothing is calibrated.
+# relevance: 0 to 1 when new. half_life_days: after this time half of it is left. max_days: older than this it is over, unless its own open date says otherwise.
+# A closed, cancelled or expired event ends at once, whatever stands here.
+tender: {relevance: 1.0, half_life_days: 30, max_days: 180}   # a call without a readable deadline
+plan: {relevance: 0.5, half_life_days: 120, max_days: 365}    # a planned purchase is announced long before; EU prior information notices look up to 12 months ahead
+job: {relevance: 0.5, half_life_days: 30, max_days: 120}      # an advertisement that stands for months is no sign of a present need

@@ -1,0 +1,127 @@
+{
+ "v7_en_01": {
+  "7.1": "features",
+  "7.2": "features",
+  "7.3": "benefits",
+  "7.4": "features",
+  "7.5": "benefits",
+  "9.2": "limits",
+  "11.1": "languages",
+  "13.1": "status",
+  "13.2": "requirements",
+  "13.3": "price"
+ },
+ "v7_en_02": {},
+ "v7_en_03": {
+  "7.1": "features",
+  "7.2": "scope",
+  "7.3": "features",
+  "16.1": "industries",
+  "16.2": "industries",
+  "25.1": "languages"
+ },
+ "v7_en_04": {
+  "1.3": "status",
+  "3.1": "features",
+  "3.2": "features",
+  "3.3": "features",
+  "3.4": "benefits",
+  "3.5": "features",
+  "7.1": "requirements",
+  "7.2": "languages",
+  "9.2": "limits",
+  "9.3": "limits",
+  "11.2": "price"
+ },
+ "v7_en_05": {
+  "4.1": "status",
+  "5.1": "status",
+  "8.1": "features",
+  "9.1": "features",
+  "10.1": "features",
+  "11.1": "features"
+ },
+ "v7_de_01": {},
+ "v7_de_02": {
+  "4.1": "features"
+ },
+ "v7_de_03": {
+  "8.1": "languages",
+  "9.1": "requirements",
+  "28.1": "references",
+  "28.2": "references"
+ },
+ "v7_de_04": {
+  "7.1": "benefits",
+  "7.2": "benefits",
+  "18.1": "scope",
+  "21.1": "requirements",
+  "21.2": "requirements"
+ },
+ "v7_de_05": {
+  "1.3": "status",
+  "3.2": "features",
+  "3.3": "features",
+  "3.4": "features",
+  "3.5": "benefits",
+  "3.6": "benefits",
+  "5.1": "requirements",
+  "7.1": "limits",
+  "7.2": "limits",
+  "7.3": "languages",
+  "9.2": "price"
+ },
+ "v7_tr_01": {
+  "1.3": "status",
+  "3.1": "features",
+  "3.2": "features",
+  "3.3": "benefits",
+  "5.1": "requirements",
+  "5.2": "requirements",
+  "5.3": "requirements",
+  "7.1": "limits",
+  "7.2": "limits",
+  "9.1": "languages",
+  "11.1": "price",
+  "11.2": "price",
+  "11.3": "scope",
+  "13.1": "references"
+ },
+ "v7_tr_02": {
+  "2.1": "industries",
+  "5.1": "status",
+  "5.2": "status",
+  "8.1": "features",
+  "8.2": "features",
+  "8.3": "features",
+  "14.1": "limits",
+  "14.2": "limits",
+  "14.3": "limits",
+  "17.1": "requirements",
+  "17.2": "requirements",
+  "20.1": "languages",
+  "23.1": "price"
+ },
+ "v7_tr_03": {
+  "4.1": "industries"
+ },
+ "v7_tr_04": {
+  "1.3": "status",
+  "3.1": "features",
+  "3.2": "features",
+  "3.3": "features",
+  "3.4": "scope",
+  "3.5": "benefits",
+  "3.6": "benefits",
+  "5.1": "requirements",
+  "5.2": "requirements",
+  "7.1": "languages",
+  "9.1": "limits",
+  "9.2": "limits",
+  "11.1": "price",
+  "11.2": "scope"
+ },
+ "v7_tr_05": {
+  "4.1": "features"
+ }
+}

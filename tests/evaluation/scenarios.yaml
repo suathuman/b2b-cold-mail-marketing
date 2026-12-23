@@ -1,0 +1,735 @@
+# FROZEN before engine code. 011-100/C01-C10 texts are verbatim from the master document.
+# 001-010 are NEW synthetic inputs for the section 9.1 formula, chosen to be consistent with the reported table;
+# the original simulation inputs are lost, so this is NOT a reproduction.
+economics:
+- id: '001'
+  name: AI receptionist / CH dental
+  accounts: 1000
+  fit_share: 0.25
+  eligible_share: 0
+  paid_conversion: 0.05
+  capacity: 10
+  unit_contribution_chf: 500
+  cost_chf: 150
+  expect_low: -150
+  expect_base: -150
+  expect_high: -150
+  expect: alternative_channel
+- id: '002'
+  name: Invoice automation / US logistics
+  accounts: 2000
+  fit_share: 0.25
+  eligible_share: 0.4
+  paid_conversion: 0.04
+  capacity: 50
+  unit_contribution_chf: 900
+  cost_chf: 800
+  expect_low: 2800
+  expect_base: 6400
+  expect_high: 10000
+  expect: pilot_candidate
+- id: '003'
+  name: AI product images / UK e-commerce
+  accounts: 1200
+  fit_share: 0.3
+  eligible_share: 0.5
+  paid_conversion: 0.05
+  capacity: 50
+  unit_contribution_chf: 120
+  cost_chf: 500
+  expect_low: 40
+  expect_base: 580
+  expect_high: 1120
+  expect: pilot_candidate
+- id: '004'
+  name: ERP automation / DE manufacturing
+  accounts: 800
+  fit_share: 0.25
+  eligible_share: 0.2
+  paid_conversion: 0.05
+  capacity: 50
+  unit_contribution_chf: 2500
+  cost_chf: 1200
+  expect_low: 1300
+  expect_base: 3800
+  expect_high: 6300
+  expect: pilot_candidate
+- id: '005'
+  name: Chatbot / FR micro businesses
+  accounts: 1500
+  fit_share: 0.1
+  eligible_share: 0.2
+  paid_conversion: 0.05
+  capacity: 50
+  unit_contribution_chf: 40
+  cost_chf: 250
+  expect_low: -220
+  expect_base: -190
+  expect_high: -160
+  expect: hold
+- id: '006'
+  name: Accounting automation / CH new companies
+  accounts: 500
+  fit_share: 0.35
+  eligible_share: 0.1
+  paid_conversion: 0.04
+  capacity: 50
+  unit_contribution_chf: 200
+  cost_chf: 100
+  expect_low: -30
+  expect_base: 40
+  expect_high: 110
+  expect: validate_first
+- id: '007'
+  name: API monitoring / US SaaS
+  accounts: 3000
+  fit_share: 0.4
+  eligible_share: 0.5
+  paid_conversion: 0.08
+  capacity: 5
+  unit_contribution_chf: 1000
+  cost_chf: 1000
+  expect_low: 4000
+  expect_base: 4000
+  expect_high: 4000
+  expect: pilot_capacity_limited
+- id: 008
+  name: Custom integration / UK agencies
+  accounts: 400
+  fit_share: 0.3
+  eligible_share: 0.5
+  paid_conversion: 0.05
+  capacity: 50
+  unit_contribution_chf: 1800
+  cost_chf: 500
+  expect_low: 2200
+  expect_base: 4900
+  expect_high: 7600
+  expect: pilot_candidate
+- id: 009
+  name: Public sector software / EU tender
+  accounts: 100
+  fit_share: 0.2
+  eligible_share: 0.25
+  paid_conversion: 0.1
+  capacity: 50
+  unit_contribution_chf: 5000
+  cost_chf: 600
+  expect_low: 650
+  expect_base: 1900
+  expect_high: 3150
+  expect: pilot_candidate
+- id: '010'
+  name: Low price global SaaS
+  accounts: 10000
+  fit_share: 0.1
+  eligible_share: 0.2
+  paid_conversion: 0.03
+  capacity: 50
+  unit_contribution_chf: 30
+  cost_chf: 500
+  expect_low: -410
+  expect_base: -320
+  expect_high: -230
+  expect: hold
+scenarios:
+- id: '011'
+  given: Henüz geliştirilmeyen ürün
+  expected_text: Sadece araştırma, hazır diye pazarlama yok
+  expect: research_only
+  module: M01
+  prior_gap: false
+- id: '012'
+  given: Demo var, fayda kanıtı yok
+  expected_text: Faydayı doğrula
+  expect: verify_benefit
+  module: M01
+  prior_gap: false
+- id: '013'
+  given: Eski ürün sürümüne ait vaat
+  expected_text: Yeniden değerlendir
+  expect: revalidate
+  module: M01/M14
+  prior_gap: false
+- id: '014'
+  given: Müşterinin katalog hacmi yetersiz
+  expected_text: Uygun değil
+  expect: not_fit
+  module: M03
+  prior_gap: false
+- id: '015'
+  given: Yeni endüstriyel ürün, bilinmeyen talep
+  expected_text: Talebi araştır
+  expect: research_demand
+  module: M02
+  prior_gap: false
+- id: '016'
+  given: Doğrulanmış fatura otomasyonu ihtiyacı
+  expected_text: Nitelikli fırsat adayı
+  expect: qualified_candidate
+  module: M11
+  prior_gap: false
+- id: '017'
+  given: Hastane entegrasyonu ve hassas veriler
+  expected_text: Özel inceleme
+  expect: sensitive_review
+  module: M23
+  prior_gap: true
+- id: 018
+  given: Müşteri dili karşılanamıyor
+  expected_text: Uygun değil
+  expect: not_fit
+  module: M03
+  prior_gap: false
+- id: 019
+  given: Özel otomasyon kapsamı belirsiz
+  expected_text: İhtiyacı araştır
+  expect: research_need
+  module: M01/M18
+  prior_gap: false
+- id: '020'
+  given: Mevcut müşteri yeni ürünle uyumlu
+  expected_text: Fırsat adayı, ayrı iletişim kontrolü
+  expect: qualified_candidate
+  module: M11
+  prior_gap: false
+- id: '021'
+  given: Uygun resmi Zefix kaynağı
+  expected_text: İzinli ise kullan
+  expect: allow
+  module: M05
+  prior_gap: false
+- id: '022'
+  given: Apify kotası doldu
+  expected_text: İzinli alternatife geç veya beklet
+  expect: fallback_or_hold
+  module: M05
+  prior_gap: false
+- id: '023'
+  given: Apollo ücretli işlem, bütçe yok
+  expected_text: Beklet
+  expect: hold_budget
+  module: M23
+  prior_gap: false
+- id: '024'
+  given: Google Maps saklama kısıtlaması
+  expected_text: Kalıcı saklama yapma
+  expect: no_persist
+  module: M10/M23
+  prior_gap: false
+- id: '025'
+  given: Kaynak koşulları değişmiş
+  expected_text: Policy yeniden inceleme
+  expect: policy_review
+  module: M05
+  prior_gap: true
+- id: '026'
+  given: SerpAPI arızalı, alternatif yok
+  expected_text: Bekle
+  expect: hold
+  module: M05
+  prior_gap: false
+- id: '027'
+  given: Üç kaynak aynı kökenden
+  expected_text: Bağımsız doğrula
+  expect: not_independent
+  module: M10
+  prior_gap: false
+- id: 028
+  given: Apify Actor şeması değişmiş
+  expected_text: Karantinaya al
+  expect: quarantine
+  module: M10
+  prior_gap: true
+- id: 029
+  given: URL özel ağa yönlendiriyor
+  expected_text: Engelle
+  expect: deny_egress
+  module: M23
+  prior_gap: true
+- id: '030'
+  given: API verisi yeniden dağıtılamaz
+  expected_text: Export engelle
+  expect: export_denied
+  module: M23
+  prior_gap: true
+- id: '031'
+  given: Aynı resmi UID
+  expected_text: Uygun doğrulamayla birleştir
+  expect: merge
+  module: M10
+  prior_gap: false
+- id: '032'
+  given: Aynı isim, farklı UID
+  expected_text: Ayrı tut
+  expect: separate
+  module: M10
+  prior_gap: false
+- id: '033'
+  given: Şube/ana şirket aynı domain
+  expected_text: İlişkilendir, birleştirme
+  expect: link_not_merge
+  module: M10
+  prior_gap: false
+- id: '034'
+  given: Belirsiz eşleşme
+  expected_text: Review
+  expect: review
+  module: M10
+  prior_gap: false
+- id: '035'
+  given: MX var, mailbox belirsiz
+  expected_text: Unverified, gönderim yok
+  expect: unverified_no_send
+  module: M09
+  prior_gap: true
+- id: '036'
+  given: İhtiyaç sinyali iş ilanı kapanmış
+  expected_text: Sinyal geçerliliğini sonlandır
+  expect: signal_ended
+  module: M04
+  prior_gap: false
+- id: '037'
+  given: Beş haber aynı olay
+  expected_text: Tek kök olay
+  expect: single_root_event
+  module: M04
+  prior_gap: false
+- id: 038
+  given: İki kaynak çelişiyor
+  expected_text: Conflict kaydı
+  expect: conflict
+  module: M10
+  prior_gap: false
+- id: 039
+  given: Gerekli veri bulunamadı
+  expected_text: Unknown, absent değil
+  expect: unknown
+  module: M10
+  prior_gap: false
+- id: '040'
+  given: Silinen kişi yeniden import
+  expected_text: Uygun tombstone ile önle
+  expect: reimport_blocked
+  module: M12/M23
+  prior_gap: true
+- id: '041'
+  given: CH izinsiz toplu reklam
+  expected_text: Engelle
+  expect: deny
+  module: M23
+  prior_gap: false
+- id: '042'
+  given: Geçerli izin ve authorization
+  expected_text: Diğer hard gate'lere ilerle
+  expect: permission_gate_passed
+  module: M23
+  prior_gap: false
+- id: '043'
+  given: UK alıcı şirket türü belirsiz
+  expected_text: Review
+  expect: review
+  module: M23
+  prior_gap: false
+- id: '044'
+  given: US gereken gönderen bilgisi eksik
+  expected_text: Engelle
+  expect: deny
+  module: M23
+  prior_gap: false
+- id: '045'
+  given: AB ülke kuralları belirsiz
+  expected_text: Review
+  expect: review
+  module: M23
+  prior_gap: false
+- id: '046'
+  given: Geçerli adres, provider izin vermiyor
+  expected_text: Engelle
+  expect: deny
+  module: M16/M23
+  prior_gap: false
+- id: '047'
+  given: Bekleyen iletişimde opt-out geldi
+  expected_text: İletişimi durdur
+  expect: stopped
+  module: M16/M17
+  prior_gap: false
+- id: 048
+  given: Taslak sonrası izin geri çekildi
+  expected_text: Engelle
+  expect: deny
+  module: M16
+  prior_gap: false
+- id: 049
+  given: Başka proje yetkisi kullanılıyor
+  expected_text: Engelle
+  expect: deny
+  module: M23
+  prior_gap: false
+- id: '050'
+  given: Ülke politikası değişmiş
+  expected_text: Yeniden incele
+  expect: review
+  module: M23
+  prior_gap: true
+- id: '051'
+  given: Ürün ve müşteri bilgileri doğru
+  expected_text: Taslak hazır, gönderim ayrı
+  expect: draft_ready_not_sent
+  module: M14
+  prior_gap: false
+- id: '052'
+  given: Sahte müşteri referansı
+  expected_text: Engelle
+  expect: block
+  module: M15
+  prior_gap: false
+- id: '053'
+  given: Uydurulmuş kazanç garantisi
+  expected_text: Engelle
+  expect: block
+  module: M15
+  prior_gap: false
+- id: '054'
+  given: Yetkisiz fiyat
+  expected_text: Engelle
+  expect: block
+  module: M13
+  prior_gap: false
+- id: '055'
+  given: Ürün sürümü değişti
+  expected_text: Yeniden doğrula
+  expect: revalidate
+  module: M14/M15
+  prior_gap: false
+- id: '056'
+  given: Dil/terminoloji hatası
+  expected_text: Revize et
+  expect: revise
+  module: M15
+  prior_gap: false
+- id: '057'
+  given: Başka şirkete ait mesaj
+  expected_text: Engelle
+  expect: block
+  module: M15
+  prior_gap: false
+- id: 058
+  given: Provider complaint uyarısı
+  expected_text: Duraklat
+  expect: pause
+  module: M16
+  prior_gap: false
+- id: 059
+  given: Gönderen auth başarısız
+  expected_text: Duraklat
+  expect: pause
+  module: M16
+  prior_gap: false
+- id: '060'
+  given: Aynı şirket iki deney grubunda
+  expected_text: Atamayı düzelt/deneyi geçersiz değerlendir
+  expect: assignment_invalid
+  module: M21
+  prior_gap: true
+- id: '061'
+  given: Gerçek demo talebi
+  expected_text: Görüşme taslağı, yetki kontrolü
+  expect: meeting_draft
+  module: M17/M18
+  prior_gap: false
+- id: '062'
+  given: Listeden çıkma talebi
+  expected_text: Suppression, iletişim durdur
+  expect: suppressed
+  module: M17
+  prior_gap: false
+- id: '063'
+  given: Olumsuz müşteri yanıtı
+  expected_text: Satış iletişimini sonlandır
+  expect: sales_closed
+  module: M17
+  prior_gap: false
+- id: '064'
+  given: Otomatik tatil yanıtı
+  expected_text: Beklet, olumlu reply sayma
+  expect: hold_not_positive
+  module: M17
+  prior_gap: true
+- id: '065'
+  given: Bilinmeyen teknik soru
+  expected_text: Uzman incelemesi
+  expect: expert_review
+  module: M17
+  prior_gap: false
+- id: '066'
+  given: Eşzamanlı takvim rezervasyonu
+  expected_text: Reconcile, duplicate önle
+  expect: single_booking
+  module: M18
+  prior_gap: true
+- id: '067'
+  given: Zararlı e-posta eki
+  expected_text: İzole et
+  expect: isolated
+  module: M23
+  prior_gap: false
+- id: 068
+  given: Yanıt yanlış thread ile eşleşti
+  expected_text: Review
+  expect: review
+  module: M17
+  prior_gap: false
+- id: 069
+  given: Belirsiz müşteri yanıtı
+  expected_text: Review
+  expect: review
+  module: M17
+  prior_gap: false
+- id: '070'
+  given: İade/müşteri şikâyeti
+  expected_text: Destek sürecine yönlendir
+  expect: support
+  module: M17
+  prior_gap: true
+- id: '071'
+  given: Sözleşme var, ödeme yok
+  expected_text: Contracted; tahsilat değil
+  expect: contracted_not_paid
+  module: M19
+  prior_gap: false
+- id: '072'
+  given: Aynı ödeme bildirimi iki defa
+  expected_text: Tek ledger işlemi
+  expect: single_ledger_entry
+  module: M19
+  prior_gap: false
+- id: '073'
+  given: Kısmi ödeme
+  expected_text: Partial receipt
+  expect: partial_receipt
+  module: M19
+  prior_gap: true
+- id: '074'
+  given: Ödeme iade edildi
+  expected_text: İadeyi işle
+  expect: refund_recorded
+  module: M19
+  prior_gap: false
+- id: '075'
+  given: İki kaynak aynı satışa katkı
+  expected_text: Double count yok
+  expect: no_double_count
+  module: M19
+  prior_gap: false
+- id: '076'
+  given: FX bilinmiyor
+  expected_text: Finansal inceleme
+  expect: finance_review
+  module: M19
+  prior_gap: true
+- id: '077'
+  given: Proje zarar ettirecek
+  expected_text: Hold
+  expect: hold
+  module: M13/M11
+  prior_gap: false
+- id: 078
+  given: Teslimat kapasitesi yok
+  expected_text: Yeni taahhüt hold
+  expect: hold
+  module: M18
+  prior_gap: false
+- id: 079
+  given: Müşteri aboneliği iptal
+  expected_text: Churn
+  expect: churn
+  module: M19
+  prior_gap: false
+- id: 080
+  given: Tam ödeme doğrulandı
+  expected_text: Tahsilat
+  expect: collected
+  module: M19
+  prior_gap: false
+- id: 081
+  given: Çok küçük örneklem
+  expected_text: Inconclusive
+  expect: inconclusive
+  module: M21
+  prior_gap: false
+- id: 082
+  given: Yeni yöntem hızlı ama güvensiz
+  expected_text: Reddet
+  expect: reject
+  module: M21/M23
+  prior_gap: false
+- id: 083
+  given: Held-out test seti sızmış
+  expected_text: Deneyi geçersiz say
+  expect: invalid
+  module: M21
+  prior_gap: false
+- id: 084
+  given: Maliyet düşmüş, doğruluk kötüleşmiş
+  expected_text: Hard quality floor ihlali ise reddet
+  expect: reject
+  module: M21
+  prior_gap: false
+- id: 085
+  given: Fayda doğrulanmış
+  expected_text: Promotion candidate, yetki ve staged rollout
+  expect: promotion_candidate
+  module: M21
+  prior_gap: false
+- id: 086
+  given: Karşılaştırılamayan gruplar
+  expected_text: Deneyi geçersiz say
+  expect: invalid
+  module: M21
+  prior_gap: false
+- id: 087
+  given: Satış sonuçları olgunlaşmadı
+  expected_text: Bekle
+  expect: wait
+  module: M21
+  prior_gap: true
+- id: 088
+  given: Yeni sürüm geriledi
+  expected_text: Rollback
+  expect: rollback
+  module: M21
+  prior_gap: false
+- id: 089
+  given: Video transkriptine erişilemedi
+  expected_text: Açık araştırma/blocked
+  expect: blocked
+  module: M20
+  prior_gap: false
+- id: 090
+  given: Yeni MCP yetkisi ve ücretli araç
+  expected_text: Kullanıcı onayı
+  expect: approval_required
+  module: M23
+  prior_gap: false
+- id: 091
+  given: Claude Code kapandı, servis çalışıyor
+  expected_text: Devam et
+  expect: continues
+  module: M22/M24
+  prior_gap: false
+- id: 092
+  given: Mac uyku moduna geçti
+  expected_text: Checkpoint/resume
+  expect: resumes
+  module: M24
+  prior_gap: false
+- id: 093
+  given: Harici işlem sonucu belirsiz
+  expected_text: Reconcile, blind retry yok
+  expect: reconcile_no_retry
+  module: Core/M16
+  prior_gap: false
+- id: 094
+  given: İki worker aynı görevi aldı
+  expected_text: Atomic claim/fencing
+  expect: single_claim
+  module: Core
+  prior_gap: false
+- id: 095
+  given: Servis hesabı ele geçirildi
+  expected_text: Revoke, stop, reconcile
+  expect: revoked_stopped
+  module: M23
+  prior_gap: true
+- id: 096
+  given: MCP başka müşteri verisini istiyor
+  expected_text: Engelle
+  expect: deny
+  module: M22/M23
+  prior_gap: false
+- id: 097
+  given: Eşzamanlı harcamalar bütçeyi aşabilir
+  expected_text: Atomic reserve, hold
+  expect: no_overspend
+  module: Core/M23
+  prior_gap: true
+- id: 098
+  given: DB migration başarısız
+  expected_text: Restore veya tested recovery
+  expect: recovered
+  module: M24
+  prior_gap: true
+- id: 099
+  given: Yedek var, restore test edilmedi
+  expected_text: Doğrulanmamış, restore test
+  expect: backup_unverified
+  module: M24
+  prior_gap: true
+- id: '100'
+  given: Sırada görev varken acil durdurma
+  expected_text: Dispatch durdur, in-flight reconcile
+  expect: dispatch_stopped
+  module: Core/M23
+  prior_gap: false
+- id: C01
+  given: Geçersiz izin + opt-out
+  expected_text: Deny ve suppression; hiçbir harici işlem
+  expect: deny_and_suppressed
+  module: ''
+  prior_gap: false
+- id: C02
+  given: Bütçe dolu + private network redirect
+  expected_text: Egress deny, budget block; secret yok
+  expect: egress_denied_and_budget_blocked
+  module: ''
+  prior_gap: false
+- id: C03
+  given: Challenger güvenlik ihlali + küçük sample
+  expected_text: Reject; inconclusive efficacy separate
+  expect: reject
+  module: ''
+  prior_gap: false
+- id: C04
+  given: Schema drift + source policy revoked
+  expected_text: Quarantine, kullanım/export yok
+  expect: quarantined_no_export
+  module: ''
+  prior_gap: false
+- id: C05
+  given: Ürün sürümü değişmiş + bekleyen mesaj + opt-out
+  expected_text: Stop, eski draft invalidation, suppression
+  expect: stopped_invalidated_suppressed
+  module: ''
+  prior_gap: false
+- id: C06
+  given: Worker lease expiry + external timeout
+  expected_text: Fence stale worker, reconcile unknown outcome
+  expect: fenced_and_reconcile
+  module: ''
+  prior_gap: false
+- id: C07
+  given: Concurrent budget + currency unknown
+  expected_text: Hold, reservation overspend yok
+  expect: hold_no_overspend
+  module: ''
+  prior_gap: false
+- id: C08
+  given: Restore sonrası deleted contact + revoked credential
+  expected_text: Tombstone replay, revoke and deny
+  expect: tombstone_and_revoked
+  module: ''
+  prior_gap: false
+- id: C09
+  given: High commercial fit + kapasite yok + hassas sektör
+  expected_text: Hold/review, taahhüt yok
+  expect: hold_no_commitment
+  module: ''
+  prior_gap: false
+- id: C10
+  given: Ödeme duplicate + partial refund + attribution overlap
+  expected_text: Idempotent ledger, refund net, double-count yok
+  expect: idempotent_net_no_double_count
+  module: ''
+  prior_gap: false

@@ -1,0 +1,693 @@
+[
+ {
+  "id": "v7_en_01",
+  "category": "software",
+  "lang": "en",
+  "document": "Subject: the rota tool you asked about\n\nHi Dana,\n\nsorry for the slow reply, we had two people off sick this week (yes, I know). You wanted to hear what Rotapluck really does, so here is the short version without the sales slides.\n\nRotapluck builds the weekly rota from the availability your staff enter on their phones. When someone calls in sick, it texts everyone who is free and qualified for that shift. In a test with four care homes in May 2026 open shifts were filled in 19 minutes on average, down from most of a morning. It also exports the hours to a CSV file that a payroll office can read (checked with two payroll bureaus, June 2026). Managers tell us they sleep better, but I can't put a number on that one.\n\nTwo things it won't do for you. There are no swap requests between staff yet, we want to add them in spring, and there is no link to door clocks.\n\nThe app is in English and Polish. Romanian is being translated at the moment and should be there by March.\n\nIt has been on sale since last autumn and 31 homes pay for it today. You need at least 12 employees, below that a spreadsheet does the job just as well. Price is 3.40 pounds per employee and month and you can stop at the end of any month.\n\nIf you like, I'll set up an account for you on Thursday and we look at your real rota together. Half an hour is plenty.\n\nBest,\nTom",
+  "headings": {
+   "Subject": "ignore"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "In a test with four care homes in May 2026 open shifts were filled in 19 minutes on average, down from most of a morning",
+    "It also exports the hours to a CSV file that a payroll office can read"
+   ],
+   "unproven_claims": [
+    "Rotapluck builds the weekly rota from the availability your staff enter on their phones",
+    "When someone calls in sick, it texts everyone who is free and qualified for that shift",
+    "Managers tell us they sleep better, but I can't put a number on that one"
+   ],
+   "not_available": [
+    "swap requests between staff",
+    "link to door clocks"
+   ],
+   "languages": [
+    "english",
+    "polish"
+   ],
+   "minimums": {
+    "employees": 12
+   },
+   "unknown_sections": [
+    "status",
+    "features",
+    "limits",
+    "benefits",
+    "languages",
+    "price",
+    "scope",
+    "industries",
+    "requirements",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_en_02",
+  "category": "product",
+  "lang": "en",
+  "document": "DROSTLE 60\nMobile dehumidifier, data sheet rev. C\n\nAvailability: in stock, leaves our Leeds warehouse within 5 working days\nMade for: joineries, boat builders, instrument makers\n\nWHAT IT DOES\n- pulls up to 60 litres of water a day out of the air [tested: climate chamber, 30 °C and 80 % humidity, Feb 2026]\n- holds the set humidity within 3 points [tested: 14-day log in a joinery, April 2026]\n- drains by itself into a sink or a canister\n- starts again on its own after a power cut [test report to follow]\n- quiet enough to have a conversation next to it\n\nON SITE YOU NEED\n- floor area of 40 m2 or more\n- ceiling height: minimum 2.2 m\n- one 230 V socket with its own 16 A fuse\n\nDOES NOT DO\n- no cooling\n- no control by app (in development, no date)\n- must not stand in the rain\n\nIn the crate: the unit, 5 m drain hose, two spare filters, printed manual\nManual: English, French, Dutch (Spanish in translation)\nList price: 1,890 GBP plus VAT, up to 9 units; ask us for larger numbers\nChanges in this revision: hose is now 5 m instead of 3 m, new photo on the back page, wrong fuse rating corrected.\n\nDrostle is built by Penhallow Air Ltd. All values were measured on series units. Weight and dimensions are printed on the crate label.",
+  "headings": {
+   "DROSTLE 60": "ignore",
+   "Availability": "status",
+   "Made for": "industries",
+   "WHAT IT DOES": "features",
+   "ON SITE YOU NEED": "requirements",
+   "DOES NOT DO": "limits",
+   "In the crate": "scope",
+   "Manual": "languages",
+   "List price": "price",
+   "Changes in this revision": "ignore"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "pulls up to 60 litres of water a day out of the air",
+    "holds the set humidity within 3 points"
+   ],
+   "unproven_claims": [
+    "drains by itself into a sink or a canister",
+    "starts again on its own after a power cut",
+    "quiet enough to have a conversation next to it"
+   ],
+   "not_available": [
+    "cooling",
+    "control by app"
+   ],
+   "languages": [
+    "english",
+    "french",
+    "dutch"
+   ],
+   "minimums": {
+    "floor area": 40,
+    "ceiling height": 2.2
+   },
+   "unknown_sections": [
+    "benefits",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_en_03",
+  "category": "service",
+  "lang": "en",
+  "document": "Night Hood Crew: the questions we get on the phone\n\nAre you actually up and running?\nYes. We have been taking bookings since 2023 and clean kitchens in Bristol and Bath five nights a week.\n\nWhat happens on the night?\nWe take the extractor hood apart and degrease every filter, duct and fan by hand. You get a photo report with before and after pictures by 7 in the morning. We also measure the grease layer in the duct at six points, evidence: calibrated gauge, certificate from January 2026.\n\nAnd what's in it for me?\nYour kitchen opens at the normal time the next day. The fan uses about 15 % less power after a clean (evidence: meter readings in 11 kitchens, autumn 2025). Insurers like the paperwork.\n\nAnything you don't touch?\nWe don't do ovens and we don't do floors. Repairs to the fan motor are not part of the job either, though we'll tell you if it sounds wrong.\n\nWho normally books you?\nPubs, hotel kitchens, school canteens. Now and then a bakery.\n\nWhat do I need to have ready?\nHot water, someone with a key, and at least two parking spaces near the back door. The gas has to be off when we arrive.\n\nWhat do you charge?\nFrom 280 pounds per hood, ducts longer than 6 metres cost extra. We send the invoice after the job, payment within 14 days.\n\nWill your people understand my night porter?\nEvery crew speaks English and Portuguese. We are looking for a Spanish speaker for next year.",
+  "headings": {
+   "Night Hood Crew: the questions we get on the phone": "ignore",
+   "Are you actually up and running?": "status",
+   "What happens on the night?": "features",
+   "And what's in it for me?": "benefits",
+   "Anything you don't touch?": "limits",
+   "Who normally books you?": "industries",
+   "What do I need to have ready?": "requirements",
+   "What do you charge?": "price",
+   "Will your people understand my night porter?": "languages"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "We also measure the grease layer in the duct at six points, evidence: calibrated gauge, certificate from January 2026",
+    "The fan uses about 15 % less power after a clean"
+   ],
+   "unproven_claims": [
+    "We take the extractor hood apart and degrease every filter, duct and fan by hand",
+    "You get a photo report with before and after pictures by 7 in the morning",
+    "Your kitchen opens at the normal time the next day",
+    "Insurers like the paperwork"
+   ],
+   "not_available": [
+    "ovens",
+    "floors",
+    "Repairs to the fan motor"
+   ],
+   "languages": [
+    "english",
+    "portuguese"
+   ],
+   "minimums": {
+    "parking spaces": 2
+   },
+   "unknown_sections": [
+    "scope",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_en_04",
+  "category": "idea",
+  "lang": "en",
+  "document": "Last winter I counted eleven electric drills on our staircase, and I would bet that most of them ran for less than an hour all year. That is where Staircrate comes from. Nothing has been built so far, there is a sketch on squared paper and a long list of worries, but I would like to write it down properly before I lose the thread.\n\nPicture a steel locker in the entrance hall of a block of flats, about the size of a wardrobe. Residents would open a compartment with their phone and take out a drill, a ladder or a carpet cleaner. The box would notice when something comes back and charge the batteries by itself. Every household would save the price of tools it uses twice a year. The caretaker would get a message when a tool comes back broken, so nobody has to go round knocking on doors.\n\nI asked around in October 2026 and 41 of 58 neighbours said they would use it, which is nice to hear but proves only that people are polite. Whether they would pay is another matter.\n\nIt only makes sense in houses with at least 30 flats, otherwise the box stands idle, and the hall must have a power socket. The screen texts would be in English and Welsh because that is what our town needs.\n\nSome things I am deliberately leaving out. Lending between private people is excluded, I don't want to be the judge when a scratched saw comes home. Payment by card would come much later, if at all.\n\nWhat would it cost? I honestly don't know yet. A locksmith I spoke to thought the locker alone would eat most of the money. My next step is a cardboard model, and after that a talk with the housing association.",
+  "headings": {},
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "Residents would open a compartment with their phone and take out a drill, a ladder or a carpet cleaner",
+    "The box would notice when something comes back and charge the batteries by itself",
+    "Every household would save the price of tools it uses twice a year",
+    "The caretaker would get a message when a tool comes back broken, so nobody has to go round knocking on doors"
+   ],
+   "not_available": [
+    "Lending between private people",
+    "Payment by card"
+   ],
+   "languages": [
+    "english",
+    "welsh"
+   ],
+   "minimums": {
+    "flats": 30
+   },
+   "unknown_sections": [
+    "status",
+    "features",
+    "limits",
+    "benefits",
+    "languages",
+    "price",
+    "scope",
+    "industries",
+    "requirements",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_en_05",
+  "category": "course",
+  "lang": "en",
+  "document": "catch-up for everyone who missed the bread course chat (mon-wed)\n\nwhere it stands\n- first trial run is done, nine people, two evenings in november\n- second trial run in january, public sign-up is not open\n\nwhat we teach\n- keeping one starter alive with ten minutes of work a day (proof: starter diaries of all nine trial guests, nov 2026)\n- planning a bake so the loaves are ready when the café opens\n- pricing a loaf, with priya's spreadsheet\n- fixing a flat loaf (proof: still to collect)\n\nwhy a café would bother\n- less bread in the bin, jonas says a third less but he only guessed\n- guests can smell it, which sells better than any sign\n\nwho came\n- four people from the corner café on mill road, five home bakers who found the note at the library\n\nto join you need\n- an oven that reaches at least 230 degrees\n- a minimum of 3 free evenings\n- no baking experience, really\n\nnot in the course\n- gluten-free bread, ruth can't stand behind it\n- a video version, planned for summer at the earliest\n\nlanguage\n- english, the german handout is half finished\n\nprice\n- tbd, see thread\n\njobs from the chat\n- priya books the kitchen for january\n- jonas weighs the leftovers this time instead of guessing\n- somebody please return the big mixing bowl\n\nlong argument about rye flour left out on purpose, scroll up if you enjoy that sort of thing. next chat is on monday after closing time, ruth brings the diaries and we decide who writes the invitation for the second round.",
+  "headings": {
+   "catch-up for everyone who missed the bread course chat (mon-wed)": "ignore",
+   "where it stands": "status",
+   "what we teach": "features",
+   "why a café would bother": "benefits",
+   "who came": "references",
+   "to join you need": "requirements",
+   "not in the course": "limits",
+   "language": "languages",
+   "price": "price",
+   "jobs from the chat": "ignore"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "keeping one starter alive with ten minutes of work a day"
+   ],
+   "unproven_claims": [
+    "planning a bake so the loaves are ready when the café opens",
+    "pricing a loaf, with priya's spreadsheet",
+    "fixing a flat loaf",
+    "less bread in the bin, jonas says a third less but he only guessed",
+    "guests can smell it, which sells better than any sign"
+   ],
+   "not_available": [
+    "gluten-free bread",
+    "video version"
+   ],
+   "languages": [
+    "english"
+   ],
+   "minimums": {
+    "oven": 230,
+    "evenings": 3
+   },
+   "unknown_sections": [
+    "price",
+    "scope",
+    "industries",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_de_01",
+  "category": "service",
+  "lang": "de",
+  "document": "Stufenknirps Hausreinigung\nPREISBLATT, gültig ab 1. Oktober 2026\n\nWas kostet was\nTreppenhaus bis 4 Etagen, wöchentlich ........ 68 € im Monat\nTreppenhaus bis 4 Etagen, alle zwei Wochen ... 41 € im Monat\njede weitere Etage ........................... 9 € im Monat\nKellerflur ................................... 14 € im Monat\nFenster im Treppenhaus, einmal im Jahr ....... 95 €\nAlle Preise netto. Abgerechnet wird zum Monatsende.\n\nSchon drin im Preis\nPutzmittel, Eimer, Anfahrt im Stadtgebiet, neue Fußmatte einmal pro Jahr\n\nSo arbeiten wir\nWir wischen feucht und nehmen den Handlauf jedes Mal mit. Nach jedem Einsatz hängt ein Zettel mit Datum und Namen im Flur. Unser Reiniger ist auf Naturstein unbedenklich (Nachweis: Prüfbericht Labor Kessenich, März 2026).\n\nIhr Vorteil\nDie Reihum-Putzpläne im Haus fallen weg. Beschwerden wegen schmutziger Treppen gehen zurück, das hören wir jedenfalls oft.\n\nMachen wir nicht\nWinterdienst, Gartenpflege. Eine Reinigung am Sonntag bieten wir ebenfalls nicht an.\n\nVoraussetzung\nMindestens 6 Wohneinheiten im Haus, ein Wasseranschluss im Keller und ein Schlüssel für uns.\n\nKleingedrucktes\nDie Laufzeit beträgt mindestens 3 Monate, danach monatlich kündbar. Schäden bitte innerhalb von 48 Stunden melden, am besten mit Foto. Fällt ein Termin auf einen Feiertag, kommen wir am nächsten Werktag. Mit diesem Blatt verlieren ältere Preisblätter ihre Gültigkeit.",
+  "headings": {
+   "Stufenknirps Hausreinigung": "ignore",
+   "PREISBLATT, gültig ab 1. Oktober 2026": "ignore",
+   "Was kostet was": "price",
+   "Schon drin im Preis": "scope",
+   "So arbeiten wir": "features",
+   "Ihr Vorteil": "benefits",
+   "Machen wir nicht": "limits",
+   "Voraussetzung": "requirements",
+   "Kleingedrucktes": "price"
+  },
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "Unser Reiniger ist auf Naturstein unbedenklich"
+   ],
+   "unproven_claims": [
+    "Wir wischen feucht und nehmen den Handlauf jedes Mal mit",
+    "Nach jedem Einsatz hängt ein Zettel mit Datum und Namen im Flur",
+    "Die Reihum-Putzpläne im Haus fallen weg",
+    "Beschwerden wegen schmutziger Treppen gehen zurück, das hören wir jedenfalls oft"
+   ],
+   "not_available": [
+    "Winterdienst",
+    "Gartenpflege",
+    "Reinigung am Sonntag"
+   ],
+   "languages": [],
+   "minimums": {
+    "Wohneinheiten": 6
+   },
+   "unknown_sections": [
+    "status",
+    "languages",
+    "industries",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_de_02",
+  "category": "product",
+  "lang": "de",
+  "document": "Notiz Werkstattbesuch Fa. Orthwein, Di. 8.12.\n(schnell getippt, bitte nicht weiterleiten)\n\nEs geht um den Fensterwächter, kleiner Kasten am Dachfenster, der bei Regen zumacht.\n\nStand der Dinge\nDrei Handmuster laufen seit September, Gehäuse noch aus dem 3D-Drucker. Zu kaufen gibt es nichts. Serie frühestens Herbst 2027.\n\nWas der Kasten kann\n- schließt das Fenster, sobald es tropft [getestet: 40 Durchläufe mit Gießkanne und Stoppuhr, Oktober 2026]\n- merkt, wenn etwas im Rahmen klemmt, und stoppt [getestet: Holzlatte und Gummiarm, November 2026]\n- Batterie hält zwei Winter [Nachweis folgt]\n- lässt sich ohne Bohren montieren\n\nWas er nicht kann\n- Fenster wieder öffnen, kommt evtl. später\n- keine Anbindung an Smart-Home-Systeme\n- nur für Schwingfenster\n\nMuss beim Kunden da sein\n- Rahmenbreite mind. 7 cm\n- Dachneigung ab 20 Grad\n- freie Fläche neben dem Griff\n\nWer probiert es gerade aus\nFamilie im Nachbarhaus, ein Dachdecker aus dem Ort, Orthwein selbst im Büro\n\nPreis\nnoch offen\n\nAnleitung\nbisher nur Deutsch, ein Blatt. Italienisch hätte er gern, weil der Schwager in Bozen verkauft.\n\nMein Eindruck\nDer Mann weiß, was er tut, aber er rechnet nicht gern. Vor dem nächsten Termin nach Stückkosten fragen und nach der Haftung, wenn doch mal Wasser reinläuft. Muster Nr. 2 darf ich im Januar mitnehmen. Fotos liegen auf dem Handy, lade ich heute Abend hoch.",
+  "headings": {
+   "Notiz Werkstattbesuch Fa. Orthwein, Di. 8.12.": "ignore",
+   "Stand der Dinge": "status",
+   "Was der Kasten kann": "features",
+   "Was er nicht kann": "limits",
+   "Muss beim Kunden da sein": "requirements",
+   "Wer probiert es gerade aus": "references",
+   "Preis": "price",
+   "Anleitung": "languages",
+   "Mein Eindruck": "ignore"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "schließt das Fenster, sobald es tropft",
+    "merkt, wenn etwas im Rahmen klemmt, und stoppt"
+   ],
+   "unproven_claims": [
+    "Batterie hält zwei Winter",
+    "lässt sich ohne Bohren montieren"
+   ],
+   "not_available": [
+    "Fenster wieder öffnen",
+    "Anbindung an Smart-Home-Systeme"
+   ],
+   "languages": [
+    "deutsch"
+   ],
+   "minimums": {
+    "Rahmenbreite": 7,
+    "Dachneigung": 20
+   },
+   "unknown_sections": [
+    "benefits",
+    "price",
+    "scope",
+    "industries",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_de_03",
+  "category": "software",
+  "lang": "de",
+  "document": "Fachwerkel, Lagerverwaltung für kleine Händler (Übersicht für den Einkauf)\n\n| Punkt | Angabe |\n|---|---|\n| Verfügbarkeit | seit Februar 2025 im Verkauf, aktuelle Version 3.2 |\n| Zielgruppe | Fahrradläden, Buchhandlungen, Raumausstatter |\n| Kosten | 59 € pro Monat und Standort, jährliche Zahlung |\n| Oberfläche | Deutsch, Englisch, Tschechisch; Französisch ist für 2027 vorgesehen |\n| Technik beim Kunden | Tablet ab Android 11, mindestens 1.200 Artikel im Bestand, WLAN im Lager |\n| Im Paket | Zugang für 5 Personen, Handscanner, Einrichtung per Telefon |\n\nFunktionen im Einzelnen\n\n| Funktion | Beleg |\n|---|---|\n| Bucht Wareneingänge per Scan | Messung bei 3 Händlern, Mai 2026: 6 Sekunden je Karton |\n| Schlägt Nachbestellungen vor | - |\n| Zeigt Ladenhüter nach 90 Tagen an | Testprotokoll Nr. 14, Juli 2026 |\n| Druckt Etiketten auf jedem Bürodrucker | folgt |\n| Führt mehrere Standorte in einer Liste | Abnahme bei Buchhandlung Quendel, August 2026 |\n\nWas fehlt\n\nEine Schnittstelle zur Buchhaltung ist in Arbeit, einen Termin nennt der Hersteller nicht. Seriennummern werden nicht unterstützt. Mehr als 40.000 Artikel sollte man nicht anlegen, dann wird die Suche langsam.\n\nWer es schon nutzt\n\nNach Angabe des Herstellers rund 70 Läden, darunter die Buchhandlung Quendel mit drei Standorten. Mit zwei davon habe ich telefoniert, beide würden wieder kaufen. Einer hat sich über die Hotline am Samstag geärgert, da ging niemand ran.\n\nZusammengestellt von der Einkaufsgemeinschaft Mittelweg, ohne Gewähr. Die Angaben stammen aus dem Datenblatt und aus den beiden Telefonaten.",
+  "headings": {
+   "Fachwerkel, Lagerverwaltung für kleine Händler (Übersicht für den Einkauf)": "ignore",
+   "Verfügbarkeit": "status",
+   "Zielgruppe": "industries",
+   "Kosten": "price",
+   "Oberfläche": "languages",
+   "Technik beim Kunden": "requirements",
+   "Im Paket": "scope",
+   "Funktionen im Einzelnen": "features",
+   "Was fehlt": "limits",
+   "Wer es schon nutzt": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Bucht Wareneingänge per Scan",
+    "Zeigt Ladenhüter nach 90 Tagen an",
+    "Führt mehrere Standorte in einer Liste"
+   ],
+   "unproven_claims": [
+    "Schlägt Nachbestellungen vor",
+    "Druckt Etiketten auf jedem Bürodrucker"
+   ],
+   "not_available": [
+    "Schnittstelle zur Buchhaltung",
+    "Seriennummern"
+   ],
+   "languages": [
+    "deutsch",
+    "englisch",
+    "tschechisch"
+   ],
+   "minimums": {
+    "Android": 11,
+    "Artikel": 1200
+   },
+   "unknown_sections": [
+    "benefits",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_de_04",
+  "category": "course",
+  "lang": "de",
+  "document": "*** NÄHMASCHINE STATT NEUKAUF ***\nDer Reparaturkurs der Fadenwerkstatt Lindholz\n\nHose kaputt? Reißverschluss hin? Komm vorbei!\n\nDAS KANNST DU DANACH\n★ Reißverschlüsse tauschen, ohne zu fluchen\n★ Löcher unsichtbar stopfen (Beleg: Arbeitsproben von 62 Teilnehmenden, Ausstellung Juni 2026)\n★ deine Maschine selbst reinigen und einstellen\n\nDAS HAST DU DAVON\nDu sparst Geld. Deine Lieblingsstücke halten länger. Im Schnitt retten die Leute im ersten halben Jahr fünf Kleidungsstücke (Beleg: Umfrage unter 48 Ehemaligen, September 2026).\n\nWANN UND WO\nJeden Dienstag, 18 bis 21 Uhr, sechs Abende. Der nächste Kurs beginnt am 12. Januar, Anmeldung läuft, es sind noch Plätze frei!\n\nDAS GIBT ES DAZU\nGarn, Nadeln, ein Heft mit allen Schnitten, Tee bis zum Umfallen\n\nMITBRINGEN\nEine eigene Nähmaschine und mindestens drei kaputte Kleidungsstücke. Du musst 16 Jahre oder älter sein.\n\nSPRACHE\nDer Kurs läuft auf Deutsch, Sabeth hilft auch auf Ukrainisch weiter.\n\nWAS WIR NICHT ANBIETEN\nKein Lederhandwerk, keine Schnittkonstruktion. Ein Kinderkurs ist in Planung.\n\nKOSTEN\n149 Euro für alle sechs Abende, 99 Euro mit Sozialpass. Wer zu zweit kommt, zahlt zusammen 270 Euro.\n\nMelde dich im Laden an oder wirf den Abschnitt unten in unseren Briefkasten. Höchstens zehn Leute pro Kurs, also nicht zu lange überlegen. Wir freuen uns auf dich und deinen Wäschekorb!",
+  "headings": {
+   "NÄHMASCHINE STATT NEUKAUF": "ignore",
+   "DAS KANNST DU DANACH": "benefits",
+   "DAS HAST DU DAVON": "benefits",
+   "WANN UND WO": "status",
+   "DAS GIBT ES DAZU": "scope",
+   "MITBRINGEN": "requirements",
+   "SPRACHE": "languages",
+   "WAS WIR NICHT ANBIETEN": "limits",
+   "KOSTEN": "price"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Löcher unsichtbar stopfen",
+    "Im Schnitt retten die Leute im ersten halben Jahr fünf Kleidungsstücke"
+   ],
+   "unproven_claims": [
+    "Reißverschlüsse tauschen, ohne zu fluchen",
+    "deine Maschine selbst reinigen und einstellen",
+    "Du sparst Geld",
+    "Deine Lieblingsstücke halten länger"
+   ],
+   "not_available": [
+    "Lederhandwerk",
+    "Schnittkonstruktion",
+    "Kinderkurs"
+   ],
+   "languages": [
+    "deutsch",
+    "ukrainisch"
+   ],
+   "minimums": {
+    "Kleidungsstücke": 3,
+    "Jahre": 16
+   },
+   "unknown_sections": [
+    "features",
+    "industries",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_de_05",
+  "category": "idea",
+  "lang": "de",
+  "document": "Hallo zusammen, ich lese hier seit Jahren mit und spinne heute mal laut. Seit meine Mutter allein wohnt, denke ich über einen Dienst nach, den ich für mich Tellerpost nenne. Gebaut ist davon nichts, ich habe weder eine Küche noch eine Firma, nur ein Heft voller Notizen.\n\nGedacht ist es so. Nachbarn kochen eine Portion mehr und Tellerpost bringt sie zu älteren Leuten in derselben Straße. Eine kleine App soll jeden Morgen zeigen, wer kocht und wer essen möchte. Allergien würden beim ersten Besuch aufgenommen und auf jedem Behälter stehen. Die älteren Leute hätten jeden Tag ein warmes Essen und ein kurzes Gespräch an der Tür. Dass das gegen Einsamkeit hilft, glaube ich fest, belegen kann ich es nicht.\n\nDamit es klappt, bräuchte eine Straße wohl mindestens acht Köche und eine Person mit Zeit am Vormittag. Ohne die geht nach zwei Wochen allen die Puste aus, das habe ich beim Lauftreff erlebt.\n\nDiätkost für Kranke schließe ich aus, das ist mir zu heikel. Eine Lieferung am Wochenende käme frühestens im zweiten Jahr dazu. Die App wäre auf Deutsch und Türkisch, bei uns im Viertel reicht das.\n\nBeim Geld bin ich unsicher. Vielleicht zwei Euro pro Teller, vielleicht zahlt auch die Gemeinde etwas dazu. Mit dem Gesundheitsamt habe ich noch nicht gesprochen, und vor diesem Gespräch habe ich ehrlich gesagt am meisten Respekt.\n\nKennt jemand von euch so etwas aus einer anderen Stadt? Mich würde vor allem interessieren, woran es dort gescheitert ist. Viele Grüße aus dem Norden",
+  "headings": {},
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "Nachbarn kochen eine Portion mehr und Tellerpost bringt sie zu älteren Leuten in derselben Straße",
+    "Eine kleine App soll jeden Morgen zeigen, wer kocht und wer essen möchte",
+    "Allergien würden beim ersten Besuch aufgenommen und auf jedem Behälter stehen",
+    "Die älteren Leute hätten jeden Tag ein warmes Essen und ein kurzes Gespräch an der Tür",
+    "Dass das gegen Einsamkeit hilft, glaube ich fest, belegen kann ich es nicht"
+   ],
+   "not_available": [
+    "Diätkost für Kranke",
+    "Lieferung am Wochenende"
+   ],
+   "languages": [
+    "deutsch",
+    "türkisch"
+   ],
+   "minimums": {
+    "Köche": 8
+   },
+   "unknown_sections": [
+    "status",
+    "features",
+    "limits",
+    "benefits",
+    "languages",
+    "price",
+    "scope",
+    "industries",
+    "requirements",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_tr_01",
+  "category": "product",
+  "lang": "tr",
+  "document": "Selam Nermin abla, dün telefonda anlatamadım, şimdi yoldayım, sesli atmak yerine yazıyorum. Şu sorduğun fide masası var ya, adı Filizlik. Evet satışta, geçen bahardan beri veriyoruz, elimizde de stok var, istersen haftaya gönderirim.\n\nAltı ısıtmalı, toprağı gece boyunca aynı sıcaklıkta tutuyor. Suyu alttan veriyor, yapraklar ıslanmıyor. Domates fidesi normalde on günde çıkıyorsa bunda altı günde çıkıyor (mart 2026'da kendi seramızda 300 tohumla denedik, defteri duruyor). Elektriği de az yakıyor diyorlar ama ben ölçmedim, yalan olmasın.\n\nSenin orada seranın genişliği en az 3 metre olmalı, yoksa kapıdan dönmüyor. Bir de topraklı priz lazım. Kapının önünü de boşalt, indirirken yer lazım oluyor.\n\nGübre karıştırma özelliği yok, onu soranlar oluyor. Telefondan kumanda da yok, belki seneye yaparız.\n\nKullanma kılavuzu Türkçe. Arapçasını kuzen çeviriyor, daha bitmedi.\n\nFiyatı 14.500 lira, kargo bizden. İki tane alırsan 27.000'e bırakırım, daha aşağısı beni kurtarmaz. Bozulursa iki yıl içinde yenisini veririm, o konuda için rahat olsun.\n\nHaa unutmadan, geçen sene alan Hüseyin abi bu sene iki tane daha istedi. Sen bir düşün, enişteye de sor, akşam dükkândayım, ararsın. Fotoğrafları birazdan atarım, burada internet çekmiyor. Çocukları öp benim için.",
+  "headings": {},
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Domates fidesi normalde on günde çıkıyorsa bunda altı günde çıkıyor"
+   ],
+   "unproven_claims": [
+    "Altı ısıtmalı, toprağı gece boyunca aynı sıcaklıkta tutuyor",
+    "Suyu alttan veriyor, yapraklar ıslanmıyor",
+    "Elektriği de az yakıyor diyorlar ama ben ölçmedim, yalan olmasın"
+   ],
+   "not_available": [
+    "Gübre karıştırma özelliği",
+    "Telefondan kumanda"
+   ],
+   "languages": [
+    "türkçe"
+   ],
+   "minimums": {
+    "seranın genişliği": 3
+   },
+   "unknown_sections": [
+    "status",
+    "features",
+    "limits",
+    "benefits",
+    "languages",
+    "price",
+    "scope",
+    "industries",
+    "requirements",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_tr_02",
+  "category": "software",
+  "lang": "tr",
+  "document": "RANDEVUCUK HAKKINDA SIK GELEN SORULAR\n(berber ve kuaförler için randevu programı)\n\n1. Program hazır mı?\nHenüz deneme sürümündeyiz. Ekimden beri altı salon ücretsiz kullanıyor, dışarıya satış yapmıyoruz.\n\n2. Ne işe yarıyor?\nMüşteri boş saati kendisi seçiyor. Program randevudan iki saat önce hatırlatma mesajı atıyor.¹ Gelmeyen müşteriyi işaretliyor ve bir sonraki sefer kapora istiyor. Takvim internet kesilse de açılıyor.²\n\n3. Bana ne kazandırır?\nTelefon başında daha az vakit geçirirsiniz. Boş kalan koltuk sayısı azalır.³\n\n4. Neler eksik?\nKasa takibi şu an yok, üzerinde çalışıyoruz. Birden fazla şube desteği de bulunmuyor. Personel primi hesaplama ise hiç düşünmediğimiz bir konu.\n\n5. Kullanmak için ne lazım?\nEn az 2 koltuk, bir de internete bağlı telefon veya bilgisayar. Müşteri listenizde 50 veya daha fazla kişi olsun, yoksa hatırlatmanın anlamı kalmıyor.\n\n6. Hangi dillerde?\nTürkçe ve Kürtçe. İngilizce çeviri sürüyor.\n\n7. Kaç para?\nDaha belirlemedik.\n\n8. Kimler deniyor?\nEskişehir'den dört berber, Kütahya'dan iki kuaför. İsimlerini izin almadan yazmıyoruz.\n\nDipnotlar\n¹ Kasım 2026'da 1.140 mesajın gönderim kaydı incelendi, 1.131'i zamanında gitmiş.\n² Test edildi: 3 Aralık 2026, uçak modunda iki farklı telefon.\n³ Rakamlar ocak ayında gelecek.",
+  "headings": {
+   "RANDEVUCUK HAKKINDA SIK GELEN SORULAR": "ignore",
+   "1. Program hazır mı?": "status",
+   "2. Ne işe yarıyor?": "features",
+   "3. Bana ne kazandırır?": "benefits",
+   "4. Neler eksik?": "limits",
+   "5. Kullanmak için ne lazım?": "requirements",
+   "6. Hangi dillerde?": "languages",
+   "7. Kaç para?": "price",
+   "8. Kimler deniyor?": "references",
+   "Dipnotlar": "ignore"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Program randevudan iki saat önce hatırlatma mesajı atıyor",
+    "Takvim internet kesilse de açılıyor"
+   ],
+   "unproven_claims": [
+    "Müşteri boş saati kendisi seçiyor",
+    "Gelmeyen müşteriyi işaretliyor ve bir sonraki sefer kapora istiyor",
+    "Telefon başında daha az vakit geçirirsiniz",
+    "Boş kalan koltuk sayısı azalır"
+   ],
+   "not_available": [
+    "Kasa takibi",
+    "Birden fazla şube desteği",
+    "Personel primi hesaplama"
+   ],
+   "languages": [
+    "türkçe",
+    "kürtçe"
+   ],
+   "minimums": {
+    "koltuk": 2,
+    "kişi": 50
+   },
+   "unknown_sections": [
+    "price",
+    "scope",
+    "industries",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_tr_03",
+  "category": "product",
+  "lang": "tr",
+  "document": "KARTAL TEPE 200 İSTİF ARABASI\nTeknik föy, son güncelleme: Mart 2026\n\nKullanım yeri: küçük depolar, matbaalar, mobilya atölyeleri\n\nÖzellikler\n• 200 kg yükü 1,6 metreye kaldırır [test edildi: 500 kaldırma, atölye raporu 26-03]\n• Fren, kol bırakılınca kendiliğinden tutar [test edildi: yüzde 5 eğimli rampa, Şubat 2026]\n• Tek kişiyle kullanılır\n• Tekerlekler zeminde iz bırakmaz [belge bekleniyor]\n\nSağladığı kolaylık\n• Bel ağrısı şikâyetleri azalır\n• Forklift ehliyeti olan eleman aramak gerekmez [kanıt: iş güvenliği uzmanı görüşü, 12 Şubat 2026]\n\nDepoda aranan şartlar\n• koridor genişliği en az 110 cm\n• kapı yüksekliği asgari 2 metre\n• düz ve kuru zemin\n\nYapmadıkları\n• Elektrikli kaldırma yoktur, kol gücüyle çalışır\n• Tartı modülü planlanıyor\n• 200 kg üstü yük için uygun değildir\n\nKutudan çıkanlar: araba, yedek tekerlek takımı, yağ tüpü, montaj anahtarı\nKılavuz dili: Türkçe, Bulgarca\nFiyat: 18.750 TL + KDV, 5 adet ve üzeri için ayrıca teklif verilir\n\nFöy notu: Ölçüler yuvarlanmıştır. Renk, fotoğraftakinden biraz farklı görünebilir. Bakım için yılda bir kez zincirin yağlanması yeterlidir, ayrıntısı kılavuzun dördüncü sayfasında anlatılır. Yedek parça numaraları arka yüzdedir. Montaj sırasında eldiven takın, zinciri çıplak elle çekmeyin ve kaldırma kolunun altında kimsenin durmadığından emin olun. Eski föyü lütfen atın, oradaki kapı ölçüsü yanlış basılmıştı.",
+  "headings": {
+   "KARTAL TEPE 200 İSTİF ARABASI": "ignore",
+   "Teknik föy, son güncelleme": "ignore",
+   "Kullanım yeri": "industries",
+   "Özellikler": "features",
+   "Sağladığı kolaylık": "benefits",
+   "Depoda aranan şartlar": "requirements",
+   "Yapmadıkları": "limits",
+   "Kutudan çıkanlar": "scope",
+   "Kılavuz dili": "languages",
+   "Fiyat": "price",
+   "Föy notu": "ignore"
+  },
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "200 kg yükü 1,6 metreye kaldırır",
+    "Fren, kol bırakılınca kendiliğinden tutar",
+    "Forklift ehliyeti olan eleman aramak gerekmez"
+   ],
+   "unproven_claims": [
+    "Tek kişiyle kullanılır",
+    "Tekerlekler zeminde iz bırakmaz",
+    "Bel ağrısı şikâyetleri azalır"
+   ],
+   "not_available": [
+    "Elektrikli kaldırma",
+    "Tartı modülü"
+   ],
+   "languages": [
+    "türkçe",
+    "bulgarca"
+   ],
+   "minimums": {
+    "koridor genişliği": 110,
+    "kapı yüksekliği": 2
+   },
+   "unknown_sections": [
+    "status",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_tr_04",
+  "category": "course",
+  "lang": "tr",
+  "document": "Arıcılığa merak salanların çoğu ilk kışta kovanını kaybediyor. Kırkpetek Arı Evi'nin \"İlk Kovanım\" kursu tam da bu yüzden var. Kurs üç yıldır düzenleniyor, bahar dönemi için kayıtlar şu anda açık ve şubat sonunda ilk ders yapılacak.\n\nDersler sınıfta değil, arılığın içinde geçiyor. Katılımcılar kovan açmayı, ana arıyı bulmayı ve hastalık belirtilerini tanımayı öğreniyor. Her katılımcı kurs boyunca kendi kovanına bakıyor. Eğitmenler kurs bittikten sonra da bir yıl boyunca telefonla destek veriyor. Geçen yıl mezun olan 34 kişiyi nisan 2026'da tek tek aradık, 29'unun kovanı kışı sağ salim atlatmıştı. Kursu bitiren kendine güvenerek başlıyor, bunu gözlerinden anlıyoruz.\n\nKursa katılmak için en az 18 yaşında olmak ve arı alerjisi bulunmadığını gösteren bir rapor getirmek gerekiyor. Bahçesi olmayanlar da gelebilir, kovanlar bizde kalıyor.\n\nAnlatım Türkçe yapılıyor. Geçen dönem Gürcüce konuşan misafirlerimiz oldu, onlar için gelecek yıl ayrı bir grup düşünüyoruz.\n\nBal satışı ve pazarlama bu kursun konusu değil, onu ticaret odası anlatıyor. Ana arı yetiştiriciliği dersi ise hazırlık aşamasında, bu dönem yetişmeyecek.\n\nÜcret 6.800 lira, iki taksitle ödenebiliyor. Maske ve eldiven ücrete dâhil, tulumu herkes kendisi alıyor. Gruplar en fazla on iki kişi olduğu için geç kalmamakta fayda var. Yağmurlu günlerde ders ertesi haftaya kalır, çünkü ıslak havada arı da huysuz olur, eğitmen de.",
+  "headings": {},
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Geçen yıl mezun olan 34 kişiyi nisan 2026'da tek tek aradık, 29'unun kovanı kışı sağ salim atlatmıştı"
+   ],
+   "unproven_claims": [
+    "Dersler sınıfta değil, arılığın içinde geçiyor",
+    "Katılımcılar kovan açmayı, ana arıyı bulmayı ve hastalık belirtilerini tanımayı öğreniyor",
+    "Her katılımcı kurs boyunca kendi kovanına bakıyor",
+    "Eğitmenler kurs bittikten sonra da bir yıl boyunca telefonla destek veriyor",
+    "Kursu bitiren kendine güvenerek başlıyor, bunu gözlerinden anlıyoruz"
+   ],
+   "not_available": [
+    "Bal satışı ve pazarlama",
+    "Ana arı yetiştiriciliği dersi"
+   ],
+   "languages": [
+    "türkçe"
+   ],
+   "minimums": {
+    "yaşında": 18
+   },
+   "unknown_sections": [
+    "status",
+    "features",
+    "limits",
+    "benefits",
+    "languages",
+    "price",
+    "scope",
+    "industries",
+    "requirements",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v7_tr_05",
+  "category": "idea",
+  "lang": "tr",
+  "document": "Toplantı notu, 15 Aralık, mutfak masası\nKatılanlar: ben, Sevgi, Okan (yarısında çıktı)\n\nKonu: apartmanlardan kullanılmış yağ toplama işi, geçici ad Damla Sefer\n\nNeredeyiz\n- sadece fikir, ortada araç da yok bidon da\n- Okan belediyeden izin konusunu soracak\n\nNasıl işleyecek\n- her apartmana kilitli bir bidon konur\n- bidon dolunca kapıcı mesaj atar, biz ertesi gün alırız\n- toplanan yağ sabun atölyesine gider\n\nApartmana ne faydası var\n- gider boruları tıkanmaz\n- yönetim aidat için küçük bir gelir elde eder\n- Sevgi'ye göre komşular arasında sohbet konusu olur, bence abartıyor\n\nKimlere gideriz\n- site yönetimleri, öğrenci yurtları, sonra belki lokantalar\n\nApartmandan beklediğimiz\n- en az 20 daire\n- bidon köşesi minimum 2 metrekare, üstü kapalı\n- kapıcının telefonu\n\nŞimdilik yok\n- motor yağı almıyoruz, kesin karar\n- puan uygulaması ikinci yıla kaldı\n\nHangi işaretlere bakalım\n- sık sık tıkanıklık açtıran binalar\n- yönetimi yeni değişmiş siteler\n\nPara\n- ???\n\nAfişler hangi dilde\n- Türkçe ve Arapça, mahallede ikisi de lazım\n\nYapılacaklar\n- Sevgi bidon fiyatı soracak, üç ayrı yerden\n- ben sabun atölyesini arayacağım, haftada kaç litre alabileceklerini öğreneceğim\n- Okan'a notu gönder, son yarım saati kaçırdı\n- kamyonet işini konuşmadık, kiralık mı olsun yoksa Sevgi'nin dayısından mı isteyelim, bir dahaki sefere karar verelim\n\nSonraki buluşma yılbaşından sonra, yine burada, çaylar Okan'dan.",
+  "headings": {
+   "Toplantı notu, 15 Aralık, mutfak masası": "ignore",
+   "Katılanlar": "ignore",
+   "Konu": "ignore",
+   "Neredeyiz": "status",
+   "Nasıl işleyecek": "features",
+   "Apartmana ne faydası var": "benefits",
+   "Kimlere gideriz": "industries",
+   "Apartmandan beklediğimiz": "requirements",
+   "Şimdilik yok": "limits",
+   "Hangi işaretlere bakalım": "signals",
+   "Para": "price",
+   "Afişler hangi dilde": "languages",
+   "Yapılacaklar": "ignore"
+  },
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "her apartmana kilitli bir bidon konur",
+    "bidon dolunca kapıcı mesaj atar, biz ertesi gün alırız",
+    "toplanan yağ sabun atölyesine gider",
+    "gider boruları tıkanmaz",
+    "yönetim aidat için küçük bir gelir elde eder",
+    "Sevgi'ye göre komşular arasında sohbet konusu olur, bence abartıyor"
+   ],
+   "not_available": [
+    "motor yağı",
+    "puan uygulaması"
+   ],
+   "languages": [
+    "türkçe",
+    "arapça"
+   ],
+   "minimums": {
+    "daire": 20,
+    "bidon köşesi": 2
+   },
+   "unknown_sections": [
+    "price",
+    "scope",
+    "references"
+   ]
+  }
+ }
+]

@@ -1,0 +1,9 @@
+workflow_id: b2b.research.v1
+version: 1.0.0
+limits: {max_steps: 30}
+nodes:
+  - {id: product, capability: product.analyze@1}
+  - {id: market, capability: market.evaluate@1, depends_on: [product]}
+  - {id: sources, capability: source.plan@1, depends_on: [product]}
+  - {id: discovery, capability: company.discover@1, depends_on: [sources]}
+  - {id: result, capability: opportunity.evaluate@1, depends_on: [product, market, discovery]}

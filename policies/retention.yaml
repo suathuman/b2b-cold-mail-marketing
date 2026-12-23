@@ -1,0 +1,4 @@
+# The system deletes nothing by itself. It shows what is old, and a person decides.
+# Start values from the specification (section on evidence) and own judgement. They are not legal advice (D-06).
+contact_review_days: 365      # own start value: personal data without any activity for this long is listed
+recheck_days: {gleif: 90, lever: 7, ted: 180}   # identity 90 and job ads 3 to 7 from the specification; tenders own start value

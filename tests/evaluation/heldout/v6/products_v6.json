@@ -1,0 +1,639 @@
+[
+ {
+  "id": "v6_en_01",
+  "category": "software",
+  "lang": "en",
+  "document": "Hi Maren,\n\nyou asked what I have been building since spring, so here is the long version before we\nmeet on Thursday.\n\nIt is called Slipnote and it is meant for small marinas and yacht clubs, the kind where\none person runs the office and also paints the buoys.\n\nThe harbour office sees every berth on one coloured plan and drags boats from one place\nto another. It warns when a boat is too long or too deep for the berth it is given\n(checked on 9 June against the 148 boats on the Pellow Creek list, all eleven misfits\ncaught). Visiting skippers can reserve a free berth for the night from their phone. The\nevening round has become about 40 minutes shorter, timed by the Pellow Creek harbour\nmaster on six evenings in July. And nobody has to phone around any more to find out who\nis leaving tomorrow.\n\nAs for where we stand, it is a beta. Two clubs, Pellow Creek and Saltholm Reach, have\nbeen trying it since May, and nobody can buy it yet.\n\nThere are no card payments, and there is no link to the gate barrier. Meter reading for\nshore power is planned for next season.\n\nA club should have at least 20 berths, below that a sheet of paper is quicker. The\noffice also needs a tablet with a screen of 10 inches or more.\n\nThe screens are in English. Danish is being translated by my cousin, slowly.\n\nYou will recognise the right clubs quickly: they have just rebuilt a pontoon, or they\nare advertising for a harbour assistant.\n\nSee you Thursday, I will bring the laptop.\nEwan",
+  "headings": {},
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "It warns when a boat is too long or too deep for the berth it is given",
+    "The evening round has become about 40 minutes shorter, timed by the Pellow Creek harbour master on six evenings in July"
+   ],
+   "unproven_claims": [
+    "The harbour office sees every berth on one coloured plan and drags boats from one place to another",
+    "Visiting skippers can reserve a free berth for the night from their phone",
+    "And nobody has to phone around any more to find out who is leaving tomorrow"
+   ],
+   "not_available": [
+    "card payments",
+    "link to the gate barrier",
+    "Meter reading for shore power"
+   ],
+   "languages": [
+    "english"
+   ],
+   "minimums": {
+    "berths": 20,
+    "screen": 10
+   },
+   "unknown_sections": [
+    "price",
+    "scope"
+   ]
+  }
+ },
+ {
+  "id": "v6_en_02",
+  "category": "physical",
+  "lang": "en",
+  "document": "# The Fennick Folding Pen\n\nWelded in our shed, used in other people's fields.\n\n## What it does\n\n- Goes up in under two minutes without tools [tested: 14 January 2026, 10 set-ups by one person, slowest 1 min 52 s]\n- Panels lock together with a sprung pin that a ewe cannot lift\n- Folds flat to 9 cm [evidence: measured on production batch 31, March 2026]\n- Galvanised after welding, so the cut edges are coated too\n\n## Why shepherds like it\n\n- One person can pen a ewe alone at night\n- Fewer lambs lose their mothers on the first day [proof: lambing records of Corrie Hill Farm, 2025: 3 of 210 instead of 14 of 205]\n- Kinder to your back than wooden hurdles\n\n## Can I buy it now?\n\nYes. It has been on sale since 2022 and we ship every Tuesday.\n\n## What it is not\n\nThere is no roof, and we do not make a version for cattle.\nA feed rack that hangs on the panel is in development for the autumn.\n\n## On the pallet\n\nFour panels of 1.5 m, five sprung pins, a spare pin and a carrying strap.\n\n## What you pay\n\n168 pounds per pen, 155 pounds each if you take ten. Delivery is 25 pounds per pallet.\n\n## Who it is for\n\nSheep farmers, smallholders and agricultural colleges with their own flock.\n\n## Before you order\n\nThe pen comes on a lorry, so we need a gateway at least 3 metres wide and somebody there to sign.\n\n## Farms that have it\n\nCorrie Hill Farm has 24 pens, Nether Balloch Croft has six.\n\n## About us\n\nTwo brothers and a welding set. We started with gates.",
+  "headings": {
+   "The Fennick Folding Pen": "ignore",
+   "What it does": "features",
+   "Why shepherds like it": "benefits",
+   "Can I buy it now?": "status",
+   "What it is not": "limits",
+   "On the pallet": "scope",
+   "What you pay": "price",
+   "Who it is for": "industries",
+   "Before you order": "requirements",
+   "Farms that have it": "references",
+   "About us": "ignore"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Goes up in under two minutes without tools",
+    "Folds flat to 9 cm",
+    "Fewer lambs lose their mothers on the first day"
+   ],
+   "unproven_claims": [
+    "Panels lock together with a sprung pin that a ewe cannot lift",
+    "Galvanised after welding, so the cut edges are coated too",
+    "One person can pen a ewe alone at night",
+    "Kinder to your back than wooden hurdles"
+   ],
+   "not_available": [
+    "roof",
+    "version for cattle",
+    "feed rack that hangs on the panel"
+   ],
+   "languages": [],
+   "minimums": {
+    "gateway": 3
+   },
+   "unknown_sections": [
+    "languages",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_en_03",
+  "category": "service",
+  "lang": "en",
+  "document": "Hood and Duct Night Crew, questions we get on the phone\n\nWhat do you actually do?\nWe clean kitchen hoods, filters and the first six metres of duct between midnight and five in the morning. Every surface is scraped down to bare metal, confirmed by wet-film gauge readings below 50 microns in all 38 visits of the first quarter of 2026. We photograph the duct before and after. A second person always stays outside the duct while the first one is in it.\n\nWhat is in it for me?\nYou do not lose a single service. Your insurer gets the paper it asks for, as Bramwick Mutual confirmed to us in its letter of 6 February 2026. The kitchen smells of nothing in the morning.\n\nAre you up and running?\nYes, we have been working five nights a week since 2021 and you can book the next free night today.\n\nWhat kind of kitchens is this for?\nRestaurants, hotel kitchens, school canteens. Food trucks too, if they come to our yard.\n\nWhat do I get for my money?\nTwo people, all chemicals, the photo report and a dated sticker for the hood.\n\nAnd what does it cost?\nFrom 340 pounds a visit. A yearly plan with four visits is 1,180 pounds.\n\nWhat do you not do?\nWe do no repairs on fans, and we do not offer fire suppression tests. Cleaning of cold rooms is planned for next year.\n\nWhat do you need from us?\nHot water, a socket that is free all night, and at least 2 parking spaces by the back door. The ceiling hatch must be 45 cm wide or more.\n\nWhich languages does the crew speak?\nEnglish and Portuguese. A few of us can get by in Spanish.\n\nCan I talk to somebody who uses you?\nGladly. Ask for the kitchen manager at the Tolliver Hotel or at Quince Street Canteen.",
+  "headings": {
+   "Hood and Duct Night Crew, questions we get on the phone": "ignore",
+   "What do you actually do?": "features",
+   "What is in it for me?": "benefits",
+   "Are you up and running?": "status",
+   "What kind of kitchens is this for?": "industries",
+   "What do I get for my money?": "scope",
+   "And what does it cost?": "price",
+   "What do you not do?": "limits",
+   "What do you need from us?": "requirements",
+   "Which languages does the crew speak?": "languages",
+   "Can I talk to somebody who uses you?": "references"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Every surface is scraped down to bare metal, confirmed by wet-film gauge readings below 50 microns in all 38 visits of the first quarter of 2026",
+    "Your insurer gets the paper it asks for, as Bramwick Mutual confirmed to us in its letter of 6 February 2026"
+   ],
+   "unproven_claims": [
+    "We clean kitchen hoods, filters and the first six metres of duct between midnight and five in the morning",
+    "We photograph the duct before and after",
+    "A second person always stays outside the duct while the first one is in it",
+    "You do not lose a single service",
+    "The kitchen smells of nothing in the morning"
+   ],
+   "not_available": [
+    "repairs on fans",
+    "fire suppression tests",
+    "Cleaning of cold rooms"
+   ],
+   "languages": [
+    "english",
+    "portuguese",
+    "spanish"
+   ],
+   "minimums": {
+    "parking spaces": 2,
+    "ceiling hatch": 45
+   },
+   "unknown_sections": [
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_en_04",
+  "category": "other",
+  "lang": "en",
+  "document": "For eleven years I have trained bakery apprentices, and every year the same\nthing goes wrong: they can shape a loaf but they cannot read a costing\nsheet. That is where the idea for Crumb and Cost, a card game, comes from.\nSo far it exists only in my notebook. No card has been printed and nobody\nhas played it.\n\nEach player runs a small bakery and draws an order, a flour price and a\npiece of bad luck. The players work out the price of a loaf while a sand\ntimer runs. A round takes 25 minutes, so it fits between two lessons. Wrong\nprices are not punished at once but come back two rounds later as a loss.\n\nWhat I hope for is this. Apprentices learn to cost a product without a\nspreadsheet. Trainers see within one round who has not understood margins.\n\nAn expansion for pastry shops may follow later, but not with the first\nedition. I have also been asked about an app, and I do not want one.\n\nThe box would hold 120 cards, four boards and the sand timer. The cards will\nbe in English. I am thinking of vocational schools first, and then of\nbakeries that train their own people. A group needs a minimum of six\nplayers, because the market phase falls flat with fewer, and a trainer with\ntrade experience of at least 2 years.\n\nIf you know somebody who prints cards in small numbers, tell me.",
+  "headings": {},
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "Each player runs a small bakery and draws an order, a flour price and a piece of bad luck",
+    "The players work out the price of a loaf while a sand timer runs",
+    "A round takes 25 minutes, so it fits between two lessons",
+    "Wrong prices are not punished at once but come back two rounds later as a loss",
+    "Apprentices learn to cost a product without a spreadsheet",
+    "Trainers see within one round who has not understood margins"
+   ],
+   "not_available": [
+    "expansion for pastry shops",
+    "app"
+   ],
+   "languages": [
+    "english"
+   ],
+   "minimums": {
+    "players": 6,
+    "trade experience": 2
+   },
+   "unknown_sections": [
+    "price",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_en_05",
+  "category": "software",
+  "lang": "en",
+  "document": "- logs the kiln temperature every 30 seconds\n- draws the curve next to the last ten firings\n- phone buzzes when the kiln is more than 15 degrees off plan (tried 2 Oct on kiln no. 3, element pulled on purpose, buzz after 41 s)\n- keeps glaze recipes with photo, batch and cone\n- finds an old firing by glaze name, tested 17 Sept on 2,300 entries, every search under a second\n- less ware in the bin\n- no more getting up at 3 am to look at the dial\n\n- no stock list, no invoices\n- support for gas kilns comes later\n\n- needs wifi in the kiln room and at least 4 firings a month, otherwise the curves say nothing\n- menus in english and welsh\n- 19 pounds a month, first month free\n- for studio potters, schools with a kiln, small tile makers\n- somebody who has just bought a second kiln = good moment to call\n\n- ask Tobit about the cover photo",
+  "headings": {},
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "phone buzzes when the kiln is more than 15 degrees off plan",
+    "finds an old firing by glaze name, tested 17 Sept on 2,300 entries, every search under a second"
+   ],
+   "unproven_claims": [
+    "logs the kiln temperature every 30 seconds",
+    "draws the curve next to the last ten firings",
+    "keeps glaze recipes with photo, batch and cone",
+    "less ware in the bin",
+    "no more getting up at 3 am to look at the dial"
+   ],
+   "not_available": [
+    "stock list",
+    "invoices",
+    "support for gas kilns"
+   ],
+   "languages": [
+    "english",
+    "welsh"
+   ],
+   "minimums": {
+    "firings a month": 4
+   },
+   "unknown_sections": [
+    "status",
+    "scope",
+    "references"
+   ]
+  }
+ },
+ {
+  "id": "v6_de_01",
+  "category": "software",
+  "lang": "de",
+  "document": "# Prüfbuch Rosenau\n\nPrüfpflichten im Griff, vom Aufzug bis zum Feuerlöscher.\n\n## Das kann das Programm\n\n| Funktion | Nachweis |\n|---|---|\n| Erinnert 60, 30 und 7 Tage vor jeder Prüfung | Probelauf 4. bis 29. Mai 2026, 312 Fristen, keine verpasst |\n| Liest Prüfberichte als PDF ein und trägt den nächsten Termin ein | Auswertung vom 12.06.2026, 188 von 200 Berichten richtig gelesen |\n| Legt zu jeder Anlage eine Akte mit Fotos an | – |\n| Verschickt Aufträge direkt an die Wartungsfirma | folgt |\n| Protokolliert jede Änderung mit Name und Uhrzeit | Prüfbericht Nr. 26-118 der Revisionskanzlei Dornbusch |\n\n## Was sich im Büro ändert\n\nNiemand pflegt mehr drei Tabellen nebeneinander. Fragt die Versicherung nach, liegt der Beleg in einer Minute auf dem Tisch. Die Urlaubsvertretung findet sich ohne Übergabe zurecht.\n\n## Stand heute\n\nSeit Februar 2024 im Verkauf, aktuell ist Version 3.2.\n\n## Was fehlt\n\nEine Buchhaltung ist nicht enthalten. Die App für Hausmeister ist in Arbeit, ebenso eine Schnittstelle zu Notrufsystemen.\n\n## Sprachen\n\nOberfläche auf Deutsch, Handbuch auf Deutsch und Englisch. Französisch ist für 2027 vorgesehen.\n\n## Kosten\n\n79 Euro im Monat bis 200 Wohnungen, danach 129 Euro. Monatlich kündbar.\n\n## Wer damit arbeitet\n\nHausverwaltungen, Wohnungsgenossenschaften, Betreiber von Pflegeheimen.\n\n## Was Sie mitbringen müssen\n\nEinen Bestand von mindestens 50 Wohneinheiten und einen Internetanschluss ab 16 Mbit/s.\n\n## Kundenstimmen\n\nHausverwaltung Tannert & Ruhl, Genossenschaft Am Lerchenfeld.\n\n## Wann ein Anruf passt\n\nWenn Sie gerade ein neues Objekt übernommen haben oder die letzte Begehung Mängel ergab.",
+  "headings": {
+   "Prüfbuch Rosenau": "ignore",
+   "Das kann das Programm": "features",
+   "Was sich im Büro ändert": "benefits",
+   "Stand heute": "status",
+   "Was fehlt": "limits",
+   "Sprachen": "languages",
+   "Kosten": "price",
+   "Wer damit arbeitet": "industries",
+   "Was Sie mitbringen müssen": "requirements",
+   "Kundenstimmen": "references",
+   "Wann ein Anruf passt": "signals"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Erinnert 60, 30 und 7 Tage vor jeder Prüfung",
+    "Liest Prüfberichte als PDF ein und trägt den nächsten Termin ein",
+    "Protokolliert jede Änderung mit Name und Uhrzeit"
+   ],
+   "unproven_claims": [
+    "Legt zu jeder Anlage eine Akte mit Fotos an",
+    "Verschickt Aufträge direkt an die Wartungsfirma",
+    "Niemand pflegt mehr drei Tabellen nebeneinander",
+    "Fragt die Versicherung nach, liegt der Beleg in einer Minute auf dem Tisch",
+    "Die Urlaubsvertretung findet sich ohne Übergabe zurecht"
+   ],
+   "not_available": [
+    "Buchhaltung",
+    "App für Hausmeister",
+    "Schnittstelle zu Notrufsystemen"
+   ],
+   "languages": [
+    "deutsch",
+    "englisch"
+   ],
+   "minimums": {
+    "Wohneinheiten": 50,
+    "Internetanschluss": 16
+   },
+   "unknown_sections": [
+    "scope"
+   ]
+  }
+ },
+ {
+  "id": "v6_de_02",
+  "category": "physical",
+  "lang": "de",
+  "document": "PREISBLATT FROSTKISTE\nKühlboxen für Lastenräder, gültig ab 1. Oktober 2026\n\nPreise netto je Stück\n\n| Modell | Inhalt | Preis | Bemerkung |\n|---|---|---|---|\n| Frostkiste 40 | 40 Liter | 289 € | ab 5 Stück 265 € |\n| Frostkiste 75 | 75 Liter | 398 € | ab 5 Stück 370 € |\n| Frostkiste 75 lang | 75 Liter | 412 € | Preis gilt für jede Menge |\n\nAufpreise\n\nTrennwand 18 €, zweiter Satz Kühlakkus 44 €, Schloss 12 €\n\nWas die Kiste kann\n\n- Bleibt sechs Stunden lang unter 7 °C ¹\n- Innenwand ohne Fugen, mit dem Schlauch auswaschbar ²\n- Deckel lässt sich mit einer Hand öffnen\n- Dämmung aus gepresstem Schafwollvlies ³\n\nIm Karton\n\nKiste, vier Kühlakkus, zwei Spanngurte, Befestigungsschiene\n\nDas Rad muss mitbringen\n\nLadefläche mindestens 60 cm lang, Tragkraft ab 80 kg\n\nGibt es bei uns nicht\n\nEinen eingebauten Kompressor haben wir nicht. Sonderfarben sind ausgeschlossen.\n\nFußnoten\n\n¹ Messung vom 21.08.2026, 31 °C Außentemperatur, Fühler in der Mitte der Kiste\n² Prüfzeugnis 4417 des Labors Ahrensbek, Abklatschprobe ohne Befund\n³ Datenblatt folgt",
+  "headings": {
+   "PREISBLATT FROSTKISTE": "ignore",
+   "Preise netto je Stück": "price",
+   "Aufpreise": "price",
+   "Was die Kiste kann": "features",
+   "Im Karton": "scope",
+   "Das Rad muss mitbringen": "requirements",
+   "Gibt es bei uns nicht": "limits",
+   "Fußnoten": "ignore"
+  },
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "Bleibt sechs Stunden lang unter 7 °C",
+    "Innenwand ohne Fugen, mit dem Schlauch auswaschbar"
+   ],
+   "unproven_claims": [
+    "Deckel lässt sich mit einer Hand öffnen",
+    "Dämmung aus gepresstem Schafwollvlies"
+   ],
+   "not_available": [
+    "eingebauten Kompressor",
+    "Sonderfarben"
+   ],
+   "languages": [],
+   "minimums": {
+    "Ladefläche": 60,
+    "Tragkraft": 80
+   },
+   "unknown_sections": [
+    "status",
+    "benefits",
+    "languages",
+    "industries",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_de_03",
+  "category": "service",
+  "lang": "de",
+  "document": "Angefangen hat es 2019 mit einer einzigen Zahnarztpraxis, heute ist der Umzug von\nArztpraxen unser ganzes Geschäft. Zwei bis drei Aufträge im Monat laufen, und\nfreie Termine vergeben wir laufend.\n\nAm Freitagmittag schließt die Praxis, am Montag um acht behandelt sie in den neuen\nRäumen. Unsere Leute bauen Behandlungsstühle ab und schließen sie am neuen Ort\nwieder an. Impfstoffe fahren in einem gekühlten Wagen mit, beim Umzug der Praxis\nLindhorst am 13. März 2026 lag die Temperatur laut Schreiber durchgehend zwischen\n3,1 und 5,4 Grad. Patientenakten reisen in verplombten Kisten (Zertifikat Nr. 2081\ndes Prüfvereins Elbmark). Jede Kiste trägt einen Code mit Zimmer und Schrank.\n\nFür das Personal heißt das vor allem, dass niemand am Wochenende Kisten schleppt.\nAuch der Ärger mit dem Vermieter bleibt aus, weil die alten Räume besenrein\nübergeben werden.\n\nDen Transport von Röntgengeräten übernehmen wir nicht. Eine Einlagerung von Möbeln\nist erst für Sommer 2027 geplant.\n\nZwischen Auftrag und Umzug liegen meist sechs Wochen. Am neuen Standort brauchen\nwir eine Türbreite von wenigstens 95 Zentimetern. Eine Praxis mit drei Zimmern\nkostet 4.800 Euro, jedes weitere Zimmer 900 Euro. Im Festpreis stecken\nPackmaterial, Versicherung, Entsorgung und ein fester Ansprechpartner.\n\nUnsere Leute sprechen Deutsch und Polnisch, der Bauleiter auch etwas Russisch. Wer\nuns prüfen will, fragt in der Praxis Lindhorst oder in der Kinderarztpraxis am\nWeiher nach.",
+  "headings": {},
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Impfstoffe fahren in einem gekühlten Wagen mit, beim Umzug der Praxis Lindhorst am 13. März 2026 lag die Temperatur laut Schreiber durchgehend zwischen 3,1 und 5,4 Grad",
+    "Patientenakten reisen in verplombten Kisten"
+   ],
+   "unproven_claims": [
+    "Am Freitagmittag schließt die Praxis, am Montag um acht behandelt sie in den neuen Räumen",
+    "Unsere Leute bauen Behandlungsstühle ab und schließen sie am neuen Ort wieder an",
+    "Jede Kiste trägt einen Code mit Zimmer und Schrank",
+    "Für das Personal heißt das vor allem, dass niemand am Wochenende Kisten schleppt",
+    "Auch der Ärger mit dem Vermieter bleibt aus, weil die alten Räume besenrein übergeben werden"
+   ],
+   "not_available": [
+    "Transport von Röntgengeräten",
+    "Einlagerung von Möbeln"
+   ],
+   "languages": [
+    "deutsch",
+    "polnisch",
+    "russisch"
+   ],
+   "minimums": {
+    "Türbreite": 95
+   },
+   "unknown_sections": [
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_de_04",
+  "category": "software",
+  "lang": "de",
+  "document": "Storchenroute, Notizen fürs Gespräch mit der Bank\n\nStand: Testversion, läuft seit 3. August im Alltag, noch kein Verkauf\nFür: freiberufliche Hebammen, kleine Geburtshäuser\n\nWas sie kann:\n- sortiert die Hausbesuche nach Fahrzeit (Beleg: Vergleich 7. bis 18. September, 96 Touren, im Schnitt 11 km weniger)\n- schiebt Termine nach, wenn eine Geburt dazwischenkommt\n- Doku per Spracheingabe, auch mit Baby auf dem Arm\n- läuft im Funkloch weiter (getestet am 22. September im Tal bei Oberwiesau, 3 Stunden ohne Netz)\n\nWas es bringt:\n- früher Feierabend\n- Abrechnung am Monatsende in einer Stunde statt an einem Sonntag (Nachweis: Zeitprotokoll von Hebamme Birte Askamp, August 2026)\n- weniger vergessene Rückrufe\n\nFehlt noch:\n- Anbindung an die Krankenkassen\n- Kalender für Vertretungen, kommt frühestens im Frühjahr\n\nSprachen: nur Deutsch, Türkisch in Übersetzung\nPreis: ?\nVoraussetzung: Smartphone, mindestens 15 Hausbesuche pro Woche\nTesterinnen: vier Hebammen, darunter Birte Askamp und das Geburtshaus Mondwiese\n\nAn mich selbst: Zahlen für die Bank ausdrucken, Kuchen für die Testrunde",
+  "headings": {
+   "Storchenroute, Notizen fürs Gespräch mit der Bank": "ignore",
+   "Stand": "status",
+   "Für": "industries",
+   "Was sie kann": "features",
+   "Was es bringt": "benefits",
+   "Fehlt noch": "limits",
+   "Sprachen": "languages",
+   "Preis": "price",
+   "Voraussetzung": "requirements",
+   "Testerinnen": "references",
+   "An mich selbst": "ignore"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "sortiert die Hausbesuche nach Fahrzeit",
+    "läuft im Funkloch weiter",
+    "Abrechnung am Monatsende in einer Stunde statt an einem Sonntag"
+   ],
+   "unproven_claims": [
+    "schiebt Termine nach, wenn eine Geburt dazwischenkommt",
+    "Doku per Spracheingabe, auch mit Baby auf dem Arm",
+    "früher Feierabend",
+    "weniger vergessene Rückrufe"
+   ],
+   "not_available": [
+    "Anbindung an die Krankenkassen",
+    "Kalender für Vertretungen"
+   ],
+   "languages": [
+    "deutsch"
+   ],
+   "minimums": {
+    "Hausbesuche pro Woche": 15
+   },
+   "unknown_sections": [
+    "price",
+    "scope",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_de_05",
+  "category": "physical",
+  "lang": "de",
+  "document": "Hallo Jorinde,\n\nwie versprochen ein paar Zeilen zur Rampe, damit du am Montag im Bezirk nicht mit leeren Händen dastehst.\n\nEs geht um Läden mit einer oder zwei Stufen vor der Tür, also Bäcker, Apotheken, Friseure. Die Rampe besteht aus drei Platten, die ohne Schrauben ineinandergreifen. Beim Belastungsversuch am 5. November hat sie 410 Kilo getragen, ohne dass sich etwas verbogen hat. Die Oberfläche bleibt auch bei Regen griffig. Eine Platte wiegt 7,8 Kilo, nachgewogen an allen drei Mustern am 11. November. Zusammengeklappt passt sie hinter jede Ladentür.\n\nDer Laden gewinnt Kundschaft, die bisher draußen bleiben musste. Und die Verkäuferin muss nicht mehr mit anpacken, wenn ein Kinderwagen kommt.\n\nBisher gibt es drei Muster, eins davon liegt seit zwei Wochen zur Probe vor der Bäckerei Hollerkamp. Bestellen kann man noch nichts, die Gussform für die Serie ist nicht einmal beauftragt.\n\nEin Geländer gibt es nicht. Eine Ausführung für drei Stufen kommt vielleicht nächstes Jahr, eine Beleuchtung haben wir gestrichen.\n\nVor der Tür muss der Gehweg mindestens 1,80 Meter breit sein, sonst spielt das Ordnungsamt nicht mit.\n\nViele Grüße aus der Werkstatt\nHenrik",
+  "headings": {},
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Beim Belastungsversuch am 5. November hat sie 410 Kilo getragen, ohne dass sich etwas verbogen hat",
+    "Eine Platte wiegt 7,8 Kilo, nachgewogen an allen drei Mustern am 11. November"
+   ],
+   "unproven_claims": [
+    "Die Rampe besteht aus drei Platten, die ohne Schrauben ineinandergreifen",
+    "Die Oberfläche bleibt auch bei Regen griffig",
+    "Zusammengeklappt passt sie hinter jede Ladentür",
+    "Der Laden gewinnt Kundschaft, die bisher draußen bleiben musste",
+    "Und die Verkäuferin muss nicht mehr mit anpacken, wenn ein Kinderwagen kommt"
+   ],
+   "not_available": [
+    "Geländer",
+    "Ausführung für drei Stufen",
+    "Beleuchtung"
+   ],
+   "languages": [],
+   "minimums": {
+    "Gehweg": 1.8
+   },
+   "unknown_sections": [
+    "languages",
+    "price",
+    "scope",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_tr_01",
+  "category": "software",
+  "lang": "tr",
+  "document": "# Sıkımhane\n\nKantardan tenekeye kadar kabul ve takip\n\n## Programda neler var?\n\n- Kantardan gelen ağırlığı otomatik kaydeder [test edildi: 18 Ekim 2025, 640 tartım, fark yok]\n- Her çiftçinin zeytinini kasa kasa izler\n- Yağ çıkınca çiftçiye kısa mesaj gönderir [kanıt: 2025 sezonu gönderim kaydı, 9.412 mesajın 9.388'i ulaştı]\n- Asit değerini parti numarasıyla saklar\n- Gün sonu raporunu tek tuşla hazırlar [belge: hazırlanıyor]\n\n## Fabrikaya ne kazandırır?\n\nKapıdaki kuyruk kısalır. Çiftçiyle \"benim zeytinim nerede\" tartışması biter. Sezon sonu hesabı iki gün yerine yarım günde kapanır (kanıt: Karaçaltı Yağhanesi muhasebe kaydı, Ocak 2026).\n\n## Satışta mı?\n\nEvet, 2023 sezonundan beri satılıyor. Kurulum iki gün sürer.\n\n## Şimdilik olmayanlar\n\nE-fatura bağlantısı yok. Çiftçiler için mobil uygulama gelecek sezona planlandı.\n\n## Dil\n\nTürkçe ve Arapça ekranlar hazır. İngilizce çeviri sürüyor.\n\n## Ücret\n\nSezonluk 24.000 TL. İkinci bilgisayar için 4.500 TL eklenir.\n\n## Neler gerekli?\n\nGünlük zeytin miktarı en az 10 ton olan bir tesis, seri çıkışlı bir kantar ve en az 8 GB bellek.\n\n## Kullanan fabrikalar\n\nKaraçaltı Yağhanesi, Dereboğaz Kooperatifi\n\n## Hakkımızda\n\nİki kardeşiz, babamızın yağhanesinde büyüdük.",
+  "headings": {
+   "Sıkımhane": "ignore",
+   "Programda neler var?": "features",
+   "Fabrikaya ne kazandırır?": "benefits",
+   "Satışta mı?": "status",
+   "Şimdilik olmayanlar": "limits",
+   "Dil": "languages",
+   "Ücret": "price",
+   "Neler gerekli?": "requirements",
+   "Kullanan fabrikalar": "references",
+   "Hakkımızda": "ignore"
+  },
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Kantardan gelen ağırlığı otomatik kaydeder",
+    "Yağ çıkınca çiftçiye kısa mesaj gönderir",
+    "Sezon sonu hesabı iki gün yerine yarım günde kapanır"
+   ],
+   "unproven_claims": [
+    "Her çiftçinin zeytinini kasa kasa izler",
+    "Asit değerini parti numarasıyla saklar",
+    "Gün sonu raporunu tek tuşla hazırlar",
+    "Kapıdaki kuyruk kısalır",
+    "Çiftçiyle \"benim zeytinim nerede\" tartışması biter"
+   ],
+   "not_available": [
+    "E-fatura bağlantısı",
+    "Çiftçiler için mobil uygulama"
+   ],
+   "languages": [
+    "türkçe",
+    "arapça"
+   ],
+   "minimums": {
+    "Günlük zeytin miktarı": 10,
+    "bellek": 8
+   },
+   "unknown_sections": [
+    "scope",
+    "industries",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_tr_02",
+  "category": "physical",
+  "lang": "tr",
+  "document": "PETEKÖLÇER, KOVAN ALTI TARTI\n\n| Durum | 20 adetlik deneme serisi sahada, satış başlamadı |\n| Kimin için | Gezginci arıcılar, arıcılık birlikleri |\n| Kutudan çıkanlar | Tartı, güneş paneli, 2 metre kablo, dört ayak |\n| Fiyat | belli değil |\n| Kullanım kılavuzu dili | Türkçe |\n| Deneyenler | Yaylacık Arıcılar Birliği, arıcı Selman Tozkoparan |\n\nNe yapar?\n\n| Özellik | Belge |\n|---|---|\n| Kovanı 50 gram hassasiyetle tartar | 3 Haziran 2026 ölçümü, 12 kovan, ayarlı ağırlıklarla |\n| Ağırlığı saat başı telefona yollar | bekleniyor |\n| Yağmurda ve çamurda çalışır | Gökçebel Deney Atölyesi raporu, no 77 |\n| Kovan devrilirse alarm verir | - |\n\nArıcıya faydası\n\n- Bal akımının başladığı gün belli olur\n- Boş yere yaylaya çıkılmaz (kanıt: Yaylacık Arıcılar Birliği yol defteri, Temmuz 2026, 9 yerine 4 sefer)\n- Hırsızlık içinize dert olmaz\n\nNeler lazım?\n\nEn az 5 kovan, kovan başında telefon çekmesi ve düz bir zemin.\n\nEksikler\n\nKovan içi sıcaklık ölçümü yok. Kamera üzerinde çalışıyoruz, bu yıla yetişmez.",
+  "headings": {
+   "PETEKÖLÇER, KOVAN ALTI TARTI": "ignore",
+   "Durum": "status",
+   "Kimin için": "industries",
+   "Kutudan çıkanlar": "scope",
+   "Fiyat": "price",
+   "Kullanım kılavuzu dili": "languages",
+   "Deneyenler": "references",
+   "Ne yapar?": "features",
+   "Arıcıya faydası": "benefits",
+   "Neler lazım?": "requirements",
+   "Eksikler": "limits"
+  },
+  "truth": {
+   "maturity": "prototype",
+   "supported_claims": [
+    "Kovanı 50 gram hassasiyetle tartar",
+    "Yağmurda ve çamurda çalışır",
+    "Boş yere yaylaya çıkılmaz"
+   ],
+   "unproven_claims": [
+    "Ağırlığı saat başı telefona yollar",
+    "Kovan devrilirse alarm verir",
+    "Bal akımının başladığı gün belli olur",
+    "Hırsızlık içinize dert olmaz"
+   ],
+   "not_available": [
+    "Kovan içi sıcaklık ölçümü",
+    "Kamera"
+   ],
+   "languages": [
+    "türkçe"
+   ],
+   "minimums": {
+    "kovan": 5
+   },
+   "unknown_sections": [
+    "price",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_tr_03",
+  "category": "service",
+  "lang": "tr",
+  "document": "Merhaba Nalan,\n\ntelefonda yarım kaldı, çarşaf işini baştan yazıyorum ki otellere giderken elinde olsun.\n\nKüçük oteller ve pansiyonlarla çalışıyoruz. İşe 2020'de başladık, bugün düzenli hizmet\nveriyoruz ve yeni otel alıyoruz.\n\nKirli çarşafları sabah alıp ertesi sabah ütülü getiriyoruz. Çarşaflar 75 derecede\nyıkanıyor, Selvidere Hijyen Laboratuvarı'nın 8 Nisan 2026 tarihli raporunda bakteri\nçıkmadı. Yırtılan parçayı ücretsiz yeniliyoruz. Her torbanın üstünde otelin adı ve parça\nsayısı yazıyor. Teslimat saatini tutturuyoruz, 2026 yazında 1.140 teslimatın 1.131'i\nzamanında yapıldı.\n\nOtelin çamaşırhaneye yer ayırmasına gerek kalmıyor. Kat görevlisi de günde bir saatini\nodalara ayırabiliyor.\n\nBornoz kiralama hizmetimiz yok. Perde yıkama önümüzdeki kış başlayacak.\n\nOtelde en az 12 oda olmalı, daha azında kamyonet masrafını çıkarmıyor. Bir de alt katta\nkuru bir depo istiyoruz.\n\nOda başına aylık 950 TL alıyoruz. Bunun içinde iki takım çarşaf, dört havlu, torbalar ve\nnakliye var.\n\nŞoförler Türkçe konuşuyor, ofiste İngilizce bilen de var.\n\nReferans soran olursa Martı Burnu Pansiyon'u ve Otel Sarnıç'ı söyle, ikisi de memnun.\n\nYeni açılan ya da oda ekleyen bir otel görürsen hemen haber ver, en kolay onlar evet\ndiyor.\n\nKolay gelsin,\nFeridun",
+  "headings": {},
+  "truth": {
+   "maturity": "ready",
+   "supported_claims": [
+    "Çarşaflar 75 derecede yıkanıyor, Selvidere Hijyen Laboratuvarı'nın 8 Nisan 2026 tarihli raporunda bakteri çıkmadı",
+    "Teslimat saatini tutturuyoruz, 2026 yazında 1.140 teslimatın 1.131'i zamanında yapıldı"
+   ],
+   "unproven_claims": [
+    "Kirli çarşafları sabah alıp ertesi sabah ütülü getiriyoruz",
+    "Yırtılan parçayı ücretsiz yeniliyoruz",
+    "Her torbanın üstünde otelin adı ve parça sayısı yazıyor",
+    "Otelin çamaşırhaneye yer ayırmasına gerek kalmıyor",
+    "Kat görevlisi de günde bir saatini odalara ayırabiliyor"
+   ],
+   "not_available": [
+    "Bornoz kiralama",
+    "Perde yıkama"
+   ],
+   "languages": [
+    "türkçe",
+    "ingilizce"
+   ],
+   "minimums": {
+    "oda": 12
+   },
+   "unknown_sections": []
+  }
+ },
+ {
+  "id": "v6_tr_04",
+  "category": "other",
+  "lang": "tr",
+  "document": "Evde Kaşık Oyma Kursu, kendime sorular\n\n1. Bu iş ne durumda?\nSadece fikir. Tek bir ders bile çekilmedi, kayıt almıyoruz.\n\n2. Kursta ne olacak?\nSekiz kısa video dersle bir tahta kaşık baştan sona oyulacak. Her dersin sonunda öğrenci kaşığının fotoğrafını yollayacak ve usta sesli yorum yapacak. Bıçak tutma dersi ayrı ve en başta olacak.\n\n3. Katılan ne kazanacak?\nElinde kendi yaptığı bir kaşık kalacak. Akşamları telefondan uzak bir uğraşı olacak.\n\n4. Kimler için?\nEmekliler, el işine meraklı gençler, atölyesi olmayan herkes.\n\n5. Eve ne gelecek?\nBir oyma bıçağı, iki parça ıhlamur ağacı, zımpara ve parmaklık.\n\n6. Kaça satarız?\nHenüz karar vermedik.\n\n7. Neyi yapmayacağız?\nCanlı ders olmayacak. Sertifika vermeyeceğiz. Kâse oyma dersi ikinci yıla kalsın.\n\n8. Katılmak için ne lazım?\nEn az 16 yaş, sağlam bir masa, en az üç saat boş zaman.\n\n9. Hangi dilde?\nTürkçe.\n\n10. Deneyen var mı?\nYok.",
+  "headings": {
+   "Evde Kaşık Oyma Kursu, kendime sorular": "ignore",
+   "1. Bu iş ne durumda?": "status",
+   "2. Kursta ne olacak?": "features",
+   "3. Katılan ne kazanacak?": "benefits",
+   "4. Kimler için?": "industries",
+   "5. Eve ne gelecek?": "scope",
+   "6. Kaça satarız?": "price",
+   "7. Neyi yapmayacağız?": "limits",
+   "8. Katılmak için ne lazım?": "requirements",
+   "9. Hangi dilde?": "languages",
+   "10. Deneyen var mı?": "references"
+  },
+  "truth": {
+   "maturity": "idea",
+   "supported_claims": [],
+   "unproven_claims": [
+    "Sekiz kısa video dersle bir tahta kaşık baştan sona oyulacak",
+    "Her dersin sonunda öğrenci kaşığının fotoğrafını yollayacak ve usta sesli yorum yapacak",
+    "Bıçak tutma dersi ayrı ve en başta olacak",
+    "Elinde kendi yaptığı bir kaşık kalacak",
+    "Akşamları telefondan uzak bir uğraşı olacak"
+   ],
+   "not_available": [
+    "Canlı ders",
+    "Sertifika",
+    "Kâse oyma dersi"
+   ],
+   "languages": [
+    "türkçe"
+   ],
+   "minimums": {
+    "yaş": 16,
+    "boş zaman": 3
+   },
+   "unknown_sections": [
+    "price",
+    "references",
+    "signals"
+   ]
+  }
+ },
+ {
+  "id": "v6_tr_05",
+  "category": "service",
+  "lang": "tr",
+  "document": "**Fuar Standı Söküm ve Depolama**\nBu sayfa mart ayında güncellendi.\n\n**Ne yapıyoruz**\nFuar kapanınca standı aynı gece söküyoruz. Parçaları numaralayıp nemsiz depoda saklıyoruz; depo nemi 2025 boyunca yüzde 45 ile 52 arasında kaldı, kayıt cihazı no 3. Eksik vidayı, kırık paneli bir sonraki fuardan önce tamamlıyoruz.\n\n**Size kalan**\nEkibiniz son gün uçağına yetişir. Aynı stand yıllarca kullanılır.\n\n**Fiyatlar**\nMetrekare başına söküm 420 TL, depolama ayda 85 TL. Hafta sonu da aynı fiyat.\n\n**Bizden istemeyin**\nStand tasarımı yapmıyoruz. Yurt dışı nakliye hizmetimiz yok.\n\n**Sizden istediklerimiz**\nStandın en az 18 metrekare olması, çizimlerin fuardan önce elimize geçmesi.\n\n**Bizi ne zaman aramalı**\nYeni bir fuara yazıldıysanız ya da stand sorumlusu arıyorsanız.",
+  "headings": {
+   "Fuar Standı Söküm ve Depolama": "ignore",
+   "Ne yapıyoruz": "features",
+   "Size kalan": "benefits",
+   "Fiyatlar": "price",
+   "Bizden istemeyin": "limits",
+   "Sizden istediklerimiz": "requirements",
+   "Bizi ne zaman aramalı": "signals"
+  },
+  "truth": {
+   "maturity": "unknown",
+   "supported_claims": [
+    "Parçaları numaralayıp nemsiz depoda saklıyoruz; depo nemi 2025 boyunca yüzde 45 ile 52 arasında kaldı, kayıt cihazı no 3"
+   ],
+   "unproven_claims": [
+    "Fuar kapanınca standı aynı gece söküyoruz",
+    "Eksik vidayı, kırık paneli bir sonraki fuardan önce tamamlıyoruz",
+    "Ekibiniz son gün uçağına yetişir",
+    "Aynı stand yıllarca kullanılır"
+   ],
+   "not_available": [
+    "Stand tasarımı",
+    "Yurt dışı nakliye"
+   ],
+   "languages": [],
+   "minimums": {
+    "Standın": 18
+   },
+   "unknown_sections": [
+    "status",
+    "languages",
+    "scope",
+    "industries",
+    "references"
+   ]
+  }
+ }
+]
